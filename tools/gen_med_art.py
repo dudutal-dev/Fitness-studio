@@ -31,6 +31,8 @@ ART = {
     "courage": "A person walking steadily forward through a narrow canyon of tall dark swirling smoke-like shadows that part and fade as they step, a warm flame of golden-orange light glowing in their chest and lighting the path ahead, the canyon opening onto a bright sunrise valley beyond, strong upright posture. Theme: courage, walking through fear. ",
     "decide": "A person standing at a fork in a forest path at dawn, two glowing paths of different soft colours (turquoise and gold) branching away into a luminous forest, one hand resting on their heart, a gentle beam of light from their heart softly touching one of the paths, calm still air, fireflies. Theme: a clear decision from the heart. ",
     "vision": "A person walking on a long luminous path that stretches far ahead toward a radiant horizon where a translucent glowing future version of the same figure waits with open arms, both figures the same ordinary person in simple modern outdoor walking clothes (t-shirt, trousers, sneakers), no robes, no halo, a softly glowing paper letter of light floating between them carried by small birds of light, a vast sky with a large calm sun mandala. Theme: vision, a letter from one year ahead. ",
+    # ייעוד — רוחנית יותר (16.12.2026)
+    "calling": "A person walking slowly and peacefully along a quiet mountain ridge at twilight, soft downward gaze, one hand resting on the heart, a gentle luminous inner light glowing in their chest and sending one soft ray of light forward that lights a winding path toward a distant radiant horizon, faint sacred geometry and stars in a deep violet sky, profound stillness, simple modern outdoor clothes. Theme: listening to the inner voice, a calling. ",
 }
 
 def run(k):

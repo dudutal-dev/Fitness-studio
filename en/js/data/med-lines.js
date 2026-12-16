@@ -19,6 +19,8 @@ export const MED_JOURNEYS = {
   courage: { name: 'Courage', icon: 'flame', desc: 'What holds us back, and how we walk anyway', coach: true },
   decide: { name: 'Decision', icon: 'sparkle', desc: 'Two paths, one walk, and an answer', coach: true },
   vision: { name: 'Vision', icon: 'star', desc: 'A letter to myself, one year from now', coach: true },
+  // הליכה רוחנית יותר, בסגנון המסעות (בקשת בעל המוצר, 16.12.2026)
+  calling: { name: 'Calling', icon: 'sparkle', desc: 'Listening to the inner voice, and hearing where it calls', coach: true },
 };
 // "הנקודות" של כל מסע — שם קצר לכל אחד מארבעת חלקי ההליכה (הרעיון שאור מדברת עליו שם). מופיעות בשם המקטע, ובסיום — על מפת המסלול.
 export const MED_POINTS = {
@@ -35,6 +37,7 @@ export const MED_POINTS = {
   courage: ['Naming it', 'Where in the body', 'What it protects', 'A brave step'],
   decide: ['The question', 'The first path', 'The second path', 'The heart chooses'],
   vision: ['A year ahead', 'One day there', 'What changed', 'The letter'],
+  calling: ['Quieting', 'The inner voice', 'What lights the heart', 'A step on the way'],
 };
 // מסך המסע (בקשת בעל המוצר, 25.11.2026): מה מצפה במסע — פסקה אחת, ומשפט קצר לכל אחת מארבע הנקודות. מוצג לפני היציאה להליכה (views/med-ui.js)
 export const MED_ABOUT = {
@@ -64,10 +67,12 @@ export const MED_ABOUT = {
     ['The question in one sentence, as simple as possible.', 'A month down the first path: the mornings, the people, the feeling.', 'The same picture, down the second path.', 'The first answer that comes up, and the step after it.']],
   vision: ['A walk of vision. We walk one year ahead, see one day of life there and what changed along the way, and from there write a short letter to the one walking here today.',
     ['The same path, a year later. Something has changed.', 'One day there, from morning to evening.', 'A habit that was built, and one thing left behind.', 'A sentence of encouragement, a sentence of advice, and thanks.']],
+  calling: ['A spiritual walk of calling. We quiet the noise, listen to the inner voice, and look for what lights up the heart: what comes into the world through us. By the end of the walk there is a sense of direction, and one step on the way.',
+    ['A long breath, and the noise of the day stays behind.', 'A quiet question: what is the inner voice asking for?', 'Moments when time disappeared, and the heart was lit.', 'One small step, in the direction the heart shows.']],
 };
 export const MED_ORDER = ['release', 'heal', 'connect', 'reset', 'thanks', 'presence'];   // הסבב השבועי
 export const MED_ALL = ['morning', 'energy', 'joy', ...MED_ORDER];   // כל המסעות, לפי הסדר שבחלונית הבחירה
-export const MED_COACH = ['goal', 'courage', 'decide', 'vision'];   // הליכות הקואוצ'ינג (16.12.2026): לשונית משלהן; לא ב-MED_ALL ולא בסבב השבועי
+export const MED_COACH = ['goal', 'courage', 'decide', 'vision', 'calling'];   // הליכות הקואוצ'ינג (16.12.2026): לשונית משלהן; לא ב-MED_ALL ולא בסבב השבועי
 
 const L = {
   // כללי
@@ -207,6 +212,17 @@ const L = {
   med_vision_p4: 'And now the letter. ... From the one who is a year ahead, to the one walking here today. ... What does it say? ... One sentence of encouragement. ... One sentence of advice. ... And thanks, for the step that starts today.',
   med_vision_p4_b: 'Keep this sentence. ... It can be written down on the phone, once the walk is over.',
   med_vision_close: 'Slow down. ... A deep breath. ... This year starts now, with this step. ... And the letter is already on its way.',
+  // ייעוד — רוחנית יותר, בסגנון המסעות (16.12.2026)
+  med_calling_open: 'This walk is about calling. ... Start slowly. ... Inside each of us is a quiet voice that knows where the path is going. ... Today we walk to hear it.',
+  med_calling_p1: 'First, we quiet down. ... Each breath out lets go of another layer of noise. ... The lists, the worries, all that still needs doing. ... The steps grow soft, and the breath grows long. ... What remains is the quiet underneath.',
+  med_calling_p1_b: 'In this quiet, there\'s no need to understand anything. ... Just to be, and to walk.',
+  med_calling_p2: 'Now we ask quietly, inward: what is the inner voice asking for? ... Not what the head is planning. ... What rises from within, slowly. ... A word, an image, a feeling. ... Let it come, without hurrying.',
+  med_calling_p2_b: 'If an answer came up, listen to it a little longer. ... And if not, the quiet is an answer too.',
+  med_calling_p3: 'And now we remember moments when time disappeared. ... Something that was done, and the heart was lit. ... As if something bigger flowed through us. ... That\'s where the calling hides.',
+  med_calling_p3_b: 'What is the gift that comes into the world through these hands, through this heart? ... Stay with the answer for a few steps.',
+  med_calling_p4: 'And now one step on the way. ... There\'s no need to know the whole path. ... Only the next step, in the direction the heart shows. ... Something small, that can be done this week.',
+  med_calling_p4_b: 'Feel the direction in the body. ... It was always here. ... Today, it\'s heard.',
+  med_calling_close: 'Slow down. ... A deep breath. ... The inner voice keeps walking with us. ... It\'s enough to quiet down, and listen.',
 };
 export const MED_LINES = L;
 export const MED_ANCHORS = ['med_a1', 'med_a2', 'med_a3', 'med_a4'];

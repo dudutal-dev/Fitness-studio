@@ -29,6 +29,7 @@ const SHAPES = {
   courage: { calm: 'sbbs', fast: 'bpbs', w: [1, 1.1, 1, 0.9], edge: [0.12, 0.12] },
   decide: { calm: 'ssbs', fast: 'sbbs', w: [1, 1, 1.1, 0.9], edge: [0.12, 0.13] },
   vision: { calm: 'sssb', fast: 'sbsb', w: [1, 1, 1, 1.1], edge: [0.13, 0.12] },
+  calling: { calm: 'ssss', fast: 'sbbs', w: [1.1, 1, 1, 0.9], edge: [0.15, 0.15] },   // ייעוד: רוחנית ושקטה; במהירה — הלב של ההליכה בקצב
 };
 const KIND = { s: 'stroll', b: 'brisk', p: 'power' }, KIND_NAME = { stroll: 'הליכה רגועה', brisk: 'הליכה מהירה', power: 'הליכה נמרצת' };
 const seg = (kind, sec, label, point) => ({ kind, sec, label, ...(point ? { point } : {}) });

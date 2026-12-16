@@ -11,7 +11,7 @@ const has = (p) => existsSync(new URL(p, root));
 const read = (p) => readFileSync(new URL(p, root), 'utf8');
 
 test('ארבע הליכות הקואוצ\'ינג: לשונית משלהן, לא בחלונית ההליכה ולא בסבב השבועי', () => {
-  assert.deepEqual(MED_COACH, ['goal', 'courage', 'decide', 'vision']);
+  assert.deepEqual(MED_COACH, ['goal', 'courage', 'decide', 'vision', 'calling']);
   for (const j of MED_COACH) {
     assert.equal(MED_JOURNEYS[j].coach, true, j); assert.ok(MED_JOURNEYS[j].name && MED_JOURNEYS[j].desc, j);
     assert.ok(!MED_ALL.includes(j) && !MED_ORDER.includes(j), j);
@@ -37,7 +37,7 @@ test('לכל חלק משפט פתיחה ושאלת המשך, עם הקלטה ב�
 });
 
 test('מבנה ההליכה: בקצב המהיר לפחות שני חלקים מהירים ושליש מההליכה', () => {
-  const want = { goal: ['ssbb', 'sbbp'], courage: ['sbbs', 'bpbs'], decide: ['ssbs', 'sbbs'], vision: ['sssb', 'sbsb'] };
+  const want = { goal: ['ssbb', 'sbbp'], courage: ['sbbs', 'bpbs'], decide: ['ssbs', 'sbbs'], vision: ['sssb', 'sbsb'], calling: ['ssss', 'sbbs'] };
   const K = { stroll: 's', brisk: 'b', power: 'p' };
   for (const j of MED_COACH) {
     assert.equal(medShape(j, 'calm').map((x) => K[x]).join(''), want[j][0]); assert.equal(medShape(j, 'fast').map((x) => K[x]).join(''), want[j][1]);

@@ -15952,5 +15952,65 @@
   "text": "Slow down. ... A deep breath. ... This year starts now, with this step. ... And the letter is already on its way.",
   "heard": "Slow down. A deep breath. This year starts now with this step, and the letter is already on its way",
   "ratio": 1.0
+ },
+ "or/med_calling_open": {
+  "state": "ok",
+  "text": "This walk is about calling. ... Start slowly. ... Inside each of us is a quiet voice that knows where the path is going. ... Today we walk to hear it.",
+  "heard": "This walk is about calling. Start slowly. Inside each of us is a quiet voice that knows where the path is going. Today, we walk to hear it",
+  "ratio": 1.0
+ },
+ "or/med_calling_p1": {
+  "state": "ok",
+  "text": "First, we quiet down. ... Each breath out lets go of another layer of noise. ... The lists, the worries, all that still needs doing. ... The steps grow soft, and the breath grows long. ... What remains is the quiet underneath.",
+  "heard": "First, we quiet down. Each breath out lets go of another layer of noise. The lists, the worries, all that still needs doing. The steps grow soft and the breath grows long. What remains is the quiet underneath",
+  "ratio": 1.0
+ },
+ "or/med_calling_p1_b": {
+  "state": "ok",
+  "text": "In this quiet, there's no need to understand anything. ... Just to be, and to walk.",
+  "heard": "In this quiet, there's no need to understand anything, just to be and to walk",
+  "ratio": 1.0
+ },
+ "or/med_calling_p2": {
+  "state": "ok",
+  "text": "Now we ask quietly, inward: what is the inner voice asking for? ... Not what the head is planning. ... What rises from within, slowly. ... A word, an image, a feeling. ... Let it come, without hurrying.",
+  "heard": "Now we ask quietly inward, what is the inner voice asking for? Not what the head is planning. What rises from within slowly? A word, an image, a feeling. Let it come without hurrying",
+  "ratio": 1.0
+ },
+ "or/med_calling_p2_b": {
+  "state": "ok",
+  "text": "If an answer came up, listen to it a little longer. ... And if not, the quiet is an answer too.",
+  "heard": "If an answer came up, listen to it a little longer. And if not, the quiet is an answer, too",
+  "ratio": 1.0
+ },
+ "or/med_calling_p3": {
+  "state": "ok",
+  "text": "And now we remember moments when time disappeared. ... Something that was done, and the heart was lit. ... As if something bigger flowed through us. ... That's where the calling hides.",
+  "heard": "And now we remember moments when time disappeared. Something that was done and the heart was lit as if something bigger flowed through us. That's where the calling hides",
+  "ratio": 1.0
+ },
+ "or/med_calling_p3_b": {
+  "state": "ok",
+  "text": "What is the gift that comes into the world through these hands, through this heart? ... Stay with the answer for a few steps.",
+  "heard": "What is the gift that comes into the world through these hands, through this heart? Stay with the answer for a few steps",
+  "ratio": 1.0
+ },
+ "or/med_calling_p4": {
+  "state": "ok",
+  "text": "And now one step on the way. ... There's no need to know the whole path. ... Only the next step, in the direction the heart shows. ... Something small, that can be done this week.",
+  "heard": "And now one step on the way. There's no need to know the whole path, only the next step in the direction the heart shows. Something small that can be done this week",
+  "ratio": 1.0
+ },
+ "or/med_calling_p4_b": {
+  "state": "ok",
+  "text": "Feel the direction in the body. ... It was always here. ... Today, it's heard.",
+  "heard": "Feel the direction in the body. It was always here. Today, it's heard",
+  "ratio": 1.0
+ },
+ "or/med_calling_close": {
+  "state": "ok",
+  "text": "Slow down. ... A deep breath. ... The inner voice keeps walking with us. ... It's enough to quiet down, and listen.",
+  "heard": "Slow down. A deep breath. The inner voice keeps walking with us. It's enough to quiet down and listen",
+  "ratio": 1.0
  }
 }
