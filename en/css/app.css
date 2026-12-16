@@ -1397,6 +1397,9 @@ button.mi .tag { margin-inline-end: 4px; }
 
 /* מדיטציות בוקר ולילה: לשוניות בחלונית, כרטיסים גבוהים, ומסך המדיטציה עם עיגול הנשימה */
 .med-tabs { margin: 6px 0 10px; }
+/* 16.12.2026: "קואוצ'ינג" נחתך בטלפון; ותיאור ארוך בכרטיס קטן דחף את השם מחוץ לכרטיס — עד שלוש שורות */
+.med-tabs button { font-size: 14px; padding-inline: 2px; }
+.med-j:not(.wide) small { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .med-journeys.still-cards { grid-template-columns: 1fr; } .med-j.wide.tall { min-height: 150px; background-position: center 30%; } .med-j.wide.tall b { font-size: 20px; } .med-j.wide.tall small { font-size: 13px; }
 .med-screen.night { background: #070612; } .med-screen.night .mj-hero::after { background: linear-gradient(180deg, rgba(7,6,18,.4) 0%, rgba(7,6,18,0) 26%, rgba(7,6,18,.6) 68%, #070612 100%); }
 .still { position: fixed; inset: 0; max-width: 560px; margin: 0 auto; z-index: 140; background: #0c0a1a; color: #fff; display: flex; flex-direction: column; overflow: hidden; }

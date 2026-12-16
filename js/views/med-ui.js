@@ -30,7 +30,7 @@ export function medSheet(tab0 = null) {
   let tab = tab0 || (h < 10 ? 'morning' : h >= 21 || h < 4 ? 'night' : 'walk');
   const card = (id, name, desc, cls, mark) => `<button type="button" class="med-j ${cls}" data-mj="${id}" style="background-image:linear-gradient(180deg, rgba(20,12,40,0) 30%, rgba(20,12,40,.92) 78%), url(${medArt(id)})">${mark ? '<i class="med-now">מוצע עכשיו</i>' : ''}<b>${name}</b><small>${esc(desc)}</small></button>`;
   const body = () => (tab === 'coach'
-    ? `<p class="sub">הליכה עם אור כמאמנת אישית, 20 עד 45 דקות. היא שואלת, וחושבים תוך כדי הליכה.</p><div class="med-journeys">${MED_COACH.map((id) => card(id, MED_JOURNEYS[id].name, MED_JOURNEYS[id].desc, '', false)).join('')}</div>`
+    ? `<p class="sub">הליכה עם אור כמאמנת אישית, 20 עד 45 דקות. היא שואלת, וחושבים תוך כדי הליכה.</p><div class="med-journeys">${MED_COACH.map((id) => card(id, MED_JOURNEYS[id].name, MED_JOURNEYS[id].desc, id === 'guide' ? 'wide' : '', false)).join('')}</div>`
     : tab === 'walk'
     ? `<p class="sub">הליכה בחוץ, 20 עד 45 דקות. בוחרים מסע, ורואים מה מחכה בו.</p><div class="med-journeys">${MED_ALL.map((id) => card(id, MED_JOURNEYS[id].name, MED_JOURNEYS[id].desc, `${id === 'morning' || id === 'deep' ? 'wide' : ''} ${id === now ? 'on' : ''}`, id === now)).join('')}</div>`
     : `<p class="sub">${tab === 'morning' ? 'בישיבה, 15 עד 30 דקות, עם נשימה מונחית. שתי דרכים לפתוח את היום.' : 'בשכיבה, 15 עד 30 דקות, עם נשימה מונחית. בסוף המוזיקה ממשיכה עוד קצת ונעלמת לבד.'}</p>
