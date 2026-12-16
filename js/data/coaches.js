@@ -46,7 +46,7 @@ export const COACHES = {
     style: 'רגוע-סבלני', img: 'assets/coaches/mei.webp', face: 'assets/coaches/mei_face.webp',
   },
   or: {
-    id: 'or', name: 'אור', title: 'מלווה מדיטציה בתנועה', voice: 'קול ייעודי (ElevenLabs)', track: 'med', f: true,
+    id: 'or', name: 'אור', title: 'מלווה בדרך פנימה', voice: 'קול ייעודי (ElevenLabs)', track: 'med', f: true,
     bio: 'שקטה, חמה ונוכחת. מדברת מעט ומשאירה הרבה שקט: רעיון אחד לכל הליכה, והדרך עושה את השאר.',
     style: 'שקט-חם', img: 'assets/coaches/or.webp', face: 'assets/coaches/or_face.webp',
   },

@@ -23,7 +23,7 @@ const WD_SPREAD = { 2: [0, 3], 3: [0, 2, 4], 4: [0, 1, 3, 4], 5: [0, 1, 2, 3, 4]
 // שער האפליקציה: התחום של כל מאמן על הכרטיס שלו, ומספר המאמנים במילים
 const GATE_TILES = {
   gym: ['Gym', 'with Ori and Noa', ['ori', 'noa']], cali: ['Calisthenics', 'with Maya', ['maya']], run: ['Running', 'with Guy and Shira', ['guy', 'shira']],
-  hiit: ['HIIT', 'with Lia', ['lia']], pil: ['Pilates', 'with Lia', ['lia']], yoga: ['Yoga', 'with Yael', ['yael']], tai: ['Tai chi', 'with Mei', ['mei']], walk: ['Walking', 'with Shira', ['shira']], med: ['Moving meditation', 'with Or', ['or']], mob: ['Mobility', 'with Tamar', ['tamar']],
+  hiit: ['HIIT', 'with Lia', ['lia']], pil: ['Pilates', 'with Lia', ['lia']], yoga: ['Yoga', 'with Yael', ['yael']], tai: ['Tai chi', 'with Mei', ['mei']], walk: ['Walking', 'with Shira', ['shira']], med: ['Inward', 'with Or', ['or']], mob: ['Mobility', 'with Tamar', ['tamar']],
   mix: ['Combined', 'Several tracks a week', []],
 };
 
@@ -54,7 +54,7 @@ export const goalDesc = (goal, track) => (track === 'cali' && CALI_GOAL_DESC[goa
 const nWorkouts = (n, kind) => (n === 1 ? `1 × ${kind} ` : `${n} × ${kind}`);
 export const splitText = (gym, cali) => `${nWorkouts(gym, 'Gym')} + ${nWorkouts(cali, 'Calisthenics')}`;
 export const TRACKS = {
-  med: { name: 'Moving meditation', sub: 'A meditative walk with Or', desc: 'An outdoor walk with Or: one idea per walk — release, healing, connection, reset, gratitude or presence — a few words, plenty of silence, and music that shifts with the pace.' },
+  med: { name: 'Inward', sub: 'Walks, meditations and coaching with Or', desc: 'An outdoor walk with Or: one idea per walk — release, healing, connection, reset, gratitude or presence — a few words, plenty of silence, and music that shifts with the pace.' },
   gym: { name: 'Gym', sub: 'Weights, machines and running', desc: 'A strength and fitness plan with Ori or Noa: weights that update themselves, runs and a 3 km test.' },
   mix: { name: 'Combined', sub: 'Gym + calisthenics in the same week', desc: 'Some workouts in the gym with Ori or Noa, and some with bodyweight with Maya. Weights and ladders progress side by side, and you can set how many workouts of each kind — and add mobility workouts with Tamar too.' },
   run: { name: 'Running', sub: 'From a first 5 km to a half marathon', desc: 'A running plan with Guy or Shira: run-walk for beginners, easy runs, intervals and a long run that grows every week. Distance and pace by GPS, and a 3 km test once a month.' },
@@ -312,7 +312,7 @@ export function renderOnboarding(root, done) {
         <p class="sub">Exercises that don't suit your condition won't go into ${cls() ? 'your classes' : 'your mobility workouts'}.</p>${flagChips(d.flags)}${flagNotes(d.flags)}` : ''}`,
     // 8 — תזונה
     () => (med() ? html`<div class="eyebrow">Step 8 · Nutrition</div><div class="q">This track has no menu</div>
-      <p class="sub">Moving meditation is walking and quiet, with no calorie targets and no food diary. If you want nutrition coaching, choose another track in Settings and turn it on there.</p>`
+      <p class="sub">Inward is walking and quiet, with no calorie targets and no food log. For nutrition coaching, pick a different track in Settings and turn it on there.</p>`
     : html`<div class="eyebrow">Step 8 · Nutrition</div><div class="q">Want nutrition coaching too?</div>
       <p class="sub">A tailored daily menu, calorie and protein targets and a food log. It's optional, and you can turn it on or off anytime on the Nutrition screen.</p>
       <button class="nut-choice ${d.nutrition === true ? 'on' : ''}" data-nut="1"><div class="nc-ico">${icon('food')}</div><div><b>Yes, with nutrition</b><span>A few more short questions, and the menu is built from them.</span></div></button>

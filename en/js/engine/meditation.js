@@ -23,6 +23,12 @@ const SHAPES = {
   reset: { calm: 'ssbs', fast: 'bsbs', w: [1, 1, 1.1, 0.9], edge: [0.11, 0.13] },
   thanks: { calm: 'sssb', fast: 'sbsb', w: [0.9, 1, 1, 1.1], edge: [0.12, 0.12] },
   presence: { calm: 'ssss', fast: 'sbsb', w: [1, 1, 1, 1], edge: [0.14, 0.14] },
+  // קואוצ'ינג עם אור (16.12.2026): מטרה — מחשבה ותנופה לצעד הראשון · אומץ — פוגשים את הפחד בקצב, ונרגעים כשבוחרים צעד
+  // החלטה — שתי הדרכים בקצב, וההחלטה ברוגע · חזון — חלומי, והסוף פתוח וקדימה
+  goal: { calm: 'ssbb', fast: 'sbbp', w: [1, 1, 1, 1.1], edge: [0.12, 0.1] },
+  courage: { calm: 'sbbs', fast: 'bpbs', w: [1, 1.1, 1, 0.9], edge: [0.12, 0.12] },
+  decide: { calm: 'ssbs', fast: 'sbbs', w: [1, 1, 1.1, 0.9], edge: [0.12, 0.13] },
+  vision: { calm: 'sssb', fast: 'sbsb', w: [1, 1, 1, 1.1], edge: [0.13, 0.12] },
 };
 const KIND = { s: 'stroll', b: 'brisk', p: 'power' }, KIND_NAME = { stroll: 'calm walk', brisk: 'brisk walk', power: 'power walk' };
 const seg = (kind, sec, label, point) => ({ kind, sec, label, ...(point ? { point } : {}) });
@@ -48,7 +54,14 @@ export function buildMedSession(journey = 'release', { minutes = 30, pace = 'cal
   const segs = [seg('warm', warm, 'Opening at a slow walk', 'Opening'),
     ...kinds.map((k, i) => seg(k, parts[i], `${MED_POINTS[j][i]} · ${KIND_NAME[k]}`, MED_POINTS[j][i])),
     seg('cool', cool, 'Closing at a slow walk', 'Closing')];
-  return { type: 'med', walk: true, med: j, medPace: pc, effort: medEffort(j, pc), name: `Meditative walk · ${MED_JOURNEYS[j].name}`, icon: MED_JOURNEYS[j].icon, segs, totalSec: segs.reduce((t, s) => t + s.sec, 0), pace: {}, lvl: 0 };
+  return { type: 'med', walk: true, med: j, medPace: pc, effort: medEffort(j, pc), name: `Inward · ${MED_JOURNEYS[j].name}`, icon: MED_JOURNEYS[j].icon, segs, totalSec: segs.reduce((t, s) => t + s.sec, 0), pace: {}, lvl: 0 };
+}
+// שאלת ההמשך בקואוצ'ינג (16.12.2026): האם לומר אותה עכשיו. נאמרת פעם אחת לחלק (said), כשעברה מחצית מהזמן שלו (inSeg לפי השעון של האימון —
+// הזמן שהדף ישן לא נספר, כך שחזרה מדף רדום או מהשהיה לא "מקדמת" אותה), לא בהשהיה, לא כשנשארו פחות מ-30 שניות (משפט החלק הבא היה קוטע אותה),
+// ולא ב-20 השניות שאחרי משפט הכוונת קצב או "חצי דרך" (lastCueAt) — מחכים.
+export const FOLLOW_GAP = 20000, FOLLOW_QUIET = 30000;
+export function medFollowDue({ key, said, paused, inSeg, sec, now, lastCueAt = 0 }) {
+  return !!key && !said && !paused && sec > 0 && inSeg >= sec / 2 && sec - inSeg > 30 && now - lastCueAt >= FOLLOW_GAP;
 }
 // המסע של השבוע: מתחלף כל שבוע, לפי הסדר
 export const weekJourney = (weekIdx = 0) => MED_ORDER[((weekIdx % MED_ORDER.length) + MED_ORDER.length) % MED_ORDER.length];
@@ -62,7 +75,7 @@ export function buildMedSessions(profile, n, { blockIndex = 0, weekInBlock = 0 }
 }
 
 // מדיטציה בתנועה כמסלול ראשי: 2–6 הליכות בשבוע; המסע של השבוע ואחריו הבאים בתור. בלי רמות — הקצב והאורך נבחרים (profile.medPace / medMin)
-export const MED_PHASE = { id: 'med', name: 'Moving meditation', desc: 'Meditative walks with Or. Each week a different journey opens the week: release, healing, connection, reset, gratitude and presence.' };
+export const MED_PHASE = { id: 'med', name: 'Inward', desc: 'Walks with Or. Each week a different journey opens the week: release, healing, connection, reset, gratitude and presence.' };
 export const MED_WEEKS = [{ name: 'Week one', rpe: 3, volume: 1, load: 1 }, { name: 'Week two', rpe: 3, volume: 1, load: 1 }, { name: 'Week three', rpe: 3, volume: 1, load: 1 }, { name: 'Week four', rpe: 3, volume: 1, load: 1 }];
 export function buildMedWeek(profile, { blockIndex = 0, weekInBlock = 0, days = null } = {}) {
   const n = days ?? Math.min(6, Math.max(2, profile.days || 3));

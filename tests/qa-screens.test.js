@@ -78,8 +78,8 @@ test('היכרות HIIT: רמת ברירת המחדל היא אחת מהאפשר
 
 test('המדריך: מדיטציה בתנועה ברשימת המסלולים, ושקף משלה', () => {
   const g = read('js/views/guide.js');
-  assert.match(g, /הליכה, מדיטציה בתנועה, HIIT/);
-  assert.match(g, /id: 'med', title: 'מדיטציה בתנועה'/);
+  assert.match(g, /הליכה, הדרך פנימה, HIIT/);
+  assert.match(g, /id: 'med', title: 'הדרך פנימה'/);
   assert.match(g, /COACHES\.or\.img/);
   assert.ok(existsSync(new URL('../assets/coaches/or.webp', import.meta.url)));
 });

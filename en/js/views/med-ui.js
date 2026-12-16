@@ -3,7 +3,7 @@
 import { html, esc, on, sheet, icon, el } from '../ui/dom.js';
 import { get, set } from '../store.js';
 import { COACHES } from '../data/coaches.js';
-import { MED_JOURNEYS, MED_ALL, MED_ABOUT } from '../data/med-lines.js';
+import { MED_JOURNEYS, MED_ALL, MED_COACH, MED_ABOUT } from '../data/med-lines.js';
 import { buildMedSession, weekJourney, MED_EFFORT, MED_MINUTES, MED_PACES } from '../engine/meditation.js';
 import { MJ_PATHS, MJ_STAGES, MJ_WEEKS, MJ_LEVELS, MJ_TIMES, MJ_DEFAULT, MJ_STAGE_LINES, mjTimeOf, mjOf, mjAt, mjWeekPlan, mjStats, mjStillsDone, mjStills } from '../engine/med-journey.js';
 import { say, stop, unlock, useCoach } from '../coach/voice.js';
@@ -19,22 +19,24 @@ function ensureArt(scope) {
   scope.querySelectorAll('.med-head img').forEach((im) => { im.addEventListener('error', () => { const n = Number(im.dataset.n || 0); if (n < 3) { im.dataset.n = n + 1; setTimeout(() => { im.src = `${COACHES.or.face}?r=${n + 1}`; }, 1200 * (n + 1)); } }); });
 }
 export const medCardHtml = () => html`<button class="med-card" data-act="med" style="background-image:linear-gradient(100deg, rgba(30,18,60,.25), rgba(30,18,60,.86) 62%), url(${medArt('thanks')})"><img src="${COACHES.or.face}" alt="" loading="lazy">
-  <span><b>Meditation with  ${esc(COACHES.or.name)}</b><small>Meditative walks · Morning meditation · Night meditation</small></span>${icon('play', 'width="20" height="20"')}</button>`;
+  <span><b>Inward, with ${esc(COACHES.or.name)}</b><small>Walks · Coaching · Morning meditation · Night meditation</small></span>${icon('play', 'width="20" height="20"')}</button>`;
 
 const KIND_TXT = (k) => (k === 'brisk' ? 'brisk walk' : k === 'power' ? 'power walk' : k === 'stroll' ? 'calm walk' : 'slow walk');
 
-// חלונית המדיטציות: שלוש לשוניות לפי זמן — הליכה (שבעת המסעות), בוקר (שתי מדיטציות בישיבה), לילה (מדיטציה בשכיבה).
-// הלשונית שנפתחת: לפני עשר בבוקר — בוקר; אחרי תשע בערב — לילה; אחרת — הליכה. המסע שמוצע עכשיו מסומן.
+// חלונית "הדרך פנימה": ארבע לשוניות — הליכה (המסעות), קואוצ'ינג (ארבע הליכות עם אור כמאמנת אישית, 16.12.2026), בוקר (מדיטציות בישיבה), לילה (בשכיבה).
+// הלשונית שנפתחת (קואוצ'ינג לא נפתחת לבד): לפני עשר בבוקר — בוקר; אחרי תשע בערב — לילה; אחרת — הליכה. המסע שמוצע עכשיו מסומן.
 export function medSheet(tab0 = null) {
   const s = get(), h = new Date().getHours(), now = h < 10 ? 'morning' : weekJourney((s.plan?.blockIndex || 0) * 4 + (s.plan?.weekInBlock || 0));
   let tab = tab0 || (h < 10 ? 'morning' : h >= 21 || h < 4 ? 'night' : 'walk');
   const card = (id, name, desc, cls, mark) => `<button type="button" class="med-j ${cls}" data-mj="${id}" style="background-image:linear-gradient(180deg, rgba(20,12,40,0) 30%, rgba(20,12,40,.92) 78%), url(${medArt(id)})">${mark ? '<i class="med-now">Suggested now</i>' : ''}<b>${name}</b><small>${esc(desc)}</small></button>`;
-  const body = () => (tab === 'walk'
+  const body = () => (tab === 'coach'
+    ? `<p class="sub">A walk with Or as a personal coach, 20 to 45 min. She asks, and the thinking happens while walking.</p><div class="med-journeys">${MED_COACH.map((id) => card(id, MED_JOURNEYS[id].name, MED_JOURNEYS[id].desc, '', false)).join('')}</div>`
+    : tab === 'walk'
     ? `<p class="sub">An outdoor walk, 20 to 45 minutes. Choose a journey, and see what's waiting in it.</p><div class="med-journeys">${MED_ALL.map((id) => card(id, MED_JOURNEYS[id].name, MED_JOURNEYS[id].desc, `${id === 'morning' ? 'wide' : ''} ${id === now ? 'on' : ''}`, id === now)).join('')}</div>`
     : `<p class="sub">${tab === 'morning' ? 'Sitting, 15 to 30 minutes, with guided breathing. Two ways to open the day.' : 'Lying down, 15 to 30 minutes, with guided breathing. At the end the music stays a little longer and fades out on its own.'}</p>
       <div class="med-journeys still-cards">${STILL_ALL.filter((id) => STILL[id].when === tab).map((id) => card(id, STILL[id].name, STILL[id].desc, 'wide tall', false)).join('')}</div>`);
-  sheet(html`<div class="med-head"><img src="${COACHES.or.face}" alt=""><div><div class="eyebrow">Meditation</div><div class="h1" style="font-size:22px">with ${esc(COACHES.or.name)}</div></div></div>
-    <div class="seg med-tabs" data-mtab>${[['walk', 'Effort:'], ['morning', 'Morning'], ['night', 'Night']].map(([k, v]) => `<button type="button" data-v="${k}" class="${tab === k ? 'on' : ''}">${v}</button>`).join('')}</div>
+  sheet(html`<div class="med-head"><img src="${COACHES.or.face}" alt=""><div><div class="eyebrow">Inward</div><div class="h1" style="font-size:22px">with ${esc(COACHES.or.name)}</div></div></div>
+    <div class="seg med-tabs" data-mtab>${[['walk', 'Effort:'], ['coach', 'Coaching'], ['morning', 'Morning'], ['night', 'Night']].map(([k, v]) => `<button type="button" data-v="${k}" class="${tab === k ? 'on' : ''}">${v}</button>`).join('')}</div>
     <div data-mbody>${body()}</div>`, {
     onMount(sh, close) {
       ensureArt(sh);
@@ -83,7 +85,7 @@ export function journeyScreen(journey, closeSheet) {
   const root = el(html`<div class="med-screen" role="dialog" aria-modal="true" aria-label="${esc(J.name)}">
     <div class="mj-scroll">
       <div class="mj-hero" style="background-image:url(${medArt(journey, false)})"><button class="icon-btn mj-back" data-mback aria-label="Back to the journeys">${icon('close', 'width="20" height="20"')}</button>
-        <div class="mj-title"><div class="eyebrow">Moving meditation · with ${esc(COACHES.or.name)}</div><div class="mj-name">${esc(J.name)}</div><div class="mj-desc">${esc(J.desc)}</div></div></div>
+        <div class="mj-title"><div class="eyebrow">${J.coach ? 'Coaching' : 'Inward'}  · with ${esc(COACHES.or.name)}</div><div class="mj-name">${esc(J.name)}</div><div class="mj-desc">${esc(J.desc)}</div></div></div>
       <div class="mj-body">
         <p class="mj-about">${esc(about)}</p>
         <div class="mj-pick"><label class="field"><span>How long? (minutes)</span><div class="seg" data-mmin>${MED_MINUTES.map((v) => `<button type="button" data-v="${v}" class="${minutes === v ? 'on' : ''}">${v}</button>`).join('')}</div></label>
@@ -121,7 +123,7 @@ export function journeySetup(onStart, preset = {}) {
   const root = el(html`<div class="med-screen" role="dialog" aria-modal="true" aria-label="My Journey">
     <div class="mj-scroll">
       <div class="mj-hero short" data-hero style="background-image:url(${medArt(MJ_PATHS[c.path].art, false)})"><button class="icon-btn mj-back" data-mback aria-label="Close">${icon('close', 'width="20" height="20"')}</button>
-        <div class="mj-title"><div class="eyebrow">Moving meditation · with ${esc(COACHES.or.name)}</div><div class="mj-name">My Journey</div><div class="mj-desc">A spiritual journey in stages that also builds walking fitness</div></div></div>
+        <div class="mj-title"><div class="eyebrow">Inward · with ${esc(COACHES.or.name)}</div><div class="mj-name">My Journey</div><div class="mj-desc">A spiritual journey in stages that also builds walking fitness</div></div></div>
       <div class="mj-body">
         <div class="field"><span>Which path?</span><div class="mjp-list">${Object.entries(MJ_PATHS).map(([k, v]) => `<button type="button" class="mjp ${c.path === k ? 'on' : ''}" data-path="${k}" style="background-image:linear-gradient(90deg, rgba(12,10,26,.05), rgba(12,10,26,.82) 60%), url(${medArt(v.art)})"><b>${v.name}</b><small>${v.desc}</small></button>`).join('')}</div></div>
         <div class="mj-pick">

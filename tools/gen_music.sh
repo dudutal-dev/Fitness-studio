@@ -131,15 +131,25 @@ P[medbeat_15]="$PB Rhythmic tribal walking groove at 108 bpm: driving hand drums
 P[medbeat_16]="$PB Shamanic downtempo groove at 104 bpm: deep tribal toms and shakers, a jaw harp riff, didgeridoo drone, a bouncing warm bass, mbira and guitar patterns, swirling evolving synth textures. Ritual dance around a fire, hypnotic and warm. Short intro and fade out ending."
 P[medbeat_17]="$PB Organic psybient groove at 110 bpm: a soft steady kick with darbuka-style hand percussion and wooden clicks, an oud riff with dub echo, handpan rhythm, a squelchy rolling bassline, bansuri flute calls, glowing pads. Mystical, flowing, steadily driving. Short intro and fade out ending."
 P[medbeat_18]="$PB Earthy tribal folktronica at 106 bpm: frame drums and hand claps far in the back over a round kick, fingerpicked guitar riff, marimba melody, deep dub bass, a breathy flute, bubbling psychedelic synth arpeggios with delay. Joyful, grounded, trance-like walking pulse. Short intro and fade out ending."
+# קואוצ'ינג עם אור (16.12.2026): אותה משפחה אורגנית, אבל חמה, צלולה ומעוררת השראה — מוזיקה שאפשר לחשוב איתה. בלי אפקטים חדים. LEN=300000
+# הרצה: LEN=300000 HP=35 tools/gen_music.sh coachcalm_1 …   (REPROCESS=1: רק עיבוד מחדש מהקובץ שכבר הופק ב-assets/_src/music, בלי הפקה חדשה)
+# alimiter עם level=disabled — בלי זה הוא מנרמל חזרה ל-0dB, והשיאים עברו את 1.0 — HP=35: חיתוך מתחת ל-35 הרץ ומגביל עוצמה (כמו ברצועות medcalm_15–18), בלי soften_music.sh
+CO="Instrumental only, no vocals, original composition. Warm, hopeful and inspiring organic folktronica for a reflective coaching walk outdoors: acoustic instruments over gentle warm electronic production, clear and uplifting, spacious enough to think. $NS Soft intro and a long fade out."
+P[coachcalm_1]="$CO Gentle reflective groove at 86 bpm: fingerpicked nylon guitar, soft felt piano phrases, a warm round bass, a soft frame-drum pulse, glowing pads that slowly open up. Like a quiet walk at sunrise with a clear head."
+P[coachcalm_2]="$CO Calm hopeful downtempo at 82 bpm: kalimba and harp patterns interlocking, a breathy wooden flute melody, soft brushed hand percussion, warm cello-like pad swells. Like an open path with good light."
+P[coachcalm_3]="$CO Thoughtful organic downtempo at 88 bpm: oud and acoustic guitar in a tender dialogue, marimba accents, a soft steady kick far in the back, warm evolving pads. Calm confidence, warm and grounded."
+P[coachbeat_1]="$CO Driving uplifting walking groove at 110 bpm: fingerpicked guitar riff, a steady soft four-on-the-floor kick with organic hand drums, a rolling warm bass, a bright kalimba hook, swelling pads. Momentum and determination."
+P[coachbeat_2]="$CO Confident organic groove at 106 bpm: handpan rhythm, djembe and frame drums over a rounded kick, a melodic warm bass line, wooden flute calls, soft rising strings. Like walking toward something that matters."
+P[coachbeat_3]="$CO Bright inspiring folktronica at 112 bpm: mbira and guitar interlocking patterns, a soft house-like organic beat, deep warm bass, piano chords that lift, airy pads. Hopeful, strong, forward-moving."
 LEN=${LEN:-210000}
 names=("$@"); [ ${#names[@]} -eq 0 ] && names=(yoga_1 yoga_2 pil_1 pil_2 mob_1 mob_2)
 one() {
   local n=$1 raw=assets/_src/music/$1.mp3
-  curl -sS --fail -X POST "https://api.elevenlabs.io/v1/music?output_format=mp3_44100_192" -H "xi-api-key: ${ELEVENLABS_API_KEY:-dummy}" -H "Content-Type: application/json" \
+  [ -n "$REPROCESS" ] && [ -f "$raw" ] || curl -sS --fail -X POST "https://api.elevenlabs.io/v1/music?output_format=mp3_44100_192" -H "xi-api-key: ${ELEVENLABS_API_KEY:-dummy}" -H "Content-Type: application/json" \
     --data "$(python3 -c 'import json,sys; print(json.dumps({"prompt": sys.argv[1], "music_length_ms": int(sys.argv[2]), "model_id": "music_v1", "force_instrumental": True}))' "${P[$n]}" "$LEN")" -o "$raw"
   local d; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$raw")
   local fo; fo=$(python3 -c "print(max(0, float('$d') - 6))")
-  ffmpeg -hide_banner -loglevel error -y -i "$raw" -af "loudnorm=I=-18:TP=-2:LRA=11,afade=t=in:d=2.5,afade=t=out:st=$fo:d=6" -ar 44100 -ac 2 -c:a libmp3lame -b:a 128k "assets/music/$n.mp3"
+  ffmpeg -hide_banner -loglevel error -y -i "$raw" -af "${HP:+highpass=f=$HP,highpass=f=$HP,}loudnorm=I=-18:TP=-2:LRA=11,afade=t=in:d=2.5,afade=t=out:st=$fo:d=6${HP:+,alimiter=limit=0.79:level=disabled}" -ar 44100 -ac 2 -c:a libmp3lame -b:a 128k "assets/music/$n.mp3"
   echo "$n ✓"
 }
 i=0

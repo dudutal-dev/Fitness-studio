@@ -265,13 +265,13 @@ function toCali(track, cali, rerender) {
 function after(track, rerender) {
   const p = get().profile;
   unlock(); stop(); say(track === 'med' ? 'med_j_begin' : track === 'pil' ? 'pil_hello' : track === 'walk' ? 'walk_hello' : `hello_${p.coach}`, { priority: true });
-  toast(track === 'med' ? `You switched to the Moving meditation track with  ${COACHES.or.name}. This track has no nutrition menu.` : track === 'walk' ? `Switched to the walking track with ${COACHES.shira.name}` : track === 'tai' ? `You've switched to the tai chi track with ${COACHES.mei.name}` : track === 'yoga' ? `You've switched to the yoga track with ${COACHES.yael.name}` : track === 'pil' ? `You've switched to the Pilates track with ${COACHES.lia.name}` : track === 'hiit' ? `You've switched to the HIIT track with ${COACHES.lia.name}` : track === 'run' ? `You've switched to the running track with ${COACHES[p.coach].name}` : track === 'mob' ? `You've switched to the mobility & flexibility track with ${COACHES.tamar.name}` : track === 'cali' ? `You've switched to the calisthenics track with ${COACHES.maya.name}` : track === 'mix' ? `Combined track: ${COACHES[p.coach].name} in the gym, ${COACHES.maya.name} for calisthenics` : `You've switched to the gym track with ${COACHES[p.coach].name}`, 3600);
+  toast(track === 'med' ? `You switched to the Inward track with ${COACHES.or.name}. This track has no nutrition menu.` : track === 'walk' ? `Switched to the walking track with ${COACHES.shira.name}` : track === 'tai' ? `You've switched to the tai chi track with ${COACHES.mei.name}` : track === 'yoga' ? `You've switched to the yoga track with ${COACHES.yael.name}` : track === 'pil' ? `You've switched to the Pilates track with ${COACHES.lia.name}` : track === 'hiit' ? `You've switched to the HIIT track with ${COACHES.lia.name}` : track === 'run' ? `You've switched to the running track with ${COACHES[p.coach].name}` : track === 'mob' ? `You've switched to the mobility & flexibility track with ${COACHES.tamar.name}` : track === 'cali' ? `You've switched to the calisthenics track with ${COACHES.maya.name}` : track === 'mix' ? `Combined track: ${COACHES[p.coach].name} in the gym, ${COACHES.maya.name} for calisthenics` : `You've switched to the gym track with ${COACHES[p.coach].name}`, 3600);
   rerender();
 }
 
 // ───── המלצת המערכת (הגדרות) ─────
 // אותה המלצה כמו בסוף ההיכרות: שאלה אחת על גישה לחדר כושר, והשאר מהפרופיל (מטרה, ימים, פציעות).
-const TRACK_NAME = { gym: 'Gym', cali: 'Calisthenics', mix: 'Combined', mob: 'Mobility', run: 'Running', hiit: 'HIIT', pil: 'Pilates', yoga: 'Yoga', tai: 'Tai chi', walk: 'Walking', med: 'Moving meditation' };
+const TRACK_NAME = { gym: 'Gym', cali: 'Calisthenics', mix: 'Combined', mob: 'Mobility', run: 'Running', hiit: 'HIIT', pil: 'Pilates', yoga: 'Yoga', tai: 'Tai chi', walk: 'Walking', med: 'Inward' };
 export function recommendSheet(rerender) {
   const p = get().profile;
   const cur = p.track || 'gym';

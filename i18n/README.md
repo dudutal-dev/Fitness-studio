@@ -54,6 +54,8 @@ and replaces it with the English from `i18n/en/<file>.json`. The result is writt
 | גיבוי | backup |
 | שיא אישי | personal record (PR) |
 | מאמן / מאמנת | coach (teacher for yoga and tai chi) |
+| הדרך פנימה (המסלול של אור: הליכות, מדיטציות וקואוצ'ינג) | Inward |
+| קואוצ'ינג (הליכה עם אור כמאמנת אישית) | coaching |
 
 Exercise names use the standard English gym / calisthenics / yoga / Pilates / tai chi names (Back squat, Romanian deadlift, Downward-facing dog,
 The Hundred, Cloud hands). Food names use the common English name; Israeli items keep their name when there is no English one (Bamba, Bissli, sabich).

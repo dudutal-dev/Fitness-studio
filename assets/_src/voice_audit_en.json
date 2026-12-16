@@ -15712,5 +15712,245 @@
   "text": "Ziv, your heart rate has recovered. You're ready for the next set.",
   "heard": "Your heart rate has recovered. You're ready for the next set",
   "ratio": 0.96
+ },
+ "or/med_goal_open": {
+  "state": "ok",
+  "text": "This walk is about a goal. ... Start slowly. ... Today we're not chasing anything. ... We choose one thing, and set out with it.",
+  "heard": "This walk is about a goal. Start slowly. Today, we're not chasing anything. We choose one thing and set out with it",
+  "ratio": 1.0
+ },
+ "or/med_goal_p1": {
+  "state": "ok",
+  "text": "A first question, and it's in no hurry. ... What do we really want to happen? ... Not what we should want. ... What we want. ... Let the answer rise, while the legs keep walking.",
+  "heard": "A first question, and it's in no hurry. What do we really want to happen? Not what we should want. What we want. Let the answer rise while the legs keep walking",
+  "ratio": 1.0
+ },
+ "or/med_goal_p1_b": {
+  "state": "ok",
+  "text": "If a few things came up, choose one. ... The one that makes the heart jump a little.",
+  "heard": "If a few things came up, choose one, the one that makes the heart jump a little",
+  "ratio": 1.0
+ },
+ "or/med_goal_p2": {
+  "state": "ok",
+  "text": "Now we ask: why does it matter? ... And again: and why does that matter? ... Each why goes one layer deeper. ... Until we reach something we can feel in the body.",
+  "heard": "Now we ask, why does it matter? And again, and why does that matter? Each why goes one layer deeper until we reach something we can feel in the body",
+  "ratio": 1.0
+ },
+ "or/med_goal_p2_b": {
+  "state": "ok",
+  "text": "This is the fuel of the goal. ... When it gets hard, come back to this answer.",
+  "heard": "This is the fuel of the goal. When it gets hard, come back to this answer",
+  "ratio": 1.0
+ },
+ "or/med_goal_p3": {
+  "state": "suspect",
+  "text": "And what's already here? ... A talent, someone who'll help, experience from a time before. ... No goal starts from zero. ... Every few steps, count one more thing that already exists.",
+  "heard": "And what's already here? A talent, someone who help, experience from a time before. No goal starts from zero. Every few steps, count one more thing that already exists",
+  "ratio": 0.97
+ },
+ "or/med_goal_p3_b": {
+  "state": "ok",
+  "text": "And what might get in the way? ... One thing. ... And what we'll do when it comes.",
+  "heard": "And what might get in the way? One thing. And what we'll do when it comes",
+  "ratio": 1.0
+ },
+ "or/med_goal_p4": {
+  "state": "ok",
+  "text": "And now the first step. ... Small enough to take today, or tomorrow morning. ... See it clearly: where, when, and for how long. ... This step is already the beginning.",
+  "heard": "And now the first step, small enough to take today or tomorrow morning. See it clearly where, when, and for how long. This step is already the beginning",
+  "ratio": 1.0
+ },
+ "or/med_goal_p4_b": {
+  "state": "ok",
+  "text": "Say it silently, in one sentence. ... And again. ... Now it's a decision.",
+  "heard": "Say it silently in one sentence. And again. Now it's a decision",
+  "ratio": 1.0
+ },
+ "or/med_goal_close": {
+  "state": "ok",
+  "text": "Slow down. ... A deep breath. ... One goal, one reason, and a first step. ... That's all it takes to begin.",
+  "heard": "Slow down. A deep breath, one goal, one reason, and a first step. That's all it takes to begin",
+  "ratio": 1.0
+ },
+ "or/med_courage_open": {
+  "state": "ok",
+  "text": "This walk is about courage. ... Start slowly. ... Courage isn't the absence of fear. ... Courage is walking, even when fear walks alongside.",
+  "heard": "This walk is about courage. Start slowly. Courage isn't the absence of fear. Courage is walking even when fear walks alongside",
+  "ratio": 1.0
+ },
+ "or/med_courage_p1": {
+  "state": "ok",
+  "text": "There's something that's been put off for a while. ... A conversation, a decision, a step. ... We ask quietly: what's scary there? ... Give the fear a name, in one word. ... A fear with a name is already smaller.",
+  "heard": "There's something that's been put off for a while. A conversation, a decision, a step. We ask quietly, \"What's scary there?\" Give the fear a name in one word. A fear with a name is already smaller",
+  "ratio": 1.0
+ },
+ "or/med_courage_p1_b": {
+  "state": "ok",
+  "text": "What's the worst that could happen? ... And if it does, how would we cope?",
+  "heard": "What's the worst that could happen? And if it does, how would we cope?",
+  "ratio": 1.0
+ },
+ "or/med_courage_p2": {
+  "state": "ok",
+  "text": "Now pick up the pace. ... And notice: where does the fear sit in the body? ... In the chest, the belly, the throat. ... We don't chase it away. ... We breathe into it, and keep walking.",
+  "heard": "Now pick up the pace and notice where does the fear sit in the body? In the chest, the belly, the throat? We don't chase it away. We breathe into it and keep walking",
+  "ratio": 1.0
+ },
+ "or/med_courage_p2_b": {
+  "state": "ok",
+  "text": "The step is strong, and the breath is deep. ... The fear is here, and the legs are still walking. ... The body learns it can move like this too.",
+  "heard": "The step is strong and the breath is deep. The fear is here and the legs are still walking. The body learns it can move like this too",
+  "ratio": 1.0
+ },
+ "or/med_courage_p3": {
+  "state": "ok",
+  "text": "Every fear is trying to protect something. ... Dignity, safety, the heart. ... We ask: what is this fear protecting? ... We can thank it. ... And decide that this time, we keep going anyway.",
+  "heard": "Every fear is trying to protect something: dignity, safety, the heart. We ask, \"What is this fear protecting?\" We can thank it and decide that this time we keep going anyway",
+  "ratio": 1.0
+ },
+ "or/med_courage_p3_b": {
+  "state": "ok",
+  "text": "What would we do differently, if the fear were half as big?",
+  "heard": "What would we do differently if the fear were half as big?",
+  "ratio": 1.0
+ },
+ "or/med_courage_p4": {
+  "state": "ok",
+  "text": "And now one brave step. ... Not a leap. ... One small step, toward what scares us. ... A message, a question, a meeting. ... Choose it, and decide when.",
+  "heard": "And now one brave step, not a leap, one small step toward what scares us. A message, a question, a meeting. Choose it and decide when",
+  "ratio": 1.0
+ },
+ "or/med_courage_p4_b": {
+  "state": "ok",
+  "text": "Notice how it feels to choose courage. ... It feels exactly like this.",
+  "heard": "Notice how it feels to choose courage. It feels exactly like this",
+  "ratio": 1.0
+ },
+ "or/med_courage_close": {
+  "state": "ok",
+  "text": "Slow down. ... A long breath. ... The fear is still here, but it no longer leads. ... Courage is built in steps, just like this walk.",
+  "heard": "Slow down. A long breath. The fear is still here, but it no longer leads. Courage is built in steps, just like this walk",
+  "ratio": 1.0
+ },
+ "or/med_decide_open": {
+  "state": "ok",
+  "text": "This walk is about a decision. ... Start slowly. ... There's a question waiting for an answer. ... It doesn't need an answer right now. ... Just walk with it.",
+  "heard": "This walk is about a decision. Start slowly. There's a question waiting for an answer. It doesn't need an answer right now. Just walk with it",
+  "ratio": 1.0
+ },
+ "or/med_decide_p1": {
+  "state": "ok",
+  "text": "Say the question silently, in one sentence. ... As simple as possible. ... Sometimes, when the question is clear, half the answer is already here.",
+  "heard": "Say the question silently in one sentence, as simple as possible. Sometimes when the question is clear, half the answer is already here",
+  "ratio": 1.0
+ },
+ "or/med_decide_p1_b": {
+  "state": "ok",
+  "text": "And what happens if we don't decide at all? ... That's a decision too.",
+  "heard": "And what happens if we don't decide at all? That's a decision too",
+  "ratio": 1.0
+ },
+ "or/med_decide_p2": {
+  "state": "ok",
+  "text": "Now we walk down the first path. ... Imagine it's already been chosen. ... A month goes by. ... What do the mornings look like? ... What does the body feel? ... Just notice.",
+  "heard": "Now we walk down the first path. Imagine it's already been chosen. A month goes by. What do the mornings look like? What does the body feel? Just notice",
+  "ratio": 1.0
+ },
+ "or/med_decide_p2_b": {
+  "state": "ok",
+  "text": "Lightness, or heaviness? ... The body knows before the head.",
+  "heard": "Lightness or heaviness? The body knows before the head",
+  "ratio": 1.0
+ },
+ "or/med_decide_p3": {
+  "state": "ok",
+  "text": "And now the second path. ... The same picture, a month later. ... The mornings, the people, the feeling. ... Compare quietly, without judging.",
+  "heard": "And now the second path. The same picture a month later. The mornings, the people, the feeling. Compare quietly without judging",
+  "ratio": 1.0
+ },
+ "or/med_decide_p3_b": {
+  "state": "ok",
+  "text": "Which path brings us closer to who we want to be? ... Not to what's easy. ... To who we want to be.",
+  "heard": "Which path brings us closer to who we want to be? Not to what's easy, to who we want to be",
+  "ratio": 1.0
+ },
+ "or/med_decide_p4": {
+  "state": "ok",
+  "text": "And now, without thinking too much. ... If we had to choose this very moment, what does the heart choose? ... The first answer that comes up. ... Usually, it was already there.",
+  "heard": "And now, without thinking too much, if we had to choose this very moment, what does the heart choose? The first answer that comes up, usually it was already there",
+  "ratio": 1.0
+ },
+ "or/med_decide_p4_b": {
+  "state": "ok",
+  "text": "And what's the first step on the chosen path? ... Something small, that can be done today.",
+  "heard": "And what's the first step on the chosen path? Something small that can be done today",
+  "ratio": 1.0
+ },
+ "or/med_decide_close": {
+  "state": "ok",
+  "text": "Slow down. ... A deep breath. ... Even if the decision isn't settled yet, it's closer. ... The walk did its part.",
+  "heard": "Slow down. A deep breath. Even if the decision isn't settled yet, it's closer. The walk did its part",
+  "ratio": 1.0
+ },
+ "or/med_vision_open": {
+  "state": "ok",
+  "text": "This walk is about vision. ... Start slowly. ... Today we walk one year ahead. ... And from there, we write a letter to the one walking here today.",
+  "heard": "This walk is about vision. Start slowly. Today, we walk one year ahead, and from there, we write a letter to the one walking here today",
+  "ratio": 1.0
+ },
+ "or/med_vision_p1": {
+  "state": "ok",
+  "text": "Imagine: a year has passed. ... The same path, the same walk. ... But something has changed. ... The gaze is calmer, and the step more certain. ... Let the picture come into focus.",
+  "heard": "Imagine, a year has passed. The same path, the same walk, but something has changed. The gaze is calmer and the step more certain. Let the picture come into focus",
+  "ratio": 1.0
+ },
+ "or/med_vision_p1_b": {
+  "state": "ok",
+  "text": "Where are we? ... And who is alongside?",
+  "heard": "Where are we? And who is alongside?",
+  "ratio": 1.0
+ },
+ "or/med_vision_p2": {
+  "state": "ok",
+  "text": "Now one day from that year. ... From morning to evening. ... What's the work? ... What's done just for joy? ... Who's at the dinner table? ... See the details.",
+  "heard": "Now one day from that year, from morning to evening, what's the work? What's done just for joy? Who's at the dinner table? See the details",
+  "ratio": 1.0
+ },
+ "or/med_vision_p2_b": {
+  "state": "ok",
+  "text": "What's the happiest thing in that day? ... Stay with it for a few steps.",
+  "heard": "What's the happiest thing in that day? Stay with it for a few steps",
+  "ratio": 1.0
+ },
+ "or/med_vision_p3": {
+  "state": "ok",
+  "text": "And what changed along the way? ... One habit that was built. ... One thing that was let go. ... One brave decision. ... Look back from that year, and see the path.",
+  "heard": "And what changed along the way? One habit that was built. One thing that was let go. One brave decision. Look back from that year and see the path",
+  "ratio": 1.0
+ },
+ "or/med_vision_p3_b": {
+  "state": "ok",
+  "text": "What was the moment when everything started to move?",
+  "heard": "What was the moment when everything started to move?",
+  "ratio": 1.0
+ },
+ "or/med_vision_p4": {
+  "state": "ok",
+  "text": "And now the letter. ... From the one who is a year ahead, to the one walking here today. ... What does it say? ... One sentence of encouragement. ... One sentence of advice. ... And thanks, for the step that starts today.",
+  "heard": "And now the letter from the one who is a year ahead to the one walking here today. What does it say? One sentence of encouragement, one sentence of advice, and thanks for the step that starts today",
+  "ratio": 1.0
+ },
+ "or/med_vision_p4_b": {
+  "state": "ok",
+  "text": "Keep this sentence. ... It can be written down on the phone, once the walk is over.",
+  "heard": "Keep this sentence. It can be written down on the phone once the walk is over",
+  "ratio": 1.0
+ },
+ "or/med_vision_close": {
+  "state": "ok",
+  "text": "Slow down. ... A deep breath. ... This year starts now, with this step. ... And the letter is already on its way.",
+  "heard": "Slow down. A deep breath. This year starts now with this step, and the letter is already on its way",
+  "ratio": 1.0
  }
 }

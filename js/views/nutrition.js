@@ -51,7 +51,7 @@ export function renderNutrition(root) {
   if (p.track === 'med') {
     root.innerHTML = html`<div class="page-head"><div class="h1">תזונה</div></div>
       <div class="card nut-off"><div class="nc-ico">${icon('leaf')}</div><b style="font-size:19px">במסלול הזה אין תפריט</b>
-        <p class="sub" style="margin:8px 0 4px">מדיטציה בתנועה היא הליכה ושקט, בלי יעדי קלוריות ובלי יומן אכילה. מי שרוצה ליווי תזונה בוחר מסלול ראשי אחר ב"המסלול שלי", והתפריט חוזר כמו שהיה.</p></div>`;
+        <p class="sub" style="margin:8px 0 4px">"הדרך פנימה" היא הליכה ושקט, בלי יעדי קלוריות ובלי יומן אכילה. מי שרוצה ליווי תזונה בוחר מסלול ראשי אחר ב"המסלול שלי", והתפריט חוזר כמו שהיה.</p></div>`;
     return;
   }
   if (!wantsNutrition(p)) {

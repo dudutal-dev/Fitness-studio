@@ -46,7 +46,7 @@ test('השבוע נבנה דרך התוכנית הרגילה, עם שם השלב
   assert.equal(w0.sessions[0].run.med, 'morning');   // הולכים בבוקר: השבוע נפתח במסע הבוקר
   for (const s of [...w0.sessions, ...w5.sessions]) { assert.equal(s.run.segs.length, 6); assert.equal(s.run.totalSec, s.minutes * 60); assert.equal(s.track, 'med'); }
   assert.ok(w5.sessions.at(-1).long && w5.sessions.at(-1).minutes > 30);
-  const old = buildWeek(prof(null), { blockIndex: 0, weekInBlock: 0 }); assert.equal(old.mj, undefined); assert.equal(old.phase.name, 'מדיטציה בתנועה');
+  const old = buildWeek(prof(null), { blockIndex: 0, weekInBlock: 0 }); assert.equal(old.mj, undefined); assert.equal(old.phase.name, 'הדרך פנימה');
   const after = buildMjWeek(p, { blockIndex: 2, weekInBlock: 0 }); assert.ok(after.mj.done); assert.equal(after.mj.stage, 3);
 });
 

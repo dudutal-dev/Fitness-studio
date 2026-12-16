@@ -250,7 +250,7 @@ function withMob(profile, week, mobN, opt) {
 // המסלול הראשי מקבל את מה שנשאר (לפחות אימון אחד). מוביליטי ממשיך לעבוד דרך profile.mobN.
 // במסלול המשולב חדר הכושר והקליסתניקס כבר בפנים, ולכן הם לא נוספים אליו.
 export const EXTRA_TRACKS = ['yoga', 'pil', 'tai', 'hiit', 'walk', 'med', 'run', 'cali', 'gym'];
-const EXTRA_NAME = { yoga: 'יוגה', tai: 'טאי צ\'י', walk: 'הליכה', med: 'מדיטציה בתנועה', pil: 'פילאטיס', hiit: 'HIIT', run: 'ריצה', cali: 'קליסתניקס', gym: 'חדר כושר' };
+const EXTRA_NAME = { yoga: 'יוגה', tai: 'טאי צ\'י', walk: 'הליכה', med: 'הדרך פנימה', pil: 'פילאטיס', hiit: 'HIIT', run: 'ריצה', cali: 'קליסתניקס', gym: 'חדר כושר' };
 export const extraCoach = (profile, t) => (t === 'yoga' ? 'yael' : t === 'tai' ? 'mei' : t === 'walk' ? 'shira' : t === 'med' ? 'or' : t === 'pil' || t === 'hiit' ? 'lia' : t === 'run' ? profile.runCoach || 'guy' : t === 'cali' ? 'maya' : profile.gymCoach || 'ori');
 export const canExtra = (profile, t) => EXTRA_TRACKS.includes(t) && t !== profile.track && !(profile.track === 'mix' && (t === 'gym' || t === 'cali')) && (t !== 'cali' || !!profile.cali);
 export function extrasOf(profile) {

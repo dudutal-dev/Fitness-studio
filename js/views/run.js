@@ -3,7 +3,8 @@
 import { html, esc, on, sheet, toast, confetti, vibrate, icon, fmtTime, el, emi } from '../ui/dom.js';
 import { get, set, addXP, XP, pushEvent } from '../store.js';
 import { isWalk, walkTarget, paceVerdict } from '../engine/walking.js';
-import { medLine, MED_ANCHORS, MED_PACE } from '../data/med-lines.js';
+import { medFollowDue, FOLLOW_QUIET } from '../engine/meditation.js';
+import { medLine, medFollow, MED_ANCHORS, MED_PACE, MED_JOURNEYS } from '../data/med-lines.js';
 import { COACHES, demoVideo, demoPoster } from '../data/coaches.js';
 import { shareCard } from '../share-card.js';
 import { SEG_LABEL, fmtPace, runLevelFrom3k, next3kTarget, isRun } from '../engine/running.js';
@@ -13,7 +14,8 @@ import { sessionCoach } from '../engine/cali.js';
 import { say, sayNow, stop, onSpeaking, unlock, preload, useCoach } from '../coach/voice.js';
 import { musicOn, startMusic, stopMusic, setMusicMood } from '../coach/music.js';
 // המוזיקה בריצה: חימום ושחרור רגועים יותר, ובשאר הקטעים — מוזיקת ריצה
-const runMood = (kind, walk, med) => (med ? (kind === 'brisk' || kind === 'power' ? 'medbeat' : 'medcalm') : kind === 'warm' ? 'warm' : kind === 'cool' ? 'calm' : walk ? 'walk' : 'run');
+// קואוצ'ינג עם אור (16.12.2026): מוזיקה משלו — חמה וצלולה (coachcalm / coachbeat) במקום הפסיכדלית של המדיטציה
+const runMood = (kind, walk, med) => (med ? (MED_JOURNEYS[med]?.coach ? (kind === 'brisk' || kind === 'power' ? 'coachbeat' : 'coachcalm') : kind === 'brisk' || kind === 'power' ? 'medbeat' : 'medcalm') : kind === 'warm' ? 'warm' : kind === 'cool' ? 'calm' : walk ? 'walk' : 'run');
 import { gpsTracker, simplifyPath } from '../devices/gps.js';
 import { routeMap } from '../ui/map.js';
 import { track } from '../usage.js';
@@ -49,7 +51,7 @@ export function startRun(run, { day = null, coach: forced = null, extra = false 
   const mOn = () => (medS ? get().settings.medMusic !== false : musicOn());   // הליכה מודרכת: אותו מסך, עם הניסוחים, הקולות והמוזיקה של ההליכה
   const runCoach = COACHES[coach].track === 'run', demo = walkS ? 'outdoor_walk' : runCoach ? 'outdoor_run' : 'treadmill_run';
   preload(['run_warm', 'run_fast', 'run_easy', 'run_walk', 'run_steady', 'run_tempo', 'run_half', 'run_min', 'run_last', 'run_done', 'run_cool', 'run_km', 'run_3k', 'run_long', 'run_form', 'run_breathe', 'zone_up', 'zone_down', 'watch_on', 'n1', 'n2', 'n3',
-    ...(medS ? ['med_hello', 'med_done', ...MED_ANCHORS, ...Object.values(MED_PACE), ...[0, 1, 2, 3, 4, 5].map((n) => medLine(medS, n))] : []),
+    ...(medS ? ['med_hello', 'med_done', ...MED_ANCHORS, ...Object.values(MED_PACE), ...[0, 1, 2, 3, 4, 5].map((n) => medLine(medS, n)), ...[1, 2, 3, 4].map((n) => medFollow(medS, n)).filter(Boolean)] : []),
     ...(walkS && !medS ? ['walk_hello', 'walk_warm', 'walk_stroll', 'walk_brisk', 'walk_power', 'walk_last', 'walk_cool', 'walk_half', 'walk_form', 'walk_talk', 'walk_done', 'walk_pace_up', 'walk_pace_good', 'walk_pace_easy', 'walk_pace_hold', 'walk_no_gps', 'walk_count', 'walk_km', 'walk_free'] : [])].filter((k) => coachSays(k, coach)));
   const segs = run.segs;
   const hrMax = maxHrFor(profile);
@@ -76,7 +78,7 @@ export function startRun(run, { day = null, coach: forced = null, extra = false 
   const marks = [];   // מדיטציה: הנקודה של כל חלק במסע — היכן על המסלול היא התחילה (לסימון על מפת הסיום ובדף המסלול)
   let routeBlob = null;   // תמונת המסלול — נוצרת בסיום ונשמרת עם האימון
   const stamp = () => (stamp.at ||= new Date().toISOString());
-  let paceSegI = -1, paceWas = null, paceSince = 0, paceCooldown = 0, praised = false, blindSince = 0, blindSaid = false, counted = false;
+  let paceSegI = -1, paceWas = null, paceSince = 0, paceCooldown = 0, lastCueAt = 0, follow = null, followed = false, praised = false, blindSince = 0, blindSaid = false, counted = false;
   const hrRec = recorder(profile);
   let rscBase = null;
   const distM = () => {
@@ -190,6 +192,7 @@ export function startRun(run, { day = null, coach: forced = null, extra = false 
     else if (walkS) say(lastPower ? 'walk_last' : WALK_VOICE[sg.kind], { priority: !(i === 0 && elapsed === 0) });
     else say(isLastFast ? 'run_last' : runCoach && run.type === 'long' && sg.kind === 'steady' ? 'run_long' : SEG_VOICE[sg.kind], { priority: !(runCoach && run.type !== 'test' && i === 0 && elapsed === 0) && !(testT && sg.kind === 'cool') });   // אחרי המבדק: השחרור לא קוטע את "המבדק הושלם"
     tipped = false; praised = false; counted = false;
+    follow = medS ? medFollow(medS, i) : null; followed = false;   // קואוצ'ינג: שאלת ההמשך של החלק הזה
     if (medS && sg.point && sg.kind !== 'warm' && sg.kind !== 'cool') marks.push({ name: sg.point, pos: gps.status.ok && gps.here ? [...gps.here] : null, i });
     if (sg.kind === 'test') { testStart = elapsed; testStartDist = distM(); $('#testDone').style.display = ''; $('[data-act="skip"]').style.display = 'none'; }
     else { $('#testDone').style.display = 'none'; $('[data-act="skip"]').style.display = sg.kind === 'free' ? 'none' : ''; }
@@ -257,7 +260,9 @@ export function startRun(run, { day = null, coach: forced = null, extra = false 
     // נקודה שהתחילה לפני שהיה מיקום — מקבלת את המיקום הראשון שמגיע, כל עוד אנחנו באותו חלק
     if (medS && marks.length) { const mk = marks[marks.length - 1]; if (!mk.pos && mk.i === i && gps.status.ok && gps.here) mk.pos = [...gps.here]; }
     // מדיטציה: באמצע מקטע ארוך — משפט עיגון קצר אחד (חוזרים אל הצעדים / אל הנשימה)
-    if (medS && !tipped && sg.sec >= 300 && inSeg >= sg.sec / 2 && sg.sec - inSeg > 45) { tipped = true; say(MED_ANCHORS[i % MED_ANCHORS.length]); }
+    // קואוצ'ינג (16.12.2026): במחצית החלק — שאלת ההמשך במקום משפט העיגון; אחריה 30 שניות בלי הכוונת קצב
+    if (follow && medFollowDue({ key: follow, said: followed, paused, inSeg, sec: sg.sec, now, lastCueAt })) { followed = true; tipped = true; say(follow); paceCooldown = Math.max(paceCooldown, now + FOLLOW_QUIET); }
+    if (medS && !follow && !tipped && sg.sec >= 300 && inSeg >= sg.sec / 2 && sg.sec - inSeg > 45) { tipped = true; say(MED_ANCHORS[i % MED_ANCHORS.length]); }
     if (walkS && !medS && !tipped && inSeg > 90 && sg.sec >= 300 && ['stroll', 'brisk'].includes(sg.kind)) { tipped = true; say(sg.kind === 'brisk' ? 'walk_talk' : 'walk_form'); }
     const left = sg.sec - inSeg;
     // הליכה לפי הקצב מה-GPS: לאט מדי במקטע מהיר — מגבירים; מהר מדי במקטע רגוע — מאטים; ועל קצב טוב שנשמר — מילה טובה
@@ -271,16 +276,16 @@ export function startRun(run, { day = null, coach: forced = null, extra = false 
       // תגובה מהירה יותר (24.11.2026): אחרי חצי דקה במקטע, סטייה שנמשכת רבע דקה, ולא יותר מפעם בדקה
       if (v && inSeg > (medS ? 75 : 30) && left > (medS ? 40 : 15) && now > paceCooldown) {
         const held = now - paceSince, need = medS ? 25000 : 15000;
-        if (v === 'slow' && held > need) { say(K.up); paceCooldown = now + 60000 * slowDown; paceSince = now; }
-        else if (v === 'fast' && held > need) { say(K.easy); paceCooldown = now + 75000 * slowDown; paceSince = now; }
-        else if (v === 'over' && held > need + 5000) { say(K.hold); paceCooldown = now + 90000 * slowDown; paceSince = now; }
-        else if (v === 'ok' && held > 90000 && !praised && tgt?.max) { praised = true; say(K.good); paceCooldown = now + 60000 * slowDown; }
+        if (v === 'slow' && held > need) { say(K.up); lastCueAt = now; paceCooldown = now + 60000 * slowDown; paceSince = now; }
+        else if (v === 'fast' && held > need) { say(K.easy); lastCueAt = now; paceCooldown = now + 75000 * slowDown; paceSince = now; }
+        else if (v === 'over' && held > need + 5000) { say(K.hold); lastCueAt = now; paceCooldown = now + 90000 * slowDown; paceSince = now; }
+        else if (v === 'ok' && held > 90000 && !praised && tgt?.max) { praised = true; say(K.good); lastCueAt = now; paceCooldown = now + 60000 * slowDown; }
       }
     }
     // אין קליטת מיקום (מסך נעול, או בלי הרשאה): שירה לא רואה את הקצב — אומרת זאת פעם אחת, כדי שיהיה ברור למה אין הכוונה
     if (walkS && !blindSaid) {
       if (paused || gps.status.ok) blindSince = 0; else if (!blindSince) blindSince = now;
-      else if (now - blindSince > 75000 && inSeg > 20 && left > 20) { blindSaid = true; say(medS ? MED_PACE.blind : 'walk_no_gps'); }
+      else if (now - blindSince > 75000 && inSeg > 20 && left > 20) { blindSaid = true; lastCueAt = now; say(medS ? MED_PACE.blind : 'walk_no_gps'); }
     }
     $('#big').textContent = fmtTime(left);
     // סוף מקטע בהליכה: ספירה אחת רכה ורציפה (שלושה קליפים נפרדים נשמעו קטועים), שמסתיימת עם סוף המקטע
@@ -291,7 +296,7 @@ export function startRun(run, { day = null, coach: forced = null, extra = false 
       if (secLeft === 60 && sg.sec >= 180 && !medS) say('run_min');
       // סוף מקטע: בהליכה — ספירה אחת רכה ורציפה (שלושה קליפים נפרדים נשמעו קטועים); בריצה — כמו קודם
       if (!walkS && secLeft <= 3 && secLeft >= 1) sayNow([`n${secLeft}`]);
-      if (!saidHalf && !medS && totalPlanned > 600 && elapsed / 1000 >= totalPlanned / 2 && left > 4)   /* לא ברגע החלפת מקטע: משפט המקטע הבא היה מבטל אותו */ { saidHalf = true; say(walkS ? 'walk_half' : 'run_half'); }
+      if (!saidHalf && !medS && totalPlanned > 600 && elapsed / 1000 >= totalPlanned / 2 && left > 4)   /* לא ברגע החלפת מקטע: משפט המקטע הבא היה מבטל אותו */ { saidHalf = true; lastCueAt = now; say(walkS ? 'walk_half' : 'run_half'); }
     }
     // סוף המקטע. אם הדף היה מושהה (מסך נעול) והזמן עבר את סוף המקטע — העודף נזקף למקטע הבא, כדי שהאימון יישאר מסונכרן לשעון
     if (left <= 0) { nextSeg(); if (left < -1 && segs[i] !== sg) segStart = elapsed + left * 1000; }

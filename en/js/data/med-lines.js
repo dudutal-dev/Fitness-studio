@@ -14,6 +14,11 @@ export const MED_JOURNEYS = {
   reset: { name: 'Reset', icon: 'target', desc: 'A quiet head, and one intention for the rest of the day' },
   thanks: { name: 'Gratitude', icon: 'star', desc: 'Three good things, one in each part of the way' },
   presence: { name: 'Presence', icon: 'flame', desc: 'The senses, one by one — being here' },
+  // קואוצ'ינג עם אור (בקשת בעל המוצר, 16.12.2026): לא מדיטציה — אור שואלת, ושקט ארוך לחשוב בזמן ההליכה. לשונית משלהם בחלונית (MED_COACH)
+  goal: { name: 'Goal', icon: 'target', desc: 'Choose one thing, and leave with the first step', coach: true },
+  courage: { name: 'Courage', icon: 'flame', desc: 'What holds us back, and how we walk anyway', coach: true },
+  decide: { name: 'Decision', icon: 'sparkle', desc: 'Two paths, one walk, and an answer', coach: true },
+  vision: { name: 'Vision', icon: 'star', desc: 'A letter to myself, one year from now', coach: true },
 };
 // "הנקודות" של כל מסע — שם קצר לכל אחד מארבעת חלקי ההליכה (הרעיון שאור מדברת עליו שם). מופיעות בשם המקטע, ובסיום — על מפת המסלול.
 export const MED_POINTS = {
@@ -26,6 +31,10 @@ export const MED_POINTS = {
   reset: ['Counting steps', 'Four in, six out', 'Passing thoughts', 'One intention'],
   thanks: ['Thanks to the body', 'Thanks to a person', 'Thanks for the moment', 'Three good things'],
   presence: ['Touch', 'Sight', 'Hearing', 'All together'],
+  goal: ['What we really want', 'Why it matters', 'What\'s already here', 'A first step'],
+  courage: ['Naming it', 'Where in the body', 'What it protects', 'A brave step'],
+  decide: ['The question', 'The first path', 'The second path', 'The heart chooses'],
+  vision: ['A year ahead', 'One day there', 'What changed', 'The letter'],
 };
 // מסך המסע (בקשת בעל המוצר, 25.11.2026): מה מצפה במסע — פסקה אחת, ומשפט קצר לכל אחת מארבע הנקודות. מוצג לפני היציאה להליכה (views/med-ui.js)
 export const MED_ABOUT = {
@@ -47,9 +56,18 @@ export const MED_ABOUT = {
     ['One thing in the body that works without being asked.', 'One moment with someone who did some good.', 'Something small from today that almost slipped by.', 'Walk with all three, and the step gets lighter.']],
   presence: ['A slow walk that brings you back to here and now, through the senses: touch, sight and hearing, one by one, and then all together.',
     ['Feet on the ground, air on the face.', 'A soft, wide gaze: colour, shape, light and shadow.', 'The farthest sound, and then the nearest.', 'Touch, sight, sound and breath — in a single moment.']],
+  goal: ['A walk with a personal coach. Or asks, and the thinking happens while walking: what we really want, why it matters, and what\'s already here. By the end of the walk there is one clear goal, and the first step toward it.',
+    ['One question, in no hurry: what do we really want to happen?', 'Going down layer after layer, to the real reason.', 'Counting what already exists: strengths, people, experience.', 'A step small enough to take today.']],
+  courage: ['A walk to meet one fear, without running from it. We give it a name, feel it in the body at a brisk pace, understand what it protects, and choose one brave step.',
+    ['A fear with a name is already a smaller fear.', 'The fear in the body, and the legs keep walking.', 'Every fear protects something. We can thank it.', 'Not a leap. One small step, with a date.']],
+  decide: ['A walk for a dilemma that won\'t close. We say the question simply, walk a month ahead down each path, and listen to what the body feels. The heart chooses, and the head finds the first step.',
+    ['The question in one sentence, as simple as possible.', 'A month down the first path: the mornings, the people, the feeling.', 'The same picture, down the second path.', 'The first answer that comes up, and the step after it.']],
+  vision: ['A walk of vision. We walk one year ahead, see one day of life there and what changed along the way, and from there write a short letter to the one walking here today.',
+    ['The same path, a year later. Something has changed.', 'One day there, from morning to evening.', 'A habit that was built, and one thing left behind.', 'A sentence of encouragement, a sentence of advice, and thanks.']],
 };
 export const MED_ORDER = ['release', 'heal', 'connect', 'reset', 'thanks', 'presence'];   // הסבב השבועי
 export const MED_ALL = ['morning', 'energy', 'joy', ...MED_ORDER];   // כל המסעות, לפי הסדר שבחלונית הבחירה
+export const MED_COACH = ['goal', 'courage', 'decide', 'vision'];   // הליכות הקואוצ'ינג (16.12.2026): לשונית משלהן; לא ב-MED_ALL ולא בסבב השבועי
 
 const L = {
   // כללי
@@ -143,9 +161,57 @@ const L = {
   med_presence_p3: 'And now hearing. ... The farthest sound you can hear. ... Then the nearest. ... Your steps. Your breath. ... Every sound is happening now, in this moment only.',
   med_presence_p4: 'And now everything together. ... Touch, sight, sound, and breath. ... This is the only moment that truly exists. ... And you are already in it. ... There is nothing to add.',
   med_presence_close: 'Slow down. ... One breath, with your full attention. ... This presence is always available. ... A single step is enough to come back to it.',
+
+  // קואוצ'ינג עם אור (16.12.2026): משפט פתיחה לכל חלק + שאלת המשך (_b) שנאמרת באמצע החלק, ואחריה שקט ארוך לחשוב בזמן ההליכה
+  // מטרה
+  med_goal_open: 'This walk is about a goal. ... Start slowly. ... Today we\'re not chasing anything. ... We choose one thing, and set out with it.',
+  med_goal_p1: 'A first question, and it\'s in no hurry. ... What do we really want to happen? ... Not what we should want. ... What we want. ... Let the answer rise, while the legs keep walking.',
+  med_goal_p1_b: 'If a few things came up, choose one. ... The one that makes the heart jump a little.',
+  med_goal_p2: 'Now we ask: why does it matter? ... And again: and why does that matter? ... Each why goes one layer deeper. ... Until we reach something we can feel in the body.',
+  med_goal_p2_b: 'This is the fuel of the goal. ... When it gets hard, come back to this answer.',
+  med_goal_p3: 'And what\'s already here? ... A talent, someone who\'ll help, experience from a time before. ... No goal starts from zero. ... Every few steps, count one more thing that already exists.',
+  med_goal_p3_b: 'And what might get in the way? ... One thing. ... And what we\'ll do when it comes.',
+  med_goal_p4: 'And now the first step. ... Small enough to take today, or tomorrow morning. ... See it clearly: where, when, and for how long. ... This step is already the beginning.',
+  med_goal_p4_b: 'Say it silently, in one sentence. ... And again. ... Now it\'s a decision.',
+  med_goal_close: 'Slow down. ... A deep breath. ... One goal, one reason, and a first step. ... That\'s all it takes to begin.',
+  // אומץ
+  med_courage_open: 'This walk is about courage. ... Start slowly. ... Courage isn\'t the absence of fear. ... Courage is walking, even when fear walks alongside.',
+  med_courage_p1: 'There\'s something that\'s been put off for a while. ... A conversation, a decision, a step. ... We ask quietly: what\'s scary there? ... Give the fear a name, in one word. ... A fear with a name is already smaller.',
+  med_courage_p1_b: 'What\'s the worst that could happen? ... And if it does, how would we cope?',
+  med_courage_p2: 'Now pick up the pace. ... And notice: where does the fear sit in the body? ... In the chest, the belly, the throat. ... We don\'t chase it away. ... We breathe into it, and keep walking.',
+  med_courage_p2_b: 'The step is strong, and the breath is deep. ... The fear is here, and the legs are still walking. ... The body learns it can move like this too.',
+  med_courage_p3: 'Every fear is trying to protect something. ... Dignity, safety, the heart. ... We ask: what is this fear protecting? ... We can thank it. ... And decide that this time, we keep going anyway.',
+  med_courage_p3_b: 'What would we do differently, if the fear were half as big?',
+  med_courage_p4: 'And now one brave step. ... Not a leap. ... One small step, toward what scares us. ... A message, a question, a meeting. ... Choose it, and decide when.',
+  med_courage_p4_b: 'Notice how it feels to choose courage. ... It feels exactly like this.',
+  med_courage_close: 'Slow down. ... A long breath. ... The fear is still here, but it no longer leads. ... Courage is built in steps, just like this walk.',
+  // החלטה
+  med_decide_open: 'This walk is about a decision. ... Start slowly. ... There\'s a question waiting for an answer. ... It doesn\'t need an answer right now. ... Just walk with it.',
+  med_decide_p1: 'Say the question silently, in one sentence. ... As simple as possible. ... Sometimes, when the question is clear, half the answer is already here.',
+  med_decide_p1_b: 'And what happens if we don\'t decide at all? ... That\'s a decision too.',
+  med_decide_p2: 'Now we walk down the first path. ... Imagine it\'s already been chosen. ... A month goes by. ... What do the mornings look like? ... What does the body feel? ... Just notice.',
+  med_decide_p2_b: 'Lightness, or heaviness? ... The body knows before the head.',
+  med_decide_p3: 'And now the second path. ... The same picture, a month later. ... The mornings, the people, the feeling. ... Compare quietly, without judging.',
+  med_decide_p3_b: 'Which path brings us closer to who we want to be? ... Not to what\'s easy. ... To who we want to be.',
+  med_decide_p4: 'And now, without thinking too much. ... If we had to choose this very moment, what does the heart choose? ... The first answer that comes up. ... Usually, it was already there.',
+  med_decide_p4_b: 'And what\'s the first step on the chosen path? ... Something small, that can be done today.',
+  med_decide_close: 'Slow down. ... A deep breath. ... Even if the decision isn\'t settled yet, it\'s closer. ... The walk did its part.',
+  // חזון
+  med_vision_open: 'This walk is about vision. ... Start slowly. ... Today we walk one year ahead. ... And from there, we write a letter to the one walking here today.',
+  med_vision_p1: 'Imagine: a year has passed. ... The same path, the same walk. ... But something has changed. ... The gaze is calmer, and the step more certain. ... Let the picture come into focus.',
+  med_vision_p1_b: 'Where are we? ... And who is alongside?',
+  med_vision_p2: 'Now one day from that year. ... From morning to evening. ... What\'s the work? ... What\'s done just for joy? ... Who\'s at the dinner table? ... See the details.',
+  med_vision_p2_b: 'What\'s the happiest thing in that day? ... Stay with it for a few steps.',
+  med_vision_p3: 'And what changed along the way? ... One habit that was built. ... One thing that was let go. ... One brave decision. ... Look back from that year, and see the path.',
+  med_vision_p3_b: 'What was the moment when everything started to move?',
+  med_vision_p4: 'And now the letter. ... From the one who is a year ahead, to the one walking here today. ... What does it say? ... One sentence of encouragement. ... One sentence of advice. ... And thanks, for the step that starts today.',
+  med_vision_p4_b: 'Keep this sentence. ... It can be written down on the phone, once the walk is over.',
+  med_vision_close: 'Slow down. ... A deep breath. ... This year starts now, with this step. ... And the letter is already on its way.',
 };
 export const MED_LINES = L;
 export const MED_ANCHORS = ['med_a1', 'med_a2', 'med_a3', 'med_a4'];
 export const MED_PACE = { up: 'med_pace_up', easy: 'med_pace_easy', hold: 'med_pace_hold', good: 'med_pace_good', blind: 'med_no_gps' };
 // המשפט של כל מקטע במסע: i = מספר המקטע (0 = חימום, 1–4 = חלקי ההליכה, 5 = סיום)
 export const medLine = (journey, i) => `med_${journey}_${['open', 'p1', 'p2', 'p3', 'p4', 'close'][i]}`;
+// שאלת ההמשך של חלק בקואוצ'ינג (16.12.2026): נאמרת במחצית החלק (i = 1–4). null כשאין (כל המסעות שאינם קואוצ'ינג)
+export const medFollow = (journey, i) => { if (!(i >= 1 && i <= 4)) return null; const k = `${medLine(journey, i)}_b`; return L[k] ? k : null; };

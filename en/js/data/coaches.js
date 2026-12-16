@@ -46,7 +46,7 @@ export const COACHES = {
     style: 'Calm and patient', img: '../assets/coaches/mei.webp', face: '../assets/coaches/mei_face.webp',
   },
   or: {
-    id: 'or', name: 'Or', title: 'Moving-meditation guide', voice: 'Custom voice (ElevenLabs)', track: 'med', f: true,
+    id: 'or', name: 'Or', title: 'Guide on the Inward path', voice: 'Custom voice (ElevenLabs)', track: 'med', f: true,
     bio: 'Quiet, warm and present. She says little and leaves plenty of silence: one idea per walk, and the path does the rest.',
     style: 'Quiet and warm', img: '../assets/coaches/or.webp', face: '../assets/coaches/or_face.webp',
   },

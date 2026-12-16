@@ -265,13 +265,13 @@ function toCali(track, cali, rerender) {
 function after(track, rerender) {
   const p = get().profile;
   unlock(); stop(); say(track === 'med' ? 'med_j_begin' : track === 'pil' ? 'pil_hello' : track === 'walk' ? 'walk_hello' : `hello_${p.coach}`, { priority: true });
-  toast(track === 'med' ? `עברת למסלול מדיטציה בתנועה עם ${COACHES.or.name}. במסלול הזה אין תפריט תזונה.` : track === 'walk' ? `עברת למסלול הליכה עם ${COACHES.shira.name}` : track === 'tai' ? `עברת למסלול טאי צ'י עם ${COACHES.mei.name}` : track === 'yoga' ? `עברת למסלול יוגה עם ${COACHES.yael.name}` : track === 'pil' ? `עברת למסלול פילאטיס עם ${COACHES.lia.name}` : track === 'hiit' ? `עברת למסלול HIIT עם ${COACHES.lia.name}` : track === 'run' ? `עברת למסלול ריצה עם ${COACHES[p.coach].name}` : track === 'mob' ? `עברת למסלול מוביליטי וגמישות עם ${COACHES.tamar.name}` : track === 'cali' ? `עברת למסלול קליסתניקס עם ${COACHES.maya.name}` : track === 'mix' ? `מסלול משולב: ${COACHES[p.coach].name} בחדר הכושר, ${COACHES.maya.name} בקליסתניקס` : `עברת למסלול חדר הכושר עם ${COACHES[p.coach].name}`, 3600);
+  toast(track === 'med' ? `עברת למסלול "הדרך פנימה" עם ${COACHES.or.name}. במסלול הזה אין תפריט תזונה.` : track === 'walk' ? `עברת למסלול הליכה עם ${COACHES.shira.name}` : track === 'tai' ? `עברת למסלול טאי צ'י עם ${COACHES.mei.name}` : track === 'yoga' ? `עברת למסלול יוגה עם ${COACHES.yael.name}` : track === 'pil' ? `עברת למסלול פילאטיס עם ${COACHES.lia.name}` : track === 'hiit' ? `עברת למסלול HIIT עם ${COACHES.lia.name}` : track === 'run' ? `עברת למסלול ריצה עם ${COACHES[p.coach].name}` : track === 'mob' ? `עברת למסלול מוביליטי וגמישות עם ${COACHES.tamar.name}` : track === 'cali' ? `עברת למסלול קליסתניקס עם ${COACHES.maya.name}` : track === 'mix' ? `מסלול משולב: ${COACHES[p.coach].name} בחדר הכושר, ${COACHES.maya.name} בקליסתניקס` : `עברת למסלול חדר הכושר עם ${COACHES[p.coach].name}`, 3600);
   rerender();
 }
 
 // ───── המלצת המערכת (הגדרות) ─────
 // אותה המלצה כמו בסוף ההיכרות: שאלה אחת על גישה לחדר כושר, והשאר מהפרופיל (מטרה, ימים, פציעות).
-const TRACK_NAME = { gym: 'חדר כושר', cali: 'קליסתניקס', mix: 'משולב', mob: 'מוביליטי', run: 'ריצה', hiit: 'HIIT', pil: 'פילאטיס', yoga: 'יוגה', tai: 'טאי צ\'י', walk: 'הליכה', med: 'מדיטציה בתנועה' };
+const TRACK_NAME = { gym: 'חדר כושר', cali: 'קליסתניקס', mix: 'משולב', mob: 'מוביליטי', run: 'ריצה', hiit: 'HIIT', pil: 'פילאטיס', yoga: 'יוגה', tai: 'טאי צ\'י', walk: 'הליכה', med: 'הדרך פנימה' };
 export function recommendSheet(rerender) {
   const p = get().profile;
   const cur = p.track || 'gym';

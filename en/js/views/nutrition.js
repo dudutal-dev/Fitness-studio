@@ -51,7 +51,7 @@ export function renderNutrition(root) {
   if (p.track === 'med') {
     root.innerHTML = html`<div class="page-head"><div class="h1">Nutrition</div></div>
       <div class="card nut-off"><div class="nc-ico">${icon('leaf')}</div><b style="font-size:19px">This track has no menu</b>
-        <p class="sub" style="margin:8px 0 4px">Moving meditation is walking and quiet, with no calorie targets and no food log. If you want nutrition guidance, pick a different main track under "My track", and the menu comes back as it was.</p></div>`;
+        <p class="sub" style="margin:8px 0 4px">Inward is walking and quiet, with no calorie targets and no food log. For nutrition coaching, pick a different main track in "My track", and the menu comes back as it was.</p></div>`;
     return;
   }
   if (!wantsNutrition(p)) {
