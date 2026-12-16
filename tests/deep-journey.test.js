@@ -49,7 +49,7 @@ test('המשפטים מתפזרים בתוך המקטע: כל אחד פעם אח
 test('מוזיקה פסיכדלית עמוקה משלו, ואיור', () => {
   const run = read('js/views/run.js'), music = read('js/coach/music.js');
   assert.match(run, /MED_JOURNEYS\[med\]\?\.deep \? \(kind === 'brisk' \|\| kind === 'power' \? 'deepbeat' : 'deepcalm'\)/);
-  for (const [k, n] of [['deepcalm', 4], ['deepbeat', 3]]) { assert.match(music, new RegExp(`  ${k}: n\\('${k}', ${n}\\)`)); for (let i = 1; i <= n; i++) assert.ok(has(`assets/music/${k}_${i}.mp3`), `${k}_${i}`); }
+  for (const [k, to, from] of [['deepcalm', 8, 5], ['deepbeat', 6, 4]]) { assert.match(music, new RegExp(`  ${k}: n\\('${k}', ${to}, ${from}\\)`)); for (let i = from; i <= to; i++) assert.ok(has(`assets/music/${k}_${i}.mp3`), `${k}_${i}`); }
   assert.match(read('tools/gen_music.sh'), /P\[deepcalm_1\]="\$DP /);
   for (const f of ['deep.webp', 'deep_sq.webp', 'deep.mp4']) assert.ok(has(`assets/med/${f}`), f);
 });
