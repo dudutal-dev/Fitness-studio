@@ -11,7 +11,7 @@ const has = (p) => existsSync(new URL(p, root));
 const read = (p) => readFileSync(new URL(p, root), 'utf8');
 
 test('ארבע הליכות הקואוצ\'ינג: לשונית משלהן, לא בחלונית ההליכה ולא בסבב השבועי', () => {
-  assert.deepEqual(MED_COACH, ['goal', 'courage', 'decide', 'vision', 'calling']);
+  assert.deepEqual(MED_COACH, ['guide', 'goal', 'courage', 'decide', 'vision', 'calling']);
   for (const j of MED_COACH) {
     assert.equal(MED_JOURNEYS[j].coach, true, j); assert.ok(MED_JOURNEYS[j].name && MED_JOURNEYS[j].desc, j);
     assert.ok(!MED_ALL.includes(j) && !MED_ORDER.includes(j), j);
@@ -28,7 +28,7 @@ test('לכל חלק משפט פתיחה ושאלת המשך, עם הקלטה ב�
   for (const j of MED_COACH) {
     for (let i = 0; i < 6; i++) { const k = medLine(j, i); assert.ok(MED_LINES[k] && VOICE_LINES[k], k); assert.ok(has(`assets/voice/or/${k}.mp3`), k); }
     for (let i = 1; i <= 4; i++) { const k = medFollow(j, i); assert.equal(k, `${medLine(j, i)}_b`); assert.ok(VOICE_LINES[k], k); assert.ok(has(`assets/voice/or/${k}.mp3`), k); }
-    assert.equal(medFollow(j, 0), null); assert.equal(medFollow(j, 5), null);
+    if (j !== 'guide') { assert.equal(medFollow(j, 0), null); assert.equal(medFollow(j, 5), null); }   // המדריך: גם לפתיחה ולסיום (tests/guide-journey.test.js)
   }
   for (const j of MED_ALL.filter((x) => !MED_JOURNEYS[x].deep)) for (let i = 0; i < 6; i++) assert.equal(medFollow(j, i), null, `${j} ${i}`);
   for (const j of MED_COACH) for (const [k, t] of Object.entries(MED_LINES).filter(([k]) => k.startsWith(`med_${j}_`))) {
@@ -37,7 +37,7 @@ test('לכל חלק משפט פתיחה ושאלת המשך, עם הקלטה ב�
 });
 
 test('מבנה ההליכה: בקצב המהיר לפחות שני חלקים מהירים ושליש מההליכה', () => {
-  const want = { goal: ['ssbb', 'sbbp'], courage: ['sbbs', 'bpbs'], decide: ['ssbs', 'sbbs'], vision: ['sssb', 'sbsb'], calling: ['ssss', 'sbbs'] };
+  const want = { goal: ['ssbb', 'sbbp'], courage: ['sbbs', 'bpbs'], decide: ['ssbs', 'sbbs'], vision: ['sssb', 'sbsb'], calling: ['ssss', 'sbbs'], guide: ['ssss', 'sbbs'] };
   const K = { stroll: 's', brisk: 'b', power: 'p' };
   for (const j of MED_COACH) {
     assert.equal(medShape(j, 'calm').map((x) => K[x]).join(''), want[j][0]); assert.equal(medShape(j, 'fast').map((x) => K[x]).join(''), want[j][1]);

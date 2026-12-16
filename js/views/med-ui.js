@@ -81,7 +81,7 @@ export function journeyScreen(journey, closeSheet) {
     return `<div class="mj-top"><b>הדרך, חלק אחרי חלק</b><span class="ms-eff e${r.effort}">הליכה ${MED_EFFORT[r.effort]}</span></div>
       <div class="ms-bar">${r.segs.map((x) => `<i class="${x.kind}" style="flex:${x.sec}"></i>`).join('')}</div>
       <ol class="mj-way">${r.segs.map((x, i) => `<li><span class="dot ${x.kind}"></span><div><b>${esc(x.point)}</b><small>${KIND_TXT(x.kind)} · ${Math.round(x.sec / 60)} דק׳</small>
-        <p>${i === 0 ? `${esc(COACHES.or.name)} פותחת את המסע, בהליכה איטית.` : i === 5 ? 'מאטים, נשימה עמוקה, ומשפט אחד שלוקחים הביתה.' : esc(points[i - 1])}</p></div></li>`).join('')}</ol>`; };
+        <p>${i === 0 ? (J.openTxt ? esc(J.openTxt) : `${esc(COACHES.or.name)} פותחת את המסע, בהליכה איטית.`) : i === 5 ? (J.closeTxt ? esc(J.closeTxt) : 'מאטים, נשימה עמוקה, ומשפט אחד שלוקחים הביתה.') : esc(points[i - 1])}</p></div></li>`).join('')}</ol>`; };
   const root = el(html`<div class="med-screen" role="dialog" aria-modal="true" aria-label="${esc(J.name)}">
     <div class="mj-scroll">
       <div class="mj-hero" style="background-image:url(${medArt(journey, false)})"><button class="icon-btn mj-back" data-mback aria-label="חזרה למסעות">${icon('close', 'width="20" height="20"')}</button>

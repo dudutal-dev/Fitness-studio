@@ -15,7 +15,8 @@ import { say, sayNow, stop, onSpeaking, unlock, preload, useCoach } from '../coa
 import { musicOn, startMusic, stopMusic, setMusicMood } from '../coach/music.js';
 // המוזיקה בריצה: חימום ושחרור רגועים יותר, ובשאר הקטעים — מוזיקת ריצה
 // קואוצ'ינג עם אור (16.12.2026): מוזיקה משלו (coachcalm / coachbeat); המסע העמוק — פסיכדלית עמוקה יותר (deepcalm / deepbeat)
-const runMood = (kind, walk, med) => (med ? (MED_JOURNEYS[med]?.coach ? (kind === 'brisk' || kind === 'power' ? 'coachbeat' : 'coachcalm') : MED_JOURNEYS[med]?.deep ? (kind === 'brisk' || kind === 'power' ? 'deepbeat' : 'deepcalm') : kind === 'brisk' || kind === 'power' ? 'medbeat' : 'medcalm') : kind === 'warm' ? 'warm' : kind === 'cool' ? 'calm' : walk ? 'walk' : 'run');
+// מסע עם מוזיקה משלו (music: 'guide' ← guidecalm / guidebeat, 16.12.2026)
+const runMood = (kind, walk, med) => (med ? (MED_JOURNEYS[med]?.music ? MED_JOURNEYS[med].music + (kind === 'brisk' || kind === 'power' ? 'beat' : 'calm') : MED_JOURNEYS[med]?.coach ? (kind === 'brisk' || kind === 'power' ? 'coachbeat' : 'coachcalm') : MED_JOURNEYS[med]?.deep ? (kind === 'brisk' || kind === 'power' ? 'deepbeat' : 'deepcalm') : kind === 'brisk' || kind === 'power' ? 'medbeat' : 'medcalm') : kind === 'warm' ? 'warm' : kind === 'cool' ? 'calm' : walk ? 'walk' : 'run');
 import { gpsTracker, simplifyPath } from '../devices/gps.js';
 import { routeMap } from '../ui/map.js';
 import { track } from '../usage.js';
