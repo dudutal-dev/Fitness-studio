@@ -7,7 +7,7 @@ export const MED_JOURNEYS = {
   morning: { name: 'Morning', icon: 'bolt', desc: 'Wake up, breathe, and choose one thing for today' },
   // המסע העמוק (בקשת בעל המוצר, 16.12.2026): מסע רוחני ארוך שבו אור מדברת לאורך כל הדרך, כמו מסע האלבום ב"המדריך" —
   // הגעה, שחרור (הכי הרבה מילים), האור שבפנים, אחדות (רחב ושקט), חזרה לגוף ולשם, ואינטגרציה. מוזיקה משלו, עמוקה יותר (deepcalm / deepbeat)
-  deep: { name: 'The Deep Journey', icon: 'sparkle', desc: 'A long journey inward: release, light, oneness, and the way home', deep: true },
+  deep: { name: 'The Deep Journey', icon: 'sparkle', desc: 'A long journey inward: release, light, oneness, and the way home', deep: true, ownOpen: true },
   // שתי הליכות מעוררות ואנרגטיות (בקשת בעל המוצר, 25.11.2026) — הקצב כמעט כולו מהיר; לא בסבב השבועי
   energy: { name: 'Energy', icon: 'bolt', desc: 'Wake the body, and feel the power in it' },
   joy: { name: 'Joy', icon: 'star', desc: 'A light step, a small smile, and an open heart' },
@@ -26,7 +26,7 @@ export const MED_JOURNEYS = {
   calling: { name: 'Calling', icon: 'sparkle', desc: 'Listening to the inner voice, and hearing where it calls', coach: true },
   // המדריך (בקשת בעל המוצר, 16.12.2026): מסע רוחני בקואוצ'ינג, ברוח "המדריך" שבאלבום "תפילות פסיכדליות" — פותח בפרק הראשון שלו
   // (המדריך, התנוחה, הכניסה), ואור מדברת לאורך כל הדרך (כמו המסע העמוק: משפטי המשך בכל מקטע). מוזיקה משלו: guidecalm / guidebeat
-  guide: { name: 'The Guide', icon: 'sparkle', desc: 'A spiritual journey with Or as your guide: a gate of light, all things pass, the one consciousness, and the seed', coach: true, music: 'guide',
+  guide: { name: 'The Guide', icon: 'sparkle', desc: 'A spiritual journey with Or as your guide: a gate of light, all things pass, the one consciousness, and the seed', coach: true, music: 'guide', ownOpen: true,
     openTxt: 'The first chapter of the guide: the guide, the posture, and passing through a gate of light. At a slow walk.', closeTxt: 'Slowing down, gratitude, and the real guide who was always inside.' },
 };
 // "הנקודות" של כל מסע — שם קצר לכל אחד מארבעת חלקי ההליכה (הרעיון שאור מדברת עליו שם). מופיעות בשם המקטע, ובסיום — על מפת המסלול.

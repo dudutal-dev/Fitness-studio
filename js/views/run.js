@@ -414,9 +414,11 @@ export function startRun(run, { day = null, coach: forced = null, extra = false 
     }
   });
 
-  if (walkS) say(medS ? 'med_hello' : 'walk_hello', { priority: true });
+  // מסע שהפתיחה שלו היא ההיכרות (ownOpen: המדריך, המסע העמוק; 16.12.2026) — בלי הברכה הקבועה של אור ("אני אדבר מעט") ובלי משפט ההקשר, כדי שלא תציג את עצמה פעמיים
+  const ownOpen = !!(medS && MED_JOURNEYS[medS]?.ownOpen);
+  if (walkS && !ownOpen) say(medS ? 'med_hello' : 'walk_hello', { priority: true });
   else if (runCoach && run.type !== 'test') say(`hello_${coach}`, { priority: true });
-  if ((walkS || runCoach) && run.type !== 'test') { const c0 = ctxStart(coach); if (c0) say(c0); }   // משפט אחד בהקשר, אחרי הברכה   // מאמני הריצה מברכים בפתיחה, ובשם
+  if ((walkS || runCoach) && run.type !== 'test' && !ownOpen) { const c0 = ctxStart(coach); if (c0) say(c0); }   // משפט אחד בהקשר, אחרי הברכה   // מאמני הריצה מברכים בפתיחה, ובשם
   keepAlive({ title: run.name, artist: COACHES[coach].name, artwork: COACHES[coach].face, togglePause: setPaused });   // ממשיך גם כשהמסך נעול
   enterSeg();
   timer = setInterval(tick, 250);

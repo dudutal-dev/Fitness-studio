@@ -48,3 +48,12 @@ test('מוזיקה פסיכדלית משלו (music: guide), ואיור', () => 
   assert.match(read('tools/gen_music.sh'), /P\[guidecalm_4\]="\$GQ /);
   for (const f of ['guide.webp', 'guide_sq.webp', 'guide.mp4']) assert.ok(has(`assets/med/${f}`), f);
 });
+
+test('בלי הברכה הקבועה ("אני אור… אדבר מעט") במסעות שהפתיחה שלהם היא ההיכרות — המדריך והמסע העמוק', () => {
+  assert.ok(MED_JOURNEYS.guide.ownOpen); assert.ok(MED_JOURNEYS.deep.ownOpen);
+  for (const j of [...MED_ALL, ...MED_COACH].filter((x) => !['guide', 'deep'].includes(x))) assert.ok(!MED_JOURNEYS[j].ownOpen, j);
+  const run = read('js/views/run.js');
+  assert.match(run, /const ownOpen = !!\(medS && MED_JOURNEYS\[medS\]\?\.ownOpen\);\n  if \(walkS && !ownOpen\) say\(medS \? 'med_hello' : 'walk_hello'/);
+  assert.match(run, /run\.type !== 'test' && !ownOpen\) \{ const c0 = ctxStart/);
+  assert.match(MED_LINES.med_hello, /אדבר מעט/);   // הסיבה
+});
