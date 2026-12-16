@@ -38,8 +38,9 @@ const POOLS = {
   deepcalm: n('deepcalm', 8, 5),
   deepbeat: n('deepbeat', 6, 4),
   // המדריך (16.12.2026): פסיכדליה של טקס במדבר, שמשאירה מקום לקול (GP ב-gen_music.sh, אחרי clean_music.sh)
-  guidecalm: n('guidecalm', 3),
-  guidebeat: n('guidebeat', 3),
+  // 4–6: הגרסה השנייה (16.12.2026) — פסיכדלית ממש, ברוח האלבום (GQ); 1–3 הוסרו
+  guidecalm: n('guidecalm', 6, 4),
+  guidebeat: n('guidebeat', 6, 4),
   // מדיטציות בוקר ולילה (בלי הליכה): אותו סגנון, בלי ביט; לשינה — איטי ושקט במיוחד
   medstill: n('medstill', 2),
   // 3–8 (25.11.2026): שש רצועות של חמש דקות, פסיכדליות ממש — בעל המוצר שמע שהמוזיקה בלילה חוזרת על עצמה

@@ -1,92 +1,98 @@
 {
  "or/med_guide_open": {
-  "state": "ok",
-  "text": "Hello. ... I'm Or, and on this journey I'm the guide. ... A guide's role is simple: to remind us of what is already known, and to keep to the path when the thoughts wander. ... There's no need to believe anything. ... Just walk, and listen. ... We'll begin with the body.",
-  "heard": "Hello. I'm Or, and on this journey, I'm the guide. A guide's role is simple: to remind us of what is already known and to keep to the path when the thoughts wander. There's no need to believe anything, just walk and listen. We'll begin with the body",
-  "ratio": 1.0
+  "state": "suspect",
+  "text": "Welcome. ... I'm Or, and I'm the guide on this journey. ... A guide doesn't lead anywhere new. ... A guide only reminds us of what was always here: the light within, and the path that already knows. ... There's nothing to achieve. ... Just walk, listen, and let the music open the door.",
+  "heard": "Welcome. I'm Aur and I'm the guide on this journey. A guide doesn't lead anywhere new. A guide only reminds us of what was always here: the light within and the path that already knows. There's nothing to achieve. Just walk, listen, and let the music open the door",
+  "ratio": 0.98
  },
  "or/med_guide_open_b": {
   "state": "ok",
-  "text": "The posture of this walk: the head upright and soft, the shoulders dropping, the arms free. ... The gaze rests on the path, a few steps ahead. ... The breath is long, and goes deep into the belly. ... This is the posture of someone with nowhere to rush to.",
-  "heard": "The posture of this walk, the head upright and soft, the shoulders dropping, the arms free. The gaze rests on the path a few steps ahead. The breath is long and goes deep into the belly. This is the posture of someone with nowhere to rush to",
+  "text": "The posture of the guide is a posture of stillness. ... The spine is long, like a tree joining earth and sky. ... The shoulders are soft. ... The heart is open. ... Every step touches the earth like a small prayer. ... And the breath is the bridge.",
+  "heard": "The posture of the guide is a posture of stillness. The spine is long, like a tree joining earth and sky. The shoulders are soft. The heart is open. Every step touches the earth like a small prayer. And the breath is the bridge",
   "ratio": 1.0
  },
  "or/med_guide_open_c": {
   "state": "ok",
-  "text": "And now, the entrance. ... With every step we leave a little more of the day behind. ... Like passing through a gate. ... On one side, the noise. ... On the other, this path. ... We breathe deeply, and pass through.",
-  "heard": "And now the entrance. With every step, we leave a little more of the day behind, like passing through a gate. On one side, the noise. On the other, this path. We breathe deeply and pass through",
+  "text": "And now, the entrance. ... Imagine a gate of light, a few steps ahead of us. ... Behind it, the ordinary world: the names, the lists, the time. ... Ahead of it, the way inward. ... One more deep breath. ... And we pass through the gate.",
+  "heard": "And now the entrance. Imagine a gate of light a few steps ahead of us. Behind it, the ordinary world, the names, the lists, the time. Ahead of it, the way inward. One more deep breath and we pass through the gate",
   "ratio": 1.0
  },
  "or/med_guide_p1": {
   "state": "ok",
-  "text": "All things pass. ... Like a flowing river, where not a single drop stays in place. ... The thoughts, the worries, even what seems so important right now. ... Everything is moving. ... And what flows needs no holding.",
-  "heard": "All things pass like a flowing river where not a single drop stays in place. The thoughts, the worries, even what seems so important right now, everything is moving, and what flows needs no holding",
+  "text": "All things pass. ... The idea that came up, the feeling that arrived, the sound that was heard. ... Like clouds passing over the mountain. ... The mountain doesn't hold them, and doesn't push them away. ... It simply stays. ... There's a mountain like that inside, too. ... Quiet, steady, and ancient.",
+  "heard": "All things pass. The idea that came up, the feeling that arrived, the sound that was heard, like clouds passing over the mountain. The mountain doesn't hold them and doesn't push them away. It simply stays. There's a mountain like that inside too. Quiet, steady, and ancient",
   "ratio": 1.0
  },
  "or/med_guide_p1_b": {
   "state": "ok",
-  "text": "Water doesn't fight the stone. ... It flows around it, slowly, and in the end it shapes it. ... There's a strength like that inside, too. Soft, and patient. ... No need to strain. ... Just flow.",
-  "heard": "Water doesn't fight the stone. It flows around it slowly, and in the end, it shapes it. There's a strength like that inside too, soft and patient. No need to strain, just flow.",
+  "text": "The simple things are the most sacred. ... Water flows down. ... Fire rises up. ... The breath comes in, and the breath goes out. ... Nothing needs improving. ... Everything is already in harmony.",
+  "heard": "The simple things are the most sacred. Water flows down. Fire rises up. The breath comes in and the breath goes out. Nothing needs improving. Everything is already in harmony",
   "ratio": 1.0
  },
  "or/med_guide_p1_c": {
   "state": "ok",
-  "text": "A small question for the road: ... What are we holding on to too tightly? ... Something that could, perhaps, be loosened a little. ... No need to answer. ... Just hear the question, and let the steps go on.",
-  "heard": "A small question for the road. What are we holding on to too tightly? Something that could perhaps be loosened a little. No need to answer. Just hear the question and let the steps go on",
+  "text": "Whatever we held on to today can be set down now, beside the path. ... It will wait. ... And in the space that opened, light comes in.",
+  "heard": "Whatever we held on to today can be set down now beside the path. It will wait. And in the space that opened, light comes in",
   "ratio": 1.0
  },
  "or/med_guide_p2": {
   "state": "ok",
-  "text": "Now, fewer words. ... There is a way that has no name. ... It's in the breath, in the walking, in the air between the trees. ... Just walk, and let it lead.",
-  "heard": "Now fewer words. There is a way that has no name. It's in the breath, in the walking, in the air between the trees. Just walk and let it lead",
+  "text": "The way that can be named is not the way itself. ... The way itself is silent. ... It is here. ... Before the words.",
+  "heard": "The way that can be named is not the way itself. The way itself is silent. It is here before the words",
   "ratio": 1.0
  },
  "or/med_guide_p2_b": {
   "state": "ok",
-  "text": "The air that comes into the body is the same air that's outside. ... There's no real boundary. ... Just one great movement.",
-  "heard": "The air that comes into the body is the same air that's outside. There's no real boundary, just one great movement",
+  "text": "Energy rises from the soles of the feet, through the belly, to the heart, and to the head. ... Wheels of light open, one after another. ... There's nothing to do with it. ... Just let it flow.",
+  "heard": "Energy rises from the soles of the feet through the belly to the heart and to the head. Wheels of light open one after another. There's nothing to do with it. Just let it flow",
+  "ratio": 1.0
+ },
+ "or/med_guide_p2_c": {
+  "state": "ok",
+  "text": "This breath, and the wind in the trees, and the light of the sky. ... One consciousness. ... Looking at itself, through these eyes.",
+  "heard": "This breath and the wind in the trees and the light of the sky, one consciousness looking at itself through these eyes",
   "ratio": 1.0
  },
  "or/med_guide_p3": {
   "state": "ok",
-  "text": "Slowly, we return. ... Like a seed that falls to the earth, and waits for its season. ... What opened on this path is already planted. ... It will grow in the coming days, without anything needing to be done.",
-  "heard": "Slowly, we return. Like a seed that falls to the earth and waits for its season. What opened on this path is already planted. It will grow in the coming days without anything needing to be done",
+  "text": "Slowly, the light gathers. ... Like a seed falling into warm earth. ... What opened here is already planted deep. ... It needs no explanation. ... It will grow in its own time.",
+  "heard": "Slowly, the light gathers like a seed falling into warm earth. What opened here is already planted deep. It needs no explanation. It will grow in its own time",
   "ratio": 1.0
  },
  "or/med_guide_p3_b": {
   "state": "ok",
-  "text": "Feel the feet. ... The weight of the body. ... The clothes, and the wind on the face. ... The body is waiting, and it's glad to have us back.",
-  "heard": "Feel the feet, the weight of the body, the clothes, and the wind on the face. The body is waiting, and it's glad to have us back",
+  "text": "Back to the body. ... The feet, the legs, the arms swinging. ... The body was here all along, and carried the whole journey. ... Life, seed, and life again.",
+  "heard": "Back to the body, the feet, the legs, the arms swinging. The body was here all along and carried the whole journey. Life, seed, and life again",
   "ratio": 1.0
  },
  "or/med_guide_p3_c": {
   "state": "ok",
-  "text": "And a question for the way back: ... What seed was planted today? ... A word, a feeling, a small decision. ... Whatever comes up first is the right one.",
-  "heard": "And a question for the way back. What seed was planted today? A word, a feeling, a small decision. Whatever comes up first is the right one",
+  "text": "And one question for the way back, to carry in the heart: ... What seed was planted today? ... Whatever comes up first is the right one.",
+  "heard": "And one question for the way back to carry in the heart. What seed was planted today? Whatever comes up first is the right one",
   "ratio": 1.0
  },
  "or/med_guide_p4": {
   "state": "ok",
-  "text": "Now, one step forward, into everyday life. ... What is the small thing that can be done tomorrow, to keep what was found here? ... Something simple. ... Something that can really be done.",
-  "heard": "Now, one step forward into everyday life. What is the small thing that can be done tomorrow to keep what was found here? Something simple, something that can really be done",
+  "text": "We say our name in the heart. ... The place. ... The day. ... We return to the world, and bring a little of the light with us. ... In a step, in a smile, in a kind word.",
+  "heard": "We say our name in the heart, the place, the day. We return to the world and bring a little of the light with us in a step, in a smile, in a kind word",
   "ratio": 1.0
  },
  "or/med_guide_p4_b": {
   "state": "ok",
-  "text": "We remember our name. ... The place. ... This day. ... We return, and bring the quiet with us.",
-  "heard": "We remember our name, the place. This day, we return and bring the quiet with us",
+  "text": "What is the small thing this light wants to do tomorrow? ... Something simple. ... And let it happen.",
+  "heard": "What is the small thing this light wants to do tomorrow? Something simple and let it happen",
   "ratio": 1.0
  },
  "or/med_guide_close": {
   "state": "ok",
-  "text": "Slowing down. ... A deep breath, and another. ... Thank you to the body that walked. ... Thank you to the breath that came along. ... And thank you for what was revealed on the way.",
-  "heard": "Slowing down. A deep breath and another. Thank you to the body that walked. Thank you to the breath that came along, and thank you for what was revealed on the way",
+  "text": "Slowing down. ... A deep breath, and another. ... Thank you to the body that walked. ... Thank you to the breath that never stopped. ... Thank you to the path, and to what was revealed on it.",
+  "heard": "Slowing down. A deep breath and another. Thank you to the body that walked. Thank you to the breath that never stopped. Thank you to the path and to what was revealed on it",
   "ratio": 1.0
  },
  "or/med_guide_close_b": {
-  "state": "suspect",
-  "text": "The real guide was always inside. ... I only reminded. ... The path goes on, with every step. ... Goodbye.",
-  "heard": "The real guide was always inside. I only remind it. The path goes on with every step. Goodbye",
-  "ratio": 0.91
+  "state": "ok",
+  "text": "The real guide was always inside. ... I only reminded. ... The journey is over, and it goes on. ... With every step, with every breath.",
+  "heard": "The real guide was always inside. I only reminded. The journey is over and it goes on. With every step, with every breath",
+  "ratio": 1.0
  }
 }

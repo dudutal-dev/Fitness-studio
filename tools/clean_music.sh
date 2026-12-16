@@ -7,6 +7,8 @@ set -e
 cd "$(dirname "$0")/.."
 F="highpass=f=90,highpass=f=90,highpass=f=90,bass=g=-1.5:f=140,equalizer=f=3000:t=o:w=1.5:g=-4,treble=g=-4:f=6500,lowpass=f=13000,loudnorm=I=-18:TP=-3:LRA=11"
 # BRIGHT=1 — לרצועות עם צלילים גבוהים חדים במיוחד (מעל 10 קילוהרץ): ריכוך חזק יותר, וחיתוך מעל 10
+# PRES=<dB> — הנמכה עמוקה יותר של התחום הצורם סביב 3 קילוהרץ (ברירת מחדל ‎-4; לסיטאר בהיר, למשל, ‎-7)
+[ -n "$PRES" ] && F="${F/w=1.5:g=-4/w=1.5:g=$PRES}"
 [ -n "$BRIGHT" ] && F="${F/treble=g=-4:f=6500,lowpass=f=13000/treble=g=-7:f=5500,lowpass=f=10000}"
 while [ $# -ge 2 ]; do
   raw=assets/_src/music/$1.mp3; [ -f "$raw" ] || raw=assets/music/$1.mp3

@@ -44,7 +44,7 @@ test('כל המשפטים נאמרים בכל אורך ובכל קצב, במרו
 test('מוזיקה פסיכדלית משלו (music: guide), ואיור', () => {
   const run = read('js/views/run.js'), music = read('js/coach/music.js');
   assert.match(run, /MED_JOURNEYS\[med\]\?\.music \? MED_JOURNEYS\[med\]\.music \+ \(kind === 'brisk' \|\| kind === 'power' \? 'beat' : 'calm'\)/);
-  for (const k of ['guidecalm', 'guidebeat']) { assert.match(music, new RegExp(`  ${k}: n\\('${k}', 3\\)`)); for (let i = 1; i <= 3; i++) assert.ok(has(`assets/music/${k}_${i}.mp3`), `${k}_${i}`); }
-  assert.match(read('tools/gen_music.sh'), /P\[guidecalm_1\]="\$GP /);
+  for (const k of ['guidecalm', 'guidebeat']) { assert.match(music, new RegExp(`  ${k}: n\\('${k}', 6, 4\\)`)); for (let i = 4; i <= 6; i++) assert.ok(has(`assets/music/${k}_${i}.mp3`), `${k}_${i}`); }
+  assert.match(read('tools/gen_music.sh'), /P\[guidecalm_4\]="\$GQ /);
   for (const f of ['guide.webp', 'guide_sq.webp', 'guide.mp4']) assert.ok(has(`assets/med/${f}`), f);
 });
