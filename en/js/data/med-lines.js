@@ -5,6 +5,9 @@
 export const MED_JOURNEYS = {
   // מדיטציית בוקר (בקשת בעל המוצר, 25.11.2026): לפתוח את היום — מוצעת ראשונה בבוקר, ולא חלק מהסבב השבועי
   morning: { name: 'Morning', icon: 'bolt', desc: 'Wake up, breathe, and choose one thing for today' },
+  // המסע העמוק (בקשת בעל המוצר, 16.12.2026): מסע רוחני ארוך שבו אור מדברת לאורך כל הדרך, כמו מסע האלבום ב"המדריך" —
+  // הגעה, שחרור (הכי הרבה מילים), האור שבפנים, אחדות (רחב ושקט), חזרה לגוף ולשם, ואינטגרציה. מוזיקה משלו, עמוקה יותר (deepcalm / deepbeat)
+  deep: { name: 'The Deep Journey', icon: 'sparkle', desc: 'A long journey inward: release, light, oneness, and the way home', deep: true },
   // שתי הליכות מעוררות ואנרגטיות (בקשת בעל המוצר, 25.11.2026) — הקצב כמעט כולו מהיר; לא בסבב השבועי
   energy: { name: 'Energy', icon: 'bolt', desc: 'Wake the body, and feel the power in it' },
   joy: { name: 'Joy', icon: 'star', desc: 'A light step, a small smile, and an open heart' },
@@ -25,6 +28,7 @@ export const MED_JOURNEYS = {
 // "הנקודות" של כל מסע — שם קצר לכל אחד מארבעת חלקי ההליכה (הרעיון שאור מדברת עליו שם). מופיעות בשם המקטע, ובסיום — על מפת המסלול.
 export const MED_POINTS = {
   morning: ['Wake the body', 'First light', 'What matters today', 'A first step'],
+  deep: ['All things pass', 'The light within', 'One with everything', 'Back to the body'],
   energy: ['A waking breath', 'A strong step', 'Warmth in the belly', 'Where the power goes'],
   joy: ['A small smile', 'In rhythm', 'A good moment', 'Pass it on'],
   release: ['A long exhale', 'The hand opens', 'Leave it on the trail', 'Lightness'],
@@ -41,6 +45,8 @@ export const MED_POINTS = {
 };
 // מסך המסע (בקשת בעל המוצר, 25.11.2026): מה מצפה במסע — פסקה אחת, ומשפט קצר לכל אחת מארבע הנקודות. מוצג לפני היציאה להליכה (views/med-ui.js)
 export const MED_ABOUT = {
+  deep: ['A long spiritual journey, and Or guides it from beginning to end. We arrive in the body, let go of what passes, kindle the light within, open up to everything, and slowly return home: to the body, to our name, to life. Deep psychedelic music, and a mostly calm walk. Best at 30 or 45 minutes.',
+    ['Thoughts, sounds, steps: everything comes, and everything goes.', 'A soft light in the center of the chest, spreading through the whole body.', 'The boundaries soften. Wide, and quiet.', 'The feet, the clothes, our name, and home.']],
   morning: ['A walk that opens the day. You start slowly, while the body is still waking, and the pace builds gradually. By the end you have one thing in mind that matters today, and the first step toward it.',
     ['Roll the shoulders, open the chest, a first deep breath.', 'Lift your gaze. This day hasn\'t been written yet.', 'One question as you walk: what is today\'s one thing?', 'See the small step you can take this very morning.']],
   energy: ['A walk that wakes and recharges. Deep, strong breathing, a long, determined stride, and a pace that is brisk almost all the way. Good for a slow morning, a tired hour, or before something that takes strength.',
@@ -71,10 +77,27 @@ export const MED_ABOUT = {
     ['A long breath, and the noise of the day stays behind.', 'A quiet question: what is the inner voice asking for?', 'Moments when time disappeared, and the heart was lit.', 'One small step, in the direction the heart shows.']],
 };
 export const MED_ORDER = ['release', 'heal', 'connect', 'reset', 'thanks', 'presence'];   // הסבב השבועי
-export const MED_ALL = ['morning', 'energy', 'joy', ...MED_ORDER];   // כל המסעות, לפי הסדר שבחלונית הבחירה
+export const MED_ALL = ['deep', 'morning', 'energy', 'joy', ...MED_ORDER];   // כל המסעות, לפי הסדר שבחלונית הבחירה
 export const MED_COACH = ['goal', 'courage', 'decide', 'vision', 'calling'];   // הליכות הקואוצ'ינג (16.12.2026): לשונית משלהן; לא ב-MED_ALL ולא בסבב השבועי
 
 const L = {
+  // המסע העמוק (16.12.2026): אור מדברת לאורך כל הדרך — משפט בפתיחת כל מקטע, ועד שלושה משפטי המשך (_b, _c) שמתפזרים בתוכו (medFollows)
+  med_deep_open: 'Welcome to the deep journey. ... This walk is long, and I\'ll speak more than usual. ... There\'s nothing to do. ... Just walk, and listen. ... The legs know the way. ... And the breath finds its own rhythm, by itself.',
+  med_deep_open_b: 'Feel the body walking. ... The weight shifting from one leg to the other. ... The air coming in, and going out. ... The body is the home where the journey begins.',
+  med_deep_p1: 'All things pass. ... The thought that just came up has already gone. ... The sound we heard has already faded. ... Even this step is already behind us. ... There\'s no need to hold on to anything. ... Like clouds in the sky, everything comes, and everything goes.',
+  med_deep_p1_b: 'What feels heavy can soften now. ... Worry, anger, tiredness. ... No need to push them away. ... Just watch them pass, like scenery from a train window.',
+  med_deep_p1_c: 'And between one thought and the next, there\'s a small gap of silence. ... We stay in that gap. ... Another step. ... And another. ... The gap grows wider.',
+  med_deep_p2: 'Now we imagine a soft light, in the center of the chest. ... A warm light, the color of sunrise. ... With every breath in, it grows a little. ... And with every breath out, it spreads: to the shoulders, to the arms, to the belly.',
+  med_deep_p2_b: 'The light flows down to the legs. ... To the feet touching the earth. ... Every step leaves a trace of light behind it.',
+  med_deep_p2_c: 'And now the light rises to the throat, to the face, to the head. ... The whole body glows from within. ... We keep walking inside this light.',
+  med_deep_p3: 'Now the boundaries soften. ... Where does the body end, and where does the air begin? ... The earth, the trees, the sky, and this breath. ... All is one. ... Just walking, and letting the silence be.',
+  med_deep_p3_b: 'There\'s nothing to search for. ... Everything is already here.',
+  med_deep_p4: 'Slowly, slowly, we return. ... Feel the feet again. ... The clothes on the skin. ... The arms swinging at the sides. ... The body is waiting, gladly.',
+  med_deep_p4_b: 'We remember our name. ... Our home. ... The people waiting for us. ... Everyday life is waiting, and it looks a little different now.',
+  med_deep_p4_c: 'The steps become more solid. ... The light is still here, inside. ... It comes home with us.',
+  med_deep_close: 'Slowing down. ... A deep breath, and another. ... Thank you to the body that carried the journey. ... Thank you to the path. ... And thank you to this moment.',
+  med_deep_close_b: 'What was found along the way stays. ... We can return to it with every step, with every breath. ... The journey is over. ... And the path goes on.',
+
   // כללי
   med_hello: 'Hello. I\'m Or. ... On this walk there is nowhere to get to. ... Eyes open, a soft gaze, and your attention on the path. ... I\'ll say a little, and leave plenty of silence. ... Let\'s begin to walk.',
   // משפט היכרות קצר — לכפתור "לשמוע אותה" בשאלון ההיכרות (בעל המוצר ביקש קצר בהרבה ממשפט הפתיחה)
@@ -229,5 +252,7 @@ export const MED_ANCHORS = ['med_a1', 'med_a2', 'med_a3', 'med_a4'];
 export const MED_PACE = { up: 'med_pace_up', easy: 'med_pace_easy', hold: 'med_pace_hold', good: 'med_pace_good', blind: 'med_no_gps' };
 // המשפט של כל מקטע במסע: i = מספר המקטע (0 = חימום, 1–4 = חלקי ההליכה, 5 = סיום)
 export const medLine = (journey, i) => `med_${journey}_${['open', 'p1', 'p2', 'p3', 'p4', 'close'][i]}`;
-// שאלת ההמשך של חלק בקואוצ'ינג (16.12.2026): נאמרת במחצית החלק (i = 1–4). null כשאין (כל המסעות שאינם קואוצ'ינג)
-export const medFollow = (journey, i) => { if (!(i >= 1 && i <= 4)) return null; const k = `${medLine(journey, i)}_b`; return L[k] ? k : null; };
+// משפטי ההמשך של מקטע (16.12.2026): בקואוצ'ינג — שאלה אחת במחצית החלק (_b); במסע העמוק — עד שלושה (_b, _c, _d), מפוזרים שווה בתוך המקטע.
+// [] / null כשאין (המסעות האחרים)
+export const medFollows = (journey, i) => { if (!(i >= 0 && i <= 5)) return []; const out = []; for (const x of ['b', 'c', 'd']) { const k = `${medLine(journey, i)}_${x}`; if (!L[k]) break; out.push(k); } return out; };
+export const medFollow = (journey, i) => medFollows(journey, i)[0] ?? null;

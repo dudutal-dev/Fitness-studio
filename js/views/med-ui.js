@@ -32,7 +32,7 @@ export function medSheet(tab0 = null) {
   const body = () => (tab === 'coach'
     ? `<p class="sub">הליכה עם אור כמאמנת אישית, 20 עד 45 דקות. היא שואלת, וחושבים תוך כדי הליכה.</p><div class="med-journeys">${MED_COACH.map((id) => card(id, MED_JOURNEYS[id].name, MED_JOURNEYS[id].desc, '', false)).join('')}</div>`
     : tab === 'walk'
-    ? `<p class="sub">הליכה בחוץ, 20 עד 45 דקות. בוחרים מסע, ורואים מה מחכה בו.</p><div class="med-journeys">${MED_ALL.map((id) => card(id, MED_JOURNEYS[id].name, MED_JOURNEYS[id].desc, `${id === 'morning' ? 'wide' : ''} ${id === now ? 'on' : ''}`, id === now)).join('')}</div>`
+    ? `<p class="sub">הליכה בחוץ, 20 עד 45 דקות. בוחרים מסע, ורואים מה מחכה בו.</p><div class="med-journeys">${MED_ALL.map((id) => card(id, MED_JOURNEYS[id].name, MED_JOURNEYS[id].desc, `${id === 'morning' || id === 'deep' ? 'wide' : ''} ${id === now ? 'on' : ''}`, id === now)).join('')}</div>`
     : `<p class="sub">${tab === 'morning' ? 'בישיבה, 15 עד 30 דקות, עם נשימה מונחית. שתי דרכים לפתוח את היום.' : 'בשכיבה, 15 עד 30 דקות, עם נשימה מונחית. בסוף המוזיקה ממשיכה עוד קצת ונעלמת לבד.'}</p>
       <div class="med-journeys still-cards">${STILL_ALL.filter((id) => STILL[id].when === tab).map((id) => card(id, STILL[id].name, STILL[id].desc, 'wide tall', false)).join('')}</div>`);
   sheet(html`<div class="med-head"><img src="${COACHES.or.face}" alt=""><div><div class="eyebrow">הדרך פנימה</div><div class="h1" style="font-size:22px">עם ${esc(COACHES.or.name)}</div></div></div>

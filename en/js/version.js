@@ -1,2 +1,2 @@
 // נוצר ע״י tools/release.mjs
-export const APP_VERSION = '20261216.150638';
+export const APP_VERSION = '20261216.151935';

@@ -17,6 +17,7 @@ const SHAPES = {
   energy: { calm: 'bbsb', fast: 'bpbp', w: [1, 1, 0.9, 1.1], edge: [0.1, 0.1] },
   joy: { calm: 'sbsb', fast: 'sbbp', w: [0.9, 1.1, 0.9, 1.1], edge: [0.1, 0.1] },
   morning: { calm: 'ssbb', fast: 'sbbp', w: [0.9, 1, 1, 1.1], edge: [0.12, 0.1] },   // בוקר: מתעוררים בהדרגה, והסוף ערני
+  deep: { calm: 'ssss', fast: 'bbss', w: [1.1, 1, 1.1, 0.9], edge: [0.14, 0.14] },   // המסע העמוק: רגוע ברובו; במהירה — השחרור והאור בקצב, האחדות והחזרה ברוגע
   release: { calm: 'sbbs', fast: 'bbps', w: [1, 1.1, 1.1, 0.8], edge: [0.12, 0.12] },
   heal: { calm: 'ssss', fast: 'sbbs', w: [1, 1.1, 1, 0.9], edge: [0.15, 0.17] },
   connect: { calm: 'ssbs', fast: 'sbbs', w: [1, 1, 1.1, 0.9], edge: [0.13, 0.13] },
@@ -61,9 +62,11 @@ export function buildMedSession(journey = 'release', { minutes = 30, pace = 'cal
 // הזמן שהדף ישן לא נספר, כך שחזרה מדף רדום או מהשהיה לא "מקדמת" אותה), לא בהשהיה, לא כשנשארו פחות מ-30 שניות (משפט החלק הבא היה קוטע אותה),
 // ולא ב-20 השניות שאחרי משפט הכוונת קצב או "חצי דרך" (lastCueAt) — מחכים.
 export const FOLLOW_GAP = 20000, FOLLOW_QUIET = 30000;
-export function medFollowDue({ key, said, paused, inSeg, sec, now, lastCueAt = 0 }) {
-  return !!key && !said && !paused && sec > 0 && inSeg >= sec / 2 && sec - inSeg > 30 && now - lastCueAt >= FOLLOW_GAP;
+// at: החלק של המקטע שבו המשפט מגיע (ברירת מחדל: מחצית; במסע העמוק — k/(n+1) לכל אחד מ-n משפטים). lastCueAt מתעדכן גם אחרי משפט המשך, כך שבין שניים יש 20 שניות לפחות
+export function medFollowDue({ key, said, paused, inSeg, sec, now, lastCueAt = 0, at = 0.5 }) {
+  return !!key && !said && !paused && sec > 0 && inSeg >= sec * at && sec - inSeg > 30 && now - lastCueAt >= FOLLOW_GAP;
 }
+export const followAt = (k, n) => (k + 1) / (n + 1);
 // המסע של השבוע: מתחלף כל שבוע, לפי הסדר
 export const weekJourney = (weekIdx = 0) => MED_ORDER[((weekIdx % MED_ORDER.length) + MED_ORDER.length) % MED_ORDER.length];
 // n הליכות מדיטטיביות לשבוע: המסע של השבוע; כשיש יותר מאחת — הבאות במסעות הבאים, כך שבשבוע יש גיוון

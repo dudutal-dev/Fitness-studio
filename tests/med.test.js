@@ -14,7 +14,7 @@ import { wantsNutrition } from '../js/engine/nutrition.js';
 const has = (p) => existsSync(new URL(`../${p}`, import.meta.url));
 
 test('שישה מסעות בסבב השבועי ומדיטציית בוקר; לכל אחד שישה קטעי דיבור, איור ורקע נע', () => {
-  assert.deepEqual(MED_ORDER, ['release', 'heal', 'connect', 'reset', 'thanks', 'presence']); assert.deepEqual(MED_ALL, ['morning', 'energy', 'joy', ...MED_ORDER]);
+  assert.deepEqual(MED_ORDER, ['release', 'heal', 'connect', 'reset', 'thanks', 'presence']); assert.deepEqual(MED_ALL, ['deep', 'morning', 'energy', 'joy', ...MED_ORDER]);
   for (const j of MED_ALL) {
     assert.ok(MED_JOURNEYS[j].name && MED_JOURNEYS[j].desc, j);
     for (let i = 0; i < 6; i++) { const k = medLine(j, i); assert.ok(MED_LINES[k] && VOICE_LINES[k], k); assert.ok(has(`assets/voice/or/${k}.mp3`), `${k}.mp3`); }

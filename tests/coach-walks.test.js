@@ -30,7 +30,7 @@ test('לכל חלק משפט פתיחה ושאלת המשך, עם הקלטה ב�
     for (let i = 1; i <= 4; i++) { const k = medFollow(j, i); assert.equal(k, `${medLine(j, i)}_b`); assert.ok(VOICE_LINES[k], k); assert.ok(has(`assets/voice/or/${k}.mp3`), k); }
     assert.equal(medFollow(j, 0), null); assert.equal(medFollow(j, 5), null);
   }
-  for (const j of MED_ALL) for (let i = 0; i < 6; i++) assert.equal(medFollow(j, i), null, `${j} ${i}`);
+  for (const j of MED_ALL.filter((x) => !MED_JOURNEYS[x].deep)) for (let i = 0; i < 6; i++) assert.equal(medFollow(j, i), null, `${j} ${i}`);
   for (const j of MED_COACH) for (const [k, t] of Object.entries(MED_LINES).filter(([k]) => k.startsWith(`med_${j}_`))) {
     assert.ok(!/(^|[\s,.?])(שלך|איתך|אותך|לך|עצמך|אליך|ממך|בך|אתה)([\s,.?]|$)/.test(t), `${k}: ${t}`);
   }
@@ -73,10 +73,10 @@ test('שאלת ההמשך: פעם אחת במחצית החלק; לא בהשהי�
   assert.deepEqual(simulate({ sec: 50 }), []);
   // run.js: מחשבים את השאלה בכניסה לחלק, ואחריה שקט מהכוונת קצב; משפטי הקצב ו"חצי דרך" מעדכנים lastCueAt
   const run = read('js/views/run.js');
-  assert.match(run, /follow = medS \? medFollow\(medS, i\) : null; followed = false;/);
-  assert.match(run, /medFollowDue\(\{ key: follow, said: followed, paused, inSeg, sec: sg\.sec, now, lastCueAt \}\)\) \{ followed = true; tipped = true; say\(follow\); paceCooldown = Math\.max\(paceCooldown, now \+ FOLLOW_QUIET\); \}/);
-  assert.equal((run.match(/lastCueAt = now;/g) || []).length, 6);
-  assert.match(run, /\.\.\.\[1, 2, 3, 4\]\.map\(\(n\) => medFollow\(medS, n\)\)\.filter\(Boolean\)/, 'נטענות מראש');
+  assert.match(run, /follows = medS \? medFollows\(medS, i\) : \[\]; fi = 0;/);
+  assert.match(run, /medFollowDue\(\{ key: follows\[fi\], said: false, paused, inSeg, sec: sg\.sec, now, lastCueAt, at: followAt\(fi, follows\.length\) \}\)\) \{ tipped = true; say\(follows\[fi\]\); fi \+= 1; lastCueAt = now; paceCooldown = Math\.max\(paceCooldown, now \+ FOLLOW_QUIET\); \}/);
+  assert.equal((run.match(/lastCueAt = now;/g) || []).length, 7);
+  assert.match(run, /\.\.\.\[0, 1, 2, 3, 4, 5\]\.flatMap\(\(n\) => medFollows\(medS, n\)\)/, 'נטענות מראש');
 });
 
 test('מוזיקה משלו, איורים, ושם חדש בכל טקסט שמוצג', () => {
