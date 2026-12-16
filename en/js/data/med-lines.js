@@ -26,8 +26,11 @@ export const MED_JOURNEYS = {
   calling: { name: 'Calling', icon: 'sparkle', desc: 'Listening to the inner voice, and hearing where it calls', coach: true },
   // המדריך (בקשת בעל המוצר, 16.12.2026): מסע רוחני בקואוצ'ינג, ברוח "המדריך" שבאלבום "תפילות פסיכדליות" — פותח בפרק הראשון שלו
   // (המדריך, התנוחה, הכניסה), ואור מדברת לאורך כל הדרך (כמו המסע העמוק: משפטי המשך בכל מקטע). מוזיקה משלו: guidecalm / guidebeat
-  guide: { name: 'The Guide', icon: 'sparkle', desc: 'A spiritual journey with Or as your guide: a gate of light, all things pass, the one consciousness, and the seed', coach: true, music: 'guide', ownOpen: true,
+  guide: { name: 'The Guide · Part A', icon: 'sparkle', desc: 'A spiritual journey with Or as your guide: a gate of light, all things pass, the one consciousness, and the seed', coach: true, music: 'guide', ownOpen: true,
     openTxt: 'The first chapter of the guide: the guide, the posture, and passing through a gate of light. At a slow walk.', closeTxt: 'Slowing down, gratitude, and the real guide who was always inside.' },
+  // המדריך · חלק ב (בקשת בעל המוצר, 16.12.2026: "תמשיך אותו"): ממשיך את חלק א, באותו סגנון, באותה מוזיקה ובלי הברכה הקבועה
+  guide2: { name: 'The Guide · Part B', icon: 'sparkle', desc: 'Going further in: the energy in the body, the heart, a flower of light, and death and birth', coach: true, music: 'guide', ownOpen: true,
+    openTxt: 'Back to the guide: the familiar posture, and the gate that is still open. At a slow walk.', closeTxt: 'Slowing down, thanks to earth, water, fire and air, and see you at the gate.' },
 };
 // "הנקודות" של כל מסע — שם קצר לכל אחד מארבעת חלקי ההליכה (הרעיון שאור מדברת עליו שם). מופיעות בשם המקטע, ובסיום — על מפת המסלול.
 export const MED_POINTS = {
@@ -47,9 +50,12 @@ export const MED_POINTS = {
   vision: ['A year ahead', 'One day there', 'What changed', 'The letter'],
   calling: ['Quieting', 'The inner voice', 'What lights the heart', 'A step on the way'],
   guide: ['All things pass', 'The one consciousness', 'The seed', 'The name and the light'],
+  guide2: ['Earth, water and fire', 'The heart, the voice and the eye', 'A flower of light', 'Death and birth'],
 };
 // מסך המסע (בקשת בעל המוצר, 25.11.2026): מה מצפה במסע — פסקה אחת, ומשפט קצר לכל אחת מארבע הנקודות. מוצג לפני היציאה להליכה (views/med-ui.js)
 export const MED_ABOUT = {
+  guide2: ['The second part of the guide, in the same style and with the same music, and Or speaks all the way through. We return to the posture and pass through the gate again, then rise with the energy in the body: the earth in the soles of the feet, water in the belly, fire above the navel, the heart, the voice, and the third eye. At the crown a flower of light opens, and one consciousness walks the path. At the end, death and birth: what ended today, and what was born. Best after Part A, at 30 or 45 minutes.',
+    ['Red warmth from the earth, orange water in the belly, and yellow fire above the navel.', 'A green, wide heart, a clear blue voice, and violet light between the brows.', 'Like sun shutters opening. The light fills the whole body.', 'Leaves turning into earth, and a new tree. What ended today, and what was born.']],
   guide: ['A spiritual journey where Or is the guide, and she speaks all the way through. It opens like the first chapter of "The Guide": who guides, the posture, and passing through a gate of light. Then all things pass, like clouds over a mountain; the way that has no name, the wheels of light and the one consciousness; the seed planted deep; and the return to our name and to the world, with a little of the light. Its own psychedelic music. Best at 30 or 45 minutes.',
     ['Clouds over a mountain. Water flows down, fire rises, and all is in harmony.', 'Few words. Rising energy, wheels of light, and one consciousness.', 'What opened is planted deep, and will grow in its own time.', 'We say our name in the heart, and return to the world with a little of the light.']],
   deep: ['A long spiritual journey, and Or guides it from beginning to end. We arrive in the body, let go of what passes, kindle the light within, open up to everything, and slowly return home: to the body, to our name, to life. Deep psychedelic music, and a mostly calm walk. Best at 30 or 45 minutes.',
@@ -85,9 +91,27 @@ export const MED_ABOUT = {
 };
 export const MED_ORDER = ['release', 'heal', 'connect', 'reset', 'thanks', 'presence'];   // הסבב השבועי
 export const MED_ALL = ['deep', 'morning', 'energy', 'joy', ...MED_ORDER];   // כל המסעות, לפי הסדר שבחלונית הבחירה
-export const MED_COACH = ['guide', 'goal', 'courage', 'decide', 'vision', 'calling'];   // הליכות הקואוצ'ינג (16.12.2026): לשונית משלהן; לא ב-MED_ALL ולא בסבב השבועי
+export const MED_COACH = ['guide', 'guide2', 'goal', 'courage', 'decide', 'vision', 'calling'];   // הליכות הקואוצ'ינג (16.12.2026): לשונית משלהן; לא ב-MED_ALL ולא בסבב השבועי
 
 const L = {
+  // המדריך · חלק ב (16.12.2026): ממשיך את חלק א — האנרגיה (אדמה, מים, אש), הלב, הקול והעין השלישית, פרח של אור בקודקוד, מוות ולידה
+  med_guide2_open: 'Welcome to the second part of the guide. ... I\'m Or, and once again I\'m the guide. ... In the first part we passed through the gate. ... Now we go further in, deeper. ... To the energy in the body, to the light, and to what lies beyond it.',
+  med_guide2_open_b: 'The posture is already familiar. ... The spine is long, like a tree between earth and sky. ... The shoulders are soft, and the heart is open. ... The breath goes down deep, and rises slowly. ... And the steps grow quiet.',
+  med_guide2_open_c: 'The gate is still open. ... It was always open. ... We breathe deeply, and pass through it again. ... This time, without stopping at the threshold.',
+  med_guide2_p1: 'Now, to the energy. ... We begin at the bottom, at the soles of the feet. ... Feel the earth. ... A deep red warmth rises from it, to the base of the spine. ... Here everything is safe. ... Here there are roots.',
+  med_guide2_p1_b: 'The energy rises to the belly. ... Orange, and flowing like water. ... Here live desire, creativity, and joy. ... Let the hips move freely with the walk.',
+  med_guide2_p1_c: 'And now, above the navel. ... A yellow fire, like a small sun. ... This is strength. ... Not a strength that fights, but a strength that shines. ... Every breath adds light to it.',
+  med_guide2_p2: 'The light rises to the heart. ... Green, and wide, like a forest after rain. ... The heart opens, effortlessly. ... To everything that is here: to the earth, to the trees, to people, and to this body.',
+  med_guide2_p2_b: 'From the heart, to the throat. ... Blue, like a clear sky. ... Here lives the true voice. ... Whatever wants to be said can be said now, quietly, inside.',
+  med_guide2_p2_c: 'And now, between the brows. ... A deep violet light. ... A third eye, that sees without eyes. ... Just watch. ... Without judging, and without understanding.',
+  med_guide2_p3: 'And at the crown of the head, a flower of light opens. ... White, and gold. ... Like sun shutters opening, all at once. ... The light pours in, and fills the whole body.',
+  med_guide2_p3_b: 'There is no longer a boundary between inside and outside. ... One consciousness, walking the path. ... And silence.',
+  med_guide2_p4: 'Every living thing is born, and dies, and is born again. ... Leaves fall, and become earth. ... And from the earth a new tree grows. ... Inside, too, something old ended today. ... And something new begins.',
+  med_guide2_p4_b: 'Slowly, the light gathers into the heart. ... Back to the body, to the steps, to the breath. ... We say our name in the heart. ... And the place where we walk.',
+  med_guide2_p4_c: 'And a question to carry home: ... What ended today? ... And what was born?',
+  med_guide2_close: 'Slowing down. ... A deep breath, and another. ... Thank you to the earth, to water, to fire, and to air. ... Thank you to the light within. ... And thank you to the body that walked the whole way.',
+  med_guide2_close_b: 'The guide doesn\'t end here. ... It continues with every step, with every breath. ... Goodbye, until the next time we pass through the gate.',
+
   // המדריך (16.12.2026): הפתיחה היא הפרק הראשון של "המדריך" — המדריכה (open), התנוחה (open_b), הכניסה (open_c) — ובסגנון שלו: ההר והעננים, מים ואש, הדרך שאין לה שם, גלגלי האור, התודעה האחת, הזרע, והשם (בקשת בעל המוצר: "חייב להיות רוחני בסטייל המדריך")
   med_guide_open: 'Welcome. ... I\'m Or, and I\'m the guide on this journey. ... A guide doesn\'t lead anywhere new. ... A guide only reminds us of what was always here: the light within, and the path that already knows. ... There\'s nothing to achieve. ... Just walk, listen, and let the music open the door.',
   med_guide_open_b: 'The posture of the guide is a posture of stillness. ... The spine is long, like a tree joining earth and sky. ... The shoulders are soft. ... The heart is open. ... Every step touches the earth like a small prayer. ... And the breath is the bridge.',
@@ -107,7 +131,7 @@ const L = {
   med_guide_close_b: 'The real guide was always inside. ... I only reminded. ... The journey is over, and it goes on. ... With every step, with every breath.',
 
   // המסע העמוק (16.12.2026): אור מדברת לאורך כל הדרך — משפט בפתיחת כל מקטע, ועד שלושה משפטי המשך (_b, _c) שמתפזרים בתוכו (medFollows)
-  med_deep_open: 'Welcome to the deep journey. ... This walk is long, and I\'ll speak more than usual. ... There\'s nothing to do. ... Just walk, and listen. ... The legs know the way. ... And the breath finds its own rhythm, by itself.',
+  med_deep_open: 'Welcome. ... I\'m Or, and I\'ll be with you on this journey from beginning to end. ... This is a long journey inward. ... There\'s nothing to achieve, and nowhere to rush. ... Just walk, and listen. ... The legs know the way. ... And the breath finds its own rhythm, by itself.',
   med_deep_open_b: 'Feel the body walking. ... The weight shifting from one leg to the other. ... The air coming in, and going out. ... The body is the home where the journey begins.',
   med_deep_p1: 'All things pass. ... The thought that just came up has already gone. ... The sound we heard has already faded. ... Even this step is already behind us. ... There\'s no need to hold on to anything. ... Like clouds in the sky, everything comes, and everything goes.',
   med_deep_p1_b: 'What feels heavy can soften now. ... Worry, anger, tiredness. ... No need to push them away. ... Just watch them pass, like scenery from a train window.',

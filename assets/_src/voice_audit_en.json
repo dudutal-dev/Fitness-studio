@@ -1,98 +1,104 @@
 {
- "or/med_guide_open": {
-  "state": "suspect",
-  "text": "Welcome. ... I'm Or, and I'm the guide on this journey. ... A guide doesn't lead anywhere new. ... A guide only reminds us of what was always here: the light within, and the path that already knows. ... There's nothing to achieve. ... Just walk, listen, and let the music open the door.",
-  "heard": "Welcome. I'm Aur and I'm the guide on this journey. A guide doesn't lead anywhere new. A guide only reminds us of what was always here: the light within and the path that already knows. There's nothing to achieve. Just walk, listen, and let the music open the door",
-  "ratio": 0.98
- },
- "or/med_guide_open_b": {
+ "or/med_guide2_open": {
   "state": "ok",
-  "text": "The posture of the guide is a posture of stillness. ... The spine is long, like a tree joining earth and sky. ... The shoulders are soft. ... The heart is open. ... Every step touches the earth like a small prayer. ... And the breath is the bridge.",
-  "heard": "The posture of the guide is a posture of stillness. The spine is long, like a tree joining earth and sky. The shoulders are soft. The heart is open. Every step touches the earth like a small prayer. And the breath is the bridge",
+  "text": "Welcome to the second part of the guide. ... I'm Or, and once again I'm the guide. ... In the first part we passed through the gate. ... Now we go further in, deeper. ... To the energy in the body, to the light, and to what lies beyond it.",
+  "heard": "Welcome to the second part of the guide. I'm Or, and once again, I'm the guide. In the first part, we passed through the gate. Now we go further in, deeper to the energy in the body, to the light, and to what lies beyond it",
   "ratio": 1.0
  },
- "or/med_guide_open_c": {
+ "or/med_guide2_open_b": {
   "state": "ok",
-  "text": "And now, the entrance. ... Imagine a gate of light, a few steps ahead of us. ... Behind it, the ordinary world: the names, the lists, the time. ... Ahead of it, the way inward. ... One more deep breath. ... And we pass through the gate.",
-  "heard": "And now the entrance. Imagine a gate of light a few steps ahead of us. Behind it, the ordinary world, the names, the lists, the time. Ahead of it, the way inward. One more deep breath and we pass through the gate",
+  "text": "The posture is already familiar. ... The spine is long, like a tree between earth and sky. ... The shoulders are soft, and the heart is open. ... The breath goes down deep, and rises slowly. ... And the steps grow quiet.",
+  "heard": "The posture is already familiar. The spine is long, like a tree between earth and sky. The shoulders are soft and the heart is open. The breath goes down deep and rises slowly, and the steps grow quiet",
   "ratio": 1.0
  },
- "or/med_guide_p1": {
+ "or/med_guide2_open_c": {
   "state": "ok",
-  "text": "All things pass. ... The idea that came up, the feeling that arrived, the sound that was heard. ... Like clouds passing over the mountain. ... The mountain doesn't hold them, and doesn't push them away. ... It simply stays. ... There's a mountain like that inside, too. ... Quiet, steady, and ancient.",
-  "heard": "All things pass. The idea that came up, the feeling that arrived, the sound that was heard, like clouds passing over the mountain. The mountain doesn't hold them and doesn't push them away. It simply stays. There's a mountain like that inside too. Quiet, steady, and ancient",
+  "text": "The gate is still open. ... It was always open. ... We breathe deeply, and pass through it again. ... This time, without stopping at the threshold.",
+  "heard": "The gate is still open. It was always open. We breathe deeply and pass through it again, this time without stopping at the threshold",
   "ratio": 1.0
  },
- "or/med_guide_p1_b": {
+ "or/med_guide2_p1": {
   "state": "ok",
-  "text": "The simple things are the most sacred. ... Water flows down. ... Fire rises up. ... The breath comes in, and the breath goes out. ... Nothing needs improving. ... Everything is already in harmony.",
-  "heard": "The simple things are the most sacred. Water flows down. Fire rises up. The breath comes in and the breath goes out. Nothing needs improving. Everything is already in harmony",
+  "text": "Now, to the energy. ... We begin at the bottom, at the soles of the feet. ... Feel the earth. ... A deep red warmth rises from it, to the base of the spine. ... Here everything is safe. ... Here there are roots.",
+  "heard": "Now to the energy. We begin at the bottom, at the soles of the feet. Feel the earth. A deep red warmth rises from it to the base of the spine. Here, everything is safe. Here, there are roots",
   "ratio": 1.0
  },
- "or/med_guide_p1_c": {
+ "or/med_guide2_p1_b": {
   "state": "ok",
-  "text": "Whatever we held on to today can be set down now, beside the path. ... It will wait. ... And in the space that opened, light comes in.",
-  "heard": "Whatever we held on to today can be set down now beside the path. It will wait. And in the space that opened, light comes in",
+  "text": "The energy rises to the belly. ... Orange, and flowing like water. ... Here live desire, creativity, and joy. ... Let the hips move freely with the walk.",
+  "heard": "The energy rises to the belly, orange and flowing like water. Here live desire, creativity, and joy. Let the hips move freely with the walk",
   "ratio": 1.0
  },
- "or/med_guide_p2": {
+ "or/med_guide2_p1_c": {
   "state": "ok",
-  "text": "The way that can be named is not the way itself. ... The way itself is silent. ... It is here. ... Before the words.",
-  "heard": "The way that can be named is not the way itself. The way itself is silent. It is here before the words",
+  "text": "And now, above the navel. ... A yellow fire, like a small sun. ... This is strength. ... Not a strength that fights, but a strength that shines. ... Every breath adds light to it.",
+  "heard": "And now above the navel, a yellow fire like a small sun. This is strength. Not a strength that fights, but a strength that shines. Every breath adds light to it",
   "ratio": 1.0
  },
- "or/med_guide_p2_b": {
+ "or/med_guide2_p2": {
   "state": "ok",
-  "text": "Energy rises from the soles of the feet, through the belly, to the heart, and to the head. ... Wheels of light open, one after another. ... There's nothing to do with it. ... Just let it flow.",
-  "heard": "Energy rises from the soles of the feet through the belly to the heart and to the head. Wheels of light open one after another. There's nothing to do with it. Just let it flow",
+  "text": "The light rises to the heart. ... Green, and wide, like a forest after rain. ... The heart opens, effortlessly. ... To everything that is here: to the earth, to the trees, to people, and to this body.",
+  "heard": "The light rises to the heart, green and wide like a forest after rain. The heart opens effortlessly to everything that is here, to the earth, to the trees, to people, and to this body",
   "ratio": 1.0
  },
- "or/med_guide_p2_c": {
+ "or/med_guide2_p2_b": {
   "state": "ok",
-  "text": "This breath, and the wind in the trees, and the light of the sky. ... One consciousness. ... Looking at itself, through these eyes.",
-  "heard": "This breath and the wind in the trees and the light of the sky, one consciousness looking at itself through these eyes",
+  "text": "From the heart, to the throat. ... Blue, like a clear sky. ... Here lives the true voice. ... Whatever wants to be said can be said now, quietly, inside.",
+  "heard": "From the heart to the throat, blue like a clear sky. Here lives the true voice. Whatever wants to be said can be said now, quietly inside",
   "ratio": 1.0
  },
- "or/med_guide_p3": {
+ "or/med_guide2_p2_c": {
   "state": "ok",
-  "text": "Slowly, the light gathers. ... Like a seed falling into warm earth. ... What opened here is already planted deep. ... It needs no explanation. ... It will grow in its own time.",
-  "heard": "Slowly, the light gathers like a seed falling into warm earth. What opened here is already planted deep. It needs no explanation. It will grow in its own time",
+  "text": "And now, between the brows. ... A deep violet light. ... A third eye, that sees without eyes. ... Just watch. ... Without judging, and without understanding.",
+  "heard": "And now between the brows, a deep violet light, a third eye that sees without eyes. Just watch without judging and without understanding",
   "ratio": 1.0
  },
- "or/med_guide_p3_b": {
+ "or/med_guide2_p3": {
   "state": "ok",
-  "text": "Back to the body. ... The feet, the legs, the arms swinging. ... The body was here all along, and carried the whole journey. ... Life, seed, and life again.",
-  "heard": "Back to the body, the feet, the legs, the arms swinging. The body was here all along and carried the whole journey. Life, seed, and life again",
+  "text": "And at the crown of the head, a flower of light opens. ... White, and gold. ... Like sun shutters opening, all at once. ... The light pours in, and fills the whole body.",
+  "heard": "And at the crown of the head, a flower of light opens, white and gold, like sun shutters opening all at once. The light pours in and fills the whole body",
   "ratio": 1.0
  },
- "or/med_guide_p3_c": {
+ "or/med_guide2_p3_b": {
   "state": "ok",
-  "text": "And one question for the way back, to carry in the heart: ... What seed was planted today? ... Whatever comes up first is the right one.",
-  "heard": "And one question for the way back to carry in the heart. What seed was planted today? Whatever comes up first is the right one",
+  "text": "There is no longer a boundary between inside and outside. ... One consciousness, walking the path. ... And silence.",
+  "heard": "There is no longer a boundary between inside and outside. One consciousness walking the path and silence",
   "ratio": 1.0
  },
- "or/med_guide_p4": {
+ "or/med_guide2_p4": {
   "state": "ok",
-  "text": "We say our name in the heart. ... The place. ... The day. ... We return to the world, and bring a little of the light with us. ... In a step, in a smile, in a kind word.",
-  "heard": "We say our name in the heart, the place, the day. We return to the world and bring a little of the light with us in a step, in a smile, in a kind word",
+  "text": "Every living thing is born, and dies, and is born again. ... Leaves fall, and become earth. ... And from the earth a new tree grows. ... Inside, too, something old ended today. ... And something new begins.",
+  "heard": "Every living thing is born and dies and is born again. Leaves fall and become earth, and from the earth, a new tree grows. Inside too, something old ended today and something new begins",
   "ratio": 1.0
  },
- "or/med_guide_p4_b": {
+ "or/med_guide2_p4_b": {
   "state": "ok",
-  "text": "What is the small thing this light wants to do tomorrow? ... Something simple. ... And let it happen.",
-  "heard": "What is the small thing this light wants to do tomorrow? Something simple and let it happen",
+  "text": "Slowly, the light gathers into the heart. ... Back to the body, to the steps, to the breath. ... We say our name in the heart. ... And the place where we walk.",
+  "heard": "Slowly, the light gathers into the heart, back to the body, to the steps, to the breath. We say our name in the heart and the place where we walk",
   "ratio": 1.0
  },
- "or/med_guide_close": {
+ "or/med_guide2_p4_c": {
   "state": "ok",
-  "text": "Slowing down. ... A deep breath, and another. ... Thank you to the body that walked. ... Thank you to the breath that never stopped. ... Thank you to the path, and to what was revealed on it.",
-  "heard": "Slowing down. A deep breath and another. Thank you to the body that walked. Thank you to the breath that never stopped. Thank you to the path and to what was revealed on it",
+  "text": "And a question to carry home: ... What ended today? ... And what was born?",
+  "heard": "And a question to carry home. What ended today and what was born?",
   "ratio": 1.0
  },
- "or/med_guide_close_b": {
+ "or/med_guide2_close": {
   "state": "ok",
-  "text": "The real guide was always inside. ... I only reminded. ... The journey is over, and it goes on. ... With every step, with every breath.",
-  "heard": "The real guide was always inside. I only reminded. The journey is over and it goes on. With every step, with every breath",
+  "text": "Slowing down. ... A deep breath, and another. ... Thank you to the earth, to water, to fire, and to air. ... Thank you to the light within. ... And thank you to the body that walked the whole way.",
+  "heard": "Slowing down. A deep breath and another. Thank you to the earth, to water, to fire, and to air. Thank you to the light within and thank you to the body that walked the whole way",
+  "ratio": 1.0
+ },
+ "or/med_guide2_close_b": {
+  "state": "ok",
+  "text": "The guide doesn't end here. ... It continues with every step, with every breath. ... Goodbye, until the next time we pass through the gate.",
+  "heard": "The guide doesn't end here. It continues with every step, with every breath. Goodbye, until the next time we pass through the gate",
+  "ratio": 1.0
+ },
+ "or/med_deep_open": {
+  "state": "ok",
+  "text": "Welcome. ... I'm Or, and I'll be with you on this journey from beginning to end. ... This is a long journey inward. ... There's nothing to achieve, and nowhere to rush. ... Just walk, and listen. ... The legs know the way. ... And the breath finds its own rhythm, by itself.",
+  "heard": "Welcome. I'm Or, and I'll be with you on this journey from beginning to end. This is a long journey inward. There's nothing to achieve and nowhere to rush. Just walk and listen. The legs know the way, and the breath finds its own rhythm by itself",
   "ratio": 1.0
  }
 }
