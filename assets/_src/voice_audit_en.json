@@ -1,92 +1,2000 @@
 {
- "or/med_deep_open": {
-  "state": "ok",
-  "text": "Welcome to the deep journey. ... This walk is long, and I'll speak more than usual. ... There's nothing to do. ... Just walk, and listen. ... The legs know the way. ... And the breath finds its own rhythm, by itself.",
-  "heard": "Welcome to the deep journey. This walk is long, and I'll speak more than usual. There's nothing to do. Just walk and listen. The legs know the way, and the breath finds its own rhythm by itself.",
-  "ratio": 1.0
- },
- "or/med_deep_open_b": {
-  "state": "ok",
-  "text": "Feel the body walking. ... The weight shifting from one leg to the other. ... The air coming in, and going out. ... The body is the home where the journey begins.",
-  "heard": "Feel the body walking, the weight shifting from one leg to the other, the air coming in and going out. The body is the home where the journey begins",
-  "ratio": 1.0
- },
- "or/med_deep_p1": {
-  "state": "ok",
-  "text": "All things pass. ... The thought that just came up has already gone. ... The sound we heard has already faded. ... Even this step is already behind us. ... There's no need to hold on to anything. ... Like clouds in the sky, everything comes, and everything goes.",
-  "heard": "All things pass. The thought that just came up has already gone. The sound we heard has already faded. Even this step is already behind us. There's no need to hold on to anything. Like clouds in the sky, everything comes and everything goes",
-  "ratio": 1.0
- },
- "or/med_deep_p1_b": {
-  "state": "ok",
-  "text": "What feels heavy can soften now. ... Worry, anger, tiredness. ... No need to push them away. ... Just watch them pass, like scenery from a train window.",
-  "heard": "What feels heavy can soften now. Worry, anger, tiredness. No need to push them away. Just watch them pass like scenery from a train window",
-  "ratio": 1.0
- },
- "or/med_deep_p1_c": {
-  "state": "ok",
-  "text": "And between one thought and the next, there's a small gap of silence. ... We stay in that gap. ... Another step. ... And another. ... The gap grows wider.",
-  "heard": "And between one thought and the next, there's a small gap of silence. We stay in that gap. Another step and another. The gap grows wider",
-  "ratio": 1.0
- },
- "or/med_deep_p2": {
-  "state": "ok",
-  "text": "Now we imagine a soft light, in the center of the chest. ... A warm light, the color of sunrise. ... With every breath in, it grows a little. ... And with every breath out, it spreads: to the shoulders, to the arms, to the belly.",
-  "heard": "Now we imagine a soft light in the center of the chest. A warm light, the color of sunrise. With every breath in, it grows a little, and with every breath out, it spreads to the shoulders, to the arms, to the belly",
-  "ratio": 1.0
- },
- "or/med_deep_p2_b": {
-  "state": "ok",
-  "text": "The light flows down to the legs. ... To the feet touching the earth. ... Every step leaves a trace of light behind it.",
-  "heard": "The light flows down to the legs, to the feet touching the earth. Every step leaves a trace of light behind it",
-  "ratio": 1.0
- },
- "or/med_deep_p2_c": {
-  "state": "ok",
-  "text": "And now the light rises to the throat, to the face, to the head. ... The whole body glows from within. ... We keep walking inside this light.",
-  "heard": "And now the light rises to the throat, to the face, to the head. The whole body glows from within. We keep walking inside this light",
-  "ratio": 1.0
- },
- "or/med_deep_p3": {
-  "state": "ok",
-  "text": "Now the boundaries soften. ... Where does the body end, and where does the air begin? ... The earth, the trees, the sky, and this breath. ... All is one. ... Just walking, and letting the silence be.",
-  "heard": "Now the boundaries soften. Where does the body end and where does the air begin? The earth, the trees, the sky, and this breath, all is one. Just walking and letting the silence be",
-  "ratio": 1.0
- },
- "or/med_deep_p3_b": {
-  "state": "ok",
-  "text": "There's nothing to search for. ... Everything is already here.",
-  "heard": "There's nothing to search for. Everything is already here",
-  "ratio": 1.0
- },
- "or/med_deep_p4": {
-  "state": "ok",
-  "text": "Slowly, slowly, we return. ... Feel the feet again. ... The clothes on the skin. ... The arms swinging at the sides. ... The body is waiting, gladly.",
-  "heard": "Slowly, slowly we return. Feel the feet again, the clothes on the skin, the arms swinging at the sides. The body is waiting gladly",
-  "ratio": 1.0
- },
- "or/med_deep_p4_b": {
-  "state": "ok",
-  "text": "We remember our name. ... Our home. ... The people waiting for us. ... Everyday life is waiting, and it looks a little different now.",
-  "heard": "We remember our name, our home, the people waiting for us. Everyday life is waiting, and it looks a little different now",
-  "ratio": 1.0
- },
- "or/med_deep_p4_c": {
-  "state": "ok",
-  "text": "The steps become more solid. ... The light is still here, inside. ... It comes home with us.",
-  "heard": "The steps become more solid. The light is still here inside. It comes home with us",
-  "ratio": 1.0
- },
- "or/med_deep_close": {
+ "ori/names/lilach/hello": {
   "state": "suspect",
-  "text": "Slowing down. ... A deep breath, and another. ... Thank you to the body that carried the journey. ... Thank you to the path. ... And thank you to this moment.",
-  "heard": "Slowing down. A deep breath and another. Thank you to the body that carried the journey. Thank you to the path and thank you to this moment",
+  "text": "[excited] Hey Lilach! I'm Ori, your personal coach. Today we work hard. Let's get started!",
+  "heard": "Hey, Lach. I'm Ori, your personal coach. Today, we work hard. Let's get started",
+  "ratio": 0.93
+ },
+ "ori/names/lilach/welcome": {
+  "state": "bad",
+  "text": "Lilach, let's get to work.",
+  "heard": "Lylash, let's get to work",
+  "ratio": 0.8
+ },
+ "ori/names/lilach/go": {
+  "state": "bad",
+  "text": "Let's go, Lilach!",
+  "heard": "Let's go, Leelock",
+  "ratio": 0.67
+ },
+ "ori/names/lilach/last_set": {
+  "state": "bad",
+  "text": "[excited] Lilach, last set! Give it everything!",
+  "heard": "Leelock, last set. Give it everything",
+  "ratio": 0.83
+ },
+ "ori/names/lilach/two_more": {
+  "state": "bad",
+  "text": "Two more, Lilach! Don't give up!",
+  "heard": "Two more, Leelock. Don't give up",
+  "ratio": 0.83
+ },
+ "ori/names/lilach/pr": {
+  "state": "bad",
+  "text": "[excited] New personal record! Lilach, you're a machine!",
+  "heard": "New personal record. We like. You're a machine",
+  "ratio": 0.8
+ },
+ "ori/names/lilach/workout_done": {
+  "state": "bad",
+  "text": "[excited] Workout complete, Lilach! Incredible work. Remember to eat some protein.",
+  "heard": "Work out complete, Leelaq. Incredible work. Remember to eat some protein",
+  "ratio": 0.76
+ },
+ "ori/names/lilach/run_done": {
+  "state": "bad",
+  "text": "[excited] Run complete! Lilach, well done!",
+  "heard": "Run complete. Lilac, well done",
+  "ratio": 0.8
+ },
+ "ori/names/lilach/half": {
+  "state": "bad",
+  "text": "Very nice, Lilach. Keep going.",
+  "heard": "Very nice, Lelock. Keep going",
+  "ratio": 0.8
+ },
+ "ori/names/lilach/proud": {
+  "state": "bad",
+  "text": "Lilach, well done. Seriously.",
+  "heard": "Balak, well done. Seriously",
+  "ratio": 0.75
+ },
+ "ori/names/lilach/push_on": {
+  "state": "bad",
+  "text": "Come on, Lilach! You're stronger than you think!",
+  "heard": "Come on, Lilac. You're stronger than you think",
+  "ratio": 0.88
+ },
+ "ori/names/lilach/hr_ready": {
+  "state": "suspect",
+  "text": "Lilach, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Lelosh, your heart rate has recovered. You're ready for the next set",
+  "ratio": 0.92
+ },
+ "ori/names/dana/hello": {
+  "state": "ok",
+  "text": "[excited] Hey Dana! I'm Ori, your personal coach. Today we work hard. Let's get started!",
+  "heard": "Hey, Dana. I'm Ori, your personal coach. Today, we work hard. Let's get started",
   "ratio": 1.0
  },
- "or/med_deep_close_b": {
+ "ori/names/dana/welcome": {
   "state": "ok",
-  "text": "What was found along the way stays. ... We can return to it with every step, with every breath. ... The journey is over. ... And the path goes on.",
-  "heard": "What was found along the way stays. We can return to it with every step, with every breath. The journey is over and the path goes on.",
+  "text": "Dana, let's get to work.",
+  "heard": "Dana, let's get to work",
+  "ratio": 1.0
+ },
+ "ori/names/dana/go": {
+  "state": "ok",
+  "text": "Let's go, Dana!",
+  "heard": "Let's go, Dana",
+  "ratio": 1.0
+ },
+ "ori/names/dana/last_set": {
+  "state": "ok",
+  "text": "[excited] Dana, last set! Give it everything!",
+  "heard": "Dana, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "ori/names/dana/two_more": {
+  "state": "ok",
+  "text": "Two more, Dana! Don't give up!",
+  "heard": "Two more, Dana. Don't give up",
+  "ratio": 1.0
+ },
+ "ori/names/dana/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Dana, you're a machine!",
+  "heard": "New personal record. Dana, you're a machine",
+  "ratio": 1.0
+ },
+ "ori/names/dana/workout_done": {
+  "state": "suspect",
+  "text": "[excited] Workout complete, Dana! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete, Data. Incredible work. Remember to eat some protein",
+  "ratio": 0.9
+ },
+ "ori/names/dana/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Dana, well done!",
+  "heard": "Run complete. Dana, well done",
+  "ratio": 1.0
+ },
+ "ori/names/dana/half": {
+  "state": "ok",
+  "text": "Very nice, Dana. Keep going.",
+  "heard": "Very nice, Dana. Keep going",
+  "ratio": 1.0
+ },
+ "ori/names/dana/proud": {
+  "state": "ok",
+  "text": "Dana, well done. Seriously.",
+  "heard": "Dana, well done. Seriously",
+  "ratio": 1.0
+ },
+ "ori/names/dana/push_on": {
+  "state": "ok",
+  "text": "Come on, Dana! You're stronger than you think!",
+  "heard": "Come on, Dana. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "ori/names/dana/hr_ready": {
+  "state": "ok",
+  "text": "Dana, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Dana, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "ori/names/liat/hello": {
+  "state": "ok",
+  "text": "[excited] Hey Liat! I'm Ori, your personal coach. Today we work hard. Let's get started!",
+  "heard": "Hey, Liat. I'm Ori, your personal coach. Today, we work hard. Let's get started",
+  "ratio": 1.0
+ },
+ "ori/names/liat/welcome": {
+  "state": "ok",
+  "text": "Liat, let's get to work.",
+  "heard": "Liat, let's get to work",
+  "ratio": 1.0
+ },
+ "ori/names/liat/go": {
+  "state": "ok",
+  "text": "Let's go, Liat!",
+  "heard": "Let's go, Liat",
+  "ratio": 1.0
+ },
+ "ori/names/liat/last_set": {
+  "state": "ok",
+  "text": "[excited] Liat, last set! Give it everything!",
+  "heard": "Liat, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "ori/names/liat/two_more": {
+  "state": "ok",
+  "text": "Two more, Liat! Don't give up!",
+  "heard": "Two more, Liat. Don't give up",
+  "ratio": 1.0
+ },
+ "ori/names/liat/pr": {
+  "state": "bad",
+  "text": "[excited] New personal record! Liat, you're a machine!",
+  "heard": "New personal record. Liad, you're a machine",
+  "ratio": 0.86
+ },
+ "ori/names/liat/workout_done": {
+  "state": "suspect",
+  "text": "[excited] Workout complete, Liat! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete, Leot. Incredible work. Remember to eat some protein",
+  "ratio": 0.9
+ },
+ "ori/names/liat/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Liat, well done!",
+  "heard": "Run complete. Liat, well done",
+  "ratio": 1.0
+ },
+ "ori/names/liat/half": {
+  "state": "bad",
+  "text": "Very nice, Liat. Keep going.",
+  "heard": "Very nicely, Ott. Keep going",
+  "ratio": 0.6
+ },
+ "ori/names/liat/proud": {
+  "state": "ok",
+  "text": "Liat, well done. Seriously.",
+  "heard": "Liat, well done. Seriously",
+  "ratio": 1.0
+ },
+ "ori/names/liat/push_on": {
+  "state": "ok",
+  "text": "Come on, Liat! You're stronger than you think!",
+  "heard": "Come on, Liat. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "ori/names/liat/hr_ready": {
+  "state": "suspect",
+  "text": "Liat, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Liat, your heart rate is recovered. You're ready for the next set",
+  "ratio": 0.92
+ },
+ "noa/names/lilach/hello": {
+  "state": "bad",
+  "text": "[excited] Hi Lilach! I'm Noa, your personal coach. Today we work hard. Let's get started!",
+  "heard": "Hi, Leela. I'm Noah, your personal coach. Today we work hard. Let's get started",
+  "ratio": 0.86
+ },
+ "noa/names/lilach/welcome": {
+  "state": "bad",
+  "text": "Lilach, let's get to work.",
+  "heard": "Lilac, let's get to work",
+  "ratio": 0.8
+ },
+ "noa/names/lilach/go": {
+  "state": "bad",
+  "text": "Let's go, Lilach!",
+  "heard": "Let's go, Liloc",
+  "ratio": 0.67
+ },
+ "noa/names/lilach/last_set": {
+  "state": "bad",
+  "text": "[excited] Lilach, last set! Give it everything!",
+  "heard": "Leela, last set. Give it everything",
+  "ratio": 0.83
+ },
+ "noa/names/lilach/two_more": {
+  "state": "bad",
+  "text": "Two more, Lilach! Don't give up!",
+  "heard": "Two more, Leela. Don't give up",
+  "ratio": 0.83
+ },
+ "noa/names/lilach/pr": {
+  "state": "bad",
+  "text": "[excited] New personal record! Lilach, you're a machine!",
+  "heard": "New personal record. Lilath, you're a machine",
+  "ratio": 0.86
+ },
+ "noa/names/lilach/workout_done": {
+  "state": "suspect",
+  "text": "[excited] Workout complete, Lilach! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete, Leela. Incredible work. Remember to eat some protein",
+  "ratio": 0.9
+ },
+ "noa/names/lilach/run_done": {
+  "state": "bad",
+  "text": "[excited] Run complete! Lilach, well done!",
+  "heard": "Run complete. Lilac, well done",
+  "ratio": 0.8
+ },
+ "noa/names/lilach/half": {
+  "state": "bad",
+  "text": "Very nice, Lilach. Keep going.",
+  "heard": "Very nice, Lilac. Keep going",
+  "ratio": 0.8
+ },
+ "noa/names/lilach/proud": {
+  "state": "bad",
+  "text": "Lilach, well done. Seriously.",
+  "heard": "Lilac, well done. Seriously",
+  "ratio": 0.75
+ },
+ "noa/names/lilach/push_on": {
+  "state": "bad",
+  "text": "Come on, Lilach! You're stronger than you think!",
+  "heard": "Come on, Lilac. You're stronger than you think",
+  "ratio": 0.88
+ },
+ "noa/names/lilach/hr_ready": {
+  "state": "suspect",
+  "text": "Lilach, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Lila, your heart rate has recovered. You're ready for the next set",
+  "ratio": 0.92
+ },
+ "noa/names/dana/hello": {
+  "state": "suspect",
+  "text": "[excited] Hi Dana! I'm Noa, your personal coach. Today we work hard. Let's get started!",
+  "heard": "Hi, Dana. I'm Noah, your personal coach. Today, we work hard. Let's get started",
+  "ratio": 0.93
+ },
+ "noa/names/dana/welcome": {
+  "state": "ok",
+  "text": "Dana, let's get to work.",
+  "heard": "Dana, let's get to work",
+  "ratio": 1.0
+ },
+ "noa/names/dana/go": {
+  "state": "ok",
+  "text": "Let's go, Dana!",
+  "heard": "Let's go, Dana",
+  "ratio": 1.0
+ },
+ "noa/names/dana/last_set": {
+  "state": "ok",
+  "text": "[excited] Dana, last set! Give it everything!",
+  "heard": "Dana, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "noa/names/dana/two_more": {
+  "state": "ok",
+  "text": "Two more, Dana! Don't give up!",
+  "heard": "Two more, Dana. Don't give up",
+  "ratio": 1.0
+ },
+ "noa/names/dana/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Dana, you're a machine!",
+  "heard": "New personal record. Dana, you're a machine",
+  "ratio": 1.0
+ },
+ "noa/names/dana/workout_done": {
+  "state": "suspect",
+  "text": "[excited] Workout complete, Dana! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete, Data. Incredible work. Remember to eat some protein",
+  "ratio": 0.9
+ },
+ "noa/names/dana/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Dana, well done!",
+  "heard": "Run complete. Dana, well done",
+  "ratio": 1.0
+ },
+ "noa/names/dana/half": {
+  "state": "ok",
+  "text": "Very nice, Dana. Keep going.",
+  "heard": "Very nice, Dana. Keep going",
+  "ratio": 1.0
+ },
+ "noa/names/dana/proud": {
+  "state": "ok",
+  "text": "Dana, well done. Seriously.",
+  "heard": "Dana, well done. Seriously",
+  "ratio": 1.0
+ },
+ "noa/names/dana/push_on": {
+  "state": "ok",
+  "text": "Come on, Dana! You're stronger than you think!",
+  "heard": "Come on, Dana. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "noa/names/dana/hr_ready": {
+  "state": "ok",
+  "text": "Dana, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Dana, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "noa/names/liat/hello": {
+  "state": "suspect",
+  "text": "[excited] Hi Liat! I'm Noa, your personal coach. Today we work hard. Let's get started!",
+  "heard": "Hi, Liat. I'm Noah, your personal coach. Today, we work hard. Let's get started",
+  "ratio": 0.93
+ },
+ "noa/names/liat/welcome": {
+  "state": "ok",
+  "text": "Liat, let's get to work.",
+  "heard": "Liat, let's get to work",
+  "ratio": 1.0
+ },
+ "noa/names/liat/go": {
+  "state": "ok",
+  "text": "Let's go, Liat!",
+  "heard": "Let's go, Liat",
+  "ratio": 1.0
+ },
+ "noa/names/liat/last_set": {
+  "state": "ok",
+  "text": "[excited] Liat, last set! Give it everything!",
+  "heard": "Liat, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "noa/names/liat/two_more": {
+  "state": "ok",
+  "text": "Two more, Liat! Don't give up!",
+  "heard": "Two more, Liat. Don't give up",
+  "ratio": 1.0
+ },
+ "noa/names/liat/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Liat, you're a machine!",
+  "heard": "New personal record. Liat, you're a machine",
+  "ratio": 1.0
+ },
+ "noa/names/liat/workout_done": {
+  "state": "bad",
+  "text": "[excited] Workout complete, Liat! Incredible work. Remember to eat some protein.",
+  "heard": "Workout completely on. Incredible work. Remember to eat some protein",
+  "ratio": 0.8
+ },
+ "noa/names/liat/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Liat, well done!",
+  "heard": "Run complete. Liat, well done",
+  "ratio": 1.0
+ },
+ "noa/names/liat/half": {
+  "state": "ok",
+  "text": "Very nice, Liat. Keep going.",
+  "heard": "Very nice, Liat. Keep going",
+  "ratio": 1.0
+ },
+ "noa/names/liat/proud": {
+  "state": "ok",
+  "text": "Liat, well done. Seriously.",
+  "heard": "Liat, well done. Seriously",
+  "ratio": 1.0
+ },
+ "noa/names/liat/push_on": {
+  "state": "ok",
+  "text": "Come on, Liat! You're stronger than you think!",
+  "heard": "Come on, Liat. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "noa/names/liat/hr_ready": {
+  "state": "ok",
+  "text": "Liat, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Liat, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "maya/names/lilach/hello": {
+  "state": "ok",
+  "text": "[excited] Hi Lilach! I'm Maya, your calisthenics coach. Here we build body control, step by step. Let's begin!",
+  "heard": "Hi, Lilach. I'm Maya, your calisthenics coach. Here, we build body control step by step. Let's begin",
+  "ratio": 1.0
+ },
+ "maya/names/lilach/welcome": {
+  "state": "bad",
+  "text": "Lilach, let's get to work.",
+  "heard": "Lilah, let's get to work",
+  "ratio": 0.8
+ },
+ "maya/names/lilach/go": {
+  "state": "ok",
+  "text": "Let's go, Lilach!",
+  "heard": "Let's go, Lilach",
+  "ratio": 1.0
+ },
+ "maya/names/lilach/last_set": {
+  "state": "bad",
+  "text": "[excited] Lilach, last set! Give it everything!",
+  "heard": "Lila, last set. Give it everything",
+  "ratio": 0.83
+ },
+ "maya/names/lilach/two_more": {
+  "state": "bad",
+  "text": "Two more, Lilach! Don't give up!",
+  "heard": "Two more, Lilah. Don't give up",
+  "ratio": 0.83
+ },
+ "maya/names/lilach/pr": {
+  "state": "bad",
+  "text": "[excited] New personal record! Lilach, you're a machine!",
+  "heard": "New personal record. Lilath, you're a machine",
+  "ratio": 0.86
+ },
+ "maya/names/lilach/workout_done": {
+  "state": "bad",
+  "text": "[excited] Workout complete, Lilach! Incredible work. Remember to eat some protein.",
+  "heard": "Work out complete, Leela. Incredible work. Remember to eat some protein",
+  "ratio": 0.76
+ },
+ "maya/names/lilach/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Lilach, well done!",
+  "heard": "Run complete. Lilach, well done",
+  "ratio": 1.0
+ },
+ "maya/names/lilach/half": {
+  "state": "bad",
+  "text": "Very nice, Lilach. Keep going.",
+  "heard": "Very nice, Leela. Keep going",
+  "ratio": 0.8
+ },
+ "maya/names/lilach/proud": {
+  "state": "bad",
+  "text": "Lilach, well done. Seriously.",
+  "heard": "Lilac, well done. Seriously",
+  "ratio": 0.75
+ },
+ "maya/names/lilach/push_on": {
+  "state": "ok",
+  "text": "Come on, Lilach! You're stronger than you think!",
+  "heard": "Come on, Lilach. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "maya/names/lilach/hr_ready": {
+  "state": "suspect",
+  "text": "Lilach, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Lilac, your heart rate has recovered. You're ready for the next set",
+  "ratio": 0.92
+ },
+ "maya/names/dana/hello": {
+  "state": "ok",
+  "text": "[excited] Hi Dana! I'm Maya, your calisthenics coach. Here we build body control, step by step. Let's begin!",
+  "heard": "Hi, Dana. I'm Maya, your calisthenics coach. Here we build body control step by step. Let's begin",
+  "ratio": 1.0
+ },
+ "maya/names/dana/welcome": {
+  "state": "ok",
+  "text": "Dana, let's get to work.",
+  "heard": "Dana, let's get to work",
+  "ratio": 1.0
+ },
+ "maya/names/dana/go": {
+  "state": "ok",
+  "text": "Let's go, Dana!",
+  "heard": "Let's go, Dana",
+  "ratio": 1.0
+ },
+ "maya/names/dana/last_set": {
+  "state": "ok",
+  "text": "[excited] Dana, last set! Give it everything!",
+  "heard": "Dana, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "maya/names/dana/two_more": {
+  "state": "ok",
+  "text": "Two more, Dana! Don't give up!",
+  "heard": "Two more, Dana. Don't give up",
+  "ratio": 1.0
+ },
+ "maya/names/dana/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Dana, you're a machine!",
+  "heard": "New personal record. Dana, you're a machine",
+  "ratio": 1.0
+ },
+ "maya/names/dana/workout_done": {
+  "state": "ok",
+  "text": "[excited] Workout complete, Dana! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete. Dana, incredible work. Remember to eat some protein",
+  "ratio": 1.0
+ },
+ "maya/names/dana/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Dana, well done!",
+  "heard": "Run complete. Dana, well done",
+  "ratio": 1.0
+ },
+ "maya/names/dana/half": {
+  "state": "ok",
+  "text": "Very nice, Dana. Keep going.",
+  "heard": "Very nice, Dana. Keep going",
+  "ratio": 1.0
+ },
+ "maya/names/dana/proud": {
+  "state": "ok",
+  "text": "Dana, well done. Seriously.",
+  "heard": "Dana, well done. Seriously",
+  "ratio": 1.0
+ },
+ "maya/names/dana/push_on": {
+  "state": "ok",
+  "text": "Come on, Dana! You're stronger than you think!",
+  "heard": "Come on, Dana, you're stronger than you think",
+  "ratio": 1.0
+ },
+ "maya/names/dana/hr_ready": {
+  "state": "ok",
+  "text": "Dana, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Dana, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "maya/names/liat/hello": {
+  "state": "ok",
+  "text": "[excited] Hi Liat! I'm Maya, your calisthenics coach. Here we build body control, step by step. Let's begin!",
+  "heard": "Hi, Liat. I'm Maya, your calisthenics coach. Here we build body control step by step. Let's begin",
+  "ratio": 1.0
+ },
+ "maya/names/liat/welcome": {
+  "state": "ok",
+  "text": "Liat, let's get to work.",
+  "heard": "Liat, let's get to work",
+  "ratio": 1.0
+ },
+ "maya/names/liat/go": {
+  "state": "ok",
+  "text": "Let's go, Liat!",
+  "heard": "Let's go, Liat",
+  "ratio": 1.0
+ },
+ "maya/names/liat/last_set": {
+  "state": "bad",
+  "text": "[excited] Liat, last set! Give it everything!",
+  "heard": "Leah, last set. Give it everything",
+  "ratio": 0.83
+ },
+ "maya/names/liat/two_more": {
+  "state": "bad",
+  "text": "Two more, Liat! Don't give up!",
+  "heard": "Two more, Leot. Don't give up",
+  "ratio": 0.83
+ },
+ "maya/names/liat/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Liat, you're a machine!",
+  "heard": "New personal record! Liat, you're a machine",
+  "ratio": 1.0
+ },
+ "maya/names/liat/workout_done": {
+  "state": "ok",
+  "text": "[excited] Workout complete, Liat! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete. Liat, incredible work. Remember to eat some protein",
+  "ratio": 1.0
+ },
+ "maya/names/liat/run_done": {
+  "state": "bad",
+  "text": "[excited] Run complete! Liat, well done!",
+  "heard": "Run complete. We are well done",
+  "ratio": 0.73
+ },
+ "maya/names/liat/half": {
+  "state": "ok",
+  "text": "Very nice, Liat. Keep going.",
+  "heard": "Very nice, Liat. Keep going",
+  "ratio": 1.0
+ },
+ "maya/names/liat/proud": {
+  "state": "bad",
+  "text": "Liat, well done. Seriously.",
+  "heard": "We ought. Well done. Seriously",
+  "ratio": 0.67
+ },
+ "maya/names/liat/push_on": {
+  "state": "bad",
+  "text": "Come on, Liat! You're stronger than you think!",
+  "heard": "Come on, Lia. You're stronger than you think",
+  "ratio": 0.88
+ },
+ "maya/names/liat/hr_ready": {
+  "state": "ok",
+  "text": "Liat, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Liat, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "tamar/names/lilach/hello": {
+  "state": "suspect",
+  "text": "Hi Lilach, I'm Tamar, your mobility and flexibility coach. Today we move slowly, breathe, and let the body open up. Let's begin.",
+  "heard": "Hi, Lilaf. I'm Tamar, your mobility and flexibility coach. Today, we move slowly, breathe, and let the body open up. Let's begin",
+  "ratio": 0.95
+ },
+ "tamar/names/lilach/welcome": {
+  "state": "bad",
+  "text": "Lilach, let's get to work.",
+  "heard": "Lilac, let's get to work",
+  "ratio": 0.8
+ },
+ "tamar/names/lilach/go": {
+  "state": "ok",
+  "text": "Let's go, Lilach!",
+  "heard": "Let's go, Lilach",
+  "ratio": 1.0
+ },
+ "tamar/names/lilach/last_set": {
+  "state": "bad",
+  "text": "[excited] Lilach, last set! Give it everything!",
+  "heard": "Leela, last set. Give it everything",
+  "ratio": 0.83
+ },
+ "tamar/names/lilach/two_more": {
+  "state": "ok",
+  "text": "Two more, Lilach! Don't give up!",
+  "heard": "Two more. Lilach, don't give up",
+  "ratio": 1.0
+ },
+ "tamar/names/lilach/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Lilach, you're a machine!",
+  "heard": "New personal record. Lilach, you're a machine",
+  "ratio": 1.0
+ },
+ "tamar/names/lilach/workout_done": {
+  "state": "bad",
+  "text": "Workout complete, Lilach. Your body will thank you tomorrow.",
+  "heard": "Work out completely, Lach. Your body will thank you tomorrow",
+  "ratio": 0.63
+ },
+ "tamar/names/lilach/run_done": {
+  "state": "bad",
+  "text": "[excited] Run complete! Lilach, well done!",
+  "heard": "Run complete. Lilah, well done",
+  "ratio": 0.8
+ },
+ "tamar/names/lilach/half": {
+  "state": "bad",
+  "text": "Very nice, Lilach. Keep going.",
+  "heard": "Very nice, Lilac. Keep going",
+  "ratio": 0.8
+ },
+ "tamar/names/lilach/proud": {
+  "state": "ok",
+  "text": "Lilach, well done. Seriously.",
+  "heard": "Lilach, well done. Seriously",
+  "ratio": 1.0
+ },
+ "tamar/names/lilach/push_on": {
+  "state": "bad",
+  "text": "Come on, Lilach! You're stronger than you think!",
+  "heard": "Come on, Leela. You're stronger than you think",
+  "ratio": 0.88
+ },
+ "tamar/names/lilach/hr_ready": {
+  "state": "suspect",
+  "text": "Lilach, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Lilaq, your heart rate has recovered. You're ready for the next set",
+  "ratio": 0.92
+ },
+ "tamar/names/dana/hello": {
+  "state": "ok",
+  "text": "Hi Dana, I'm Tamar, your mobility and flexibility coach. Today we move slowly, breathe, and let the body open up. Let's begin.",
+  "heard": "Hi, Dana. I'm Tamar, your mobility and flexibility coach. Today, we move slowly, breathe, and let the body open up. Let's begin",
+  "ratio": 1.0
+ },
+ "tamar/names/dana/welcome": {
+  "state": "ok",
+  "text": "Dana, let's get to work.",
+  "heard": "Dana, let's get to work",
+  "ratio": 1.0
+ },
+ "tamar/names/dana/go": {
+  "state": "ok",
+  "text": "Let's go, Dana!",
+  "heard": "Let's go, Dana",
+  "ratio": 1.0
+ },
+ "tamar/names/dana/last_set": {
+  "state": "ok",
+  "text": "[excited] Dana, last set! Give it everything!",
+  "heard": "Dana, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "tamar/names/dana/two_more": {
+  "state": "ok",
+  "text": "Two more, Dana! Don't give up!",
+  "heard": "Two more, Dana. Don't give up",
+  "ratio": 1.0
+ },
+ "tamar/names/dana/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Dana, you're a machine!",
+  "heard": "New personal record. Dana, you're a machine",
+  "ratio": 1.0
+ },
+ "tamar/names/dana/workout_done": {
+  "state": "ok",
+  "text": "Workout complete, Dana. Your body will thank you tomorrow.",
+  "heard": "Workout complete, Dana. Your body will thank you tomorrow",
+  "ratio": 1.0
+ },
+ "tamar/names/dana/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Dana, well done!",
+  "heard": "Run complete. Dana, well done",
+  "ratio": 1.0
+ },
+ "tamar/names/dana/half": {
+  "state": "ok",
+  "text": "Very nice, Dana. Keep going.",
+  "heard": "Very nice, Dana. Keep going",
+  "ratio": 1.0
+ },
+ "tamar/names/dana/proud": {
+  "state": "ok",
+  "text": "Dana, well done. Seriously.",
+  "heard": "Dana, well done. Seriously",
+  "ratio": 1.0
+ },
+ "tamar/names/dana/push_on": {
+  "state": "ok",
+  "text": "Come on, Dana! You're stronger than you think!",
+  "heard": "Come on, Dana. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "tamar/names/dana/hr_ready": {
+  "state": "ok",
+  "text": "Dana, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Dana, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "tamar/names/liat/hello": {
+  "state": "suspect",
+  "text": "Hi Liat, I'm Tamar, your mobility and flexibility coach. Today we move slowly, breathe, and let the body open up. Let's begin.",
+  "heard": "Hi, Liat. I, I'm Tamar, your mobility and flexibility coach. Today, we move slowly, breathe, and let the body open up. Let's begin",
+  "ratio": 0.98
+ },
+ "tamar/names/liat/welcome": {
+  "state": "ok",
+  "text": "Liat, let's get to work.",
+  "heard": "Liat, let's get to work",
+  "ratio": 1.0
+ },
+ "tamar/names/liat/go": {
+  "state": "ok",
+  "text": "Let's go, Liat!",
+  "heard": "Let's go, Liat",
+  "ratio": 1.0
+ },
+ "tamar/names/liat/last_set": {
+  "state": "ok",
+  "text": "[excited] Liat, last set! Give it everything!",
+  "heard": "Liat, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "tamar/names/liat/two_more": {
+  "state": "bad",
+  "text": "Two more, Liat! Don't give up!",
+  "heard": "Two more, Leah. Don't give up",
+  "ratio": 0.83
+ },
+ "tamar/names/liat/pr": {
+  "state": "bad",
+  "text": "[excited] New personal record! Liat, you're a machine!",
+  "heard": "New personal record. Leah, you're a machine",
+  "ratio": 0.86
+ },
+ "tamar/names/liat/workout_done": {
+  "state": "bad",
+  "text": "Workout complete, Liat. Your body will thank you tomorrow.",
+  "heard": "Work out completely, Ott. Your body will thank you tomorrow",
+  "ratio": 0.63
+ },
+ "tamar/names/liat/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Liat, well done!",
+  "heard": "Run complete. Liat, well done",
+  "ratio": 1.0
+ },
+ "tamar/names/liat/half": {
+  "state": "bad",
+  "text": "Very nice, Liat. Keep going.",
+  "heard": "Very nicely. Uh, keep going",
+  "ratio": 0.6
+ },
+ "tamar/names/liat/proud": {
+  "state": "ok",
+  "text": "Liat, well done. Seriously.",
+  "heard": "Liat, well done. Seriously",
+  "ratio": 1.0
+ },
+ "tamar/names/liat/push_on": {
+  "state": "ok",
+  "text": "Come on, Liat! You're stronger than you think!",
+  "heard": "Come on, Liat. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "tamar/names/liat/hr_ready": {
+  "state": "suspect",
+  "text": "Liat, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Leah, your heart rate has recovered. You're ready for the next set",
+  "ratio": 0.92
+ },
+ "guy/names/lilach/hello": {
+  "state": "suspect",
+  "text": "[excited] Hi Lilach! I'm Guy, your running coach. Today we hit the road — at the right pace, step by step. Let's go!",
+  "heard": "Hi, Lilac. I'm Guy, your running coach. Today we hit the road at the right pace, step by step. Let's go",
+  "ratio": 0.95
+ },
+ "guy/names/lilach/welcome": {
+  "state": "bad",
+  "text": "Lilach, let's get to work.",
+  "heard": "Lilac, let's get to work",
+  "ratio": 0.8
+ },
+ "guy/names/lilach/go": {
+  "state": "bad",
+  "text": "Let's go, Lilach!",
+  "heard": "Let's go, Leelock",
+  "ratio": 0.67
+ },
+ "guy/names/lilach/last_set": {
+  "state": "bad",
+  "text": "[excited] Lilach, last set! Give it everything!",
+  "heard": "Lilac, last set. Give it everything",
+  "ratio": 0.83
+ },
+ "guy/names/lilach/two_more": {
+  "state": "bad",
+  "text": "Two more, Lilach! Don't give up!",
+  "heard": "Two more, Lilac. Don't give up",
+  "ratio": 0.83
+ },
+ "guy/names/lilach/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Lilach, you're a machine!",
+  "heard": "New personal record. Lilach, you're a machine",
+  "ratio": 1.0
+ },
+ "guy/names/lilach/workout_done": {
+  "state": "suspect",
+  "text": "[excited] Workout complete, Lilach! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete, Lilac. Incredible work. Remember to eat some protein",
+  "ratio": 0.9
+ },
+ "guy/names/lilach/run_done": {
+  "state": "bad",
+  "text": "[excited] Run complete! Lilach, well done!",
+  "heard": "Run complete. Lilac, well done",
+  "ratio": 0.8
+ },
+ "guy/names/lilach/half": {
+  "state": "bad",
+  "text": "Very nice, Lilach. Keep going.",
+  "heard": "Very nice, Leelock. Keep going",
+  "ratio": 0.8
+ },
+ "guy/names/lilach/proud": {
+  "state": "bad",
+  "text": "Lilach, well done. Seriously.",
+  "heard": "Lilac, well done. Seriously",
+  "ratio": 0.75
+ },
+ "guy/names/lilach/push_on": {
+  "state": "bad",
+  "text": "Come on, Lilach! You're stronger than you think!",
+  "heard": "Come on, Lilac. You're stronger than you think",
+  "ratio": 0.88
+ },
+ "guy/names/lilach/hr_ready": {
+  "state": "suspect",
+  "text": "Lilach, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Lilac, your heart rate has recovered. You're ready for the next set",
+  "ratio": 0.92
+ },
+ "guy/names/dana/hello": {
+  "state": "ok",
+  "text": "[excited] Hi Dana! I'm Guy, your running coach. Today we hit the road — at the right pace, step by step. Let's go!",
+  "heard": "Hi, Dana. I'm Guy, your running coach. Today we hit the road at the right pace, step by step. Let's go",
+  "ratio": 1.0
+ },
+ "guy/names/dana/welcome": {
+  "state": "ok",
+  "text": "Dana, let's get to work.",
+  "heard": "Dana, let's get to work",
+  "ratio": 1.0
+ },
+ "guy/names/dana/go": {
+  "state": "ok",
+  "text": "Let's go, Dana!",
+  "heard": "Let's go, Dana",
+  "ratio": 1.0
+ },
+ "guy/names/dana/last_set": {
+  "state": "ok",
+  "text": "[excited] Dana, last set! Give it everything!",
+  "heard": "Dana, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "guy/names/dana/two_more": {
+  "state": "ok",
+  "text": "Two more, Dana! Don't give up!",
+  "heard": "Two more, Dana. Don't give up",
+  "ratio": 1.0
+ },
+ "guy/names/dana/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Dana, you're a machine!",
+  "heard": "New personal record. Dana, you're a machine",
+  "ratio": 1.0
+ },
+ "guy/names/dana/workout_done": {
+  "state": "ok",
+  "text": "[excited] Workout complete, Dana! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete, Dana. Incredible work. Remember to eat some protein",
+  "ratio": 1.0
+ },
+ "guy/names/dana/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Dana, well done!",
+  "heard": "Run complete. Dana, well done",
+  "ratio": 1.0
+ },
+ "guy/names/dana/half": {
+  "state": "ok",
+  "text": "Very nice, Dana. Keep going.",
+  "heard": "Very nice, Dana. Keep going",
+  "ratio": 1.0
+ },
+ "guy/names/dana/proud": {
+  "state": "ok",
+  "text": "Dana, well done. Seriously.",
+  "heard": "Dana, well done. Seriously",
+  "ratio": 1.0
+ },
+ "guy/names/dana/push_on": {
+  "state": "ok",
+  "text": "Come on, Dana! You're stronger than you think!",
+  "heard": "Come on, Dana. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "guy/names/dana/hr_ready": {
+  "state": "ok",
+  "text": "Dana, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Dana, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "guy/names/liat/hello": {
+  "state": "ok",
+  "text": "[excited] Hi Liat! I'm Guy, your running coach. Today we hit the road — at the right pace, step by step. Let's go!",
+  "heard": "Hi, Liat. I'm Guy, your running coach. Today, we hit the road at the right pace, step by step. Let's go",
+  "ratio": 1.0
+ },
+ "guy/names/liat/welcome": {
+  "state": "ok",
+  "text": "Liat, let's get to work.",
+  "heard": "Liat, let's get to work",
+  "ratio": 1.0
+ },
+ "guy/names/liat/go": {
+  "state": "ok",
+  "text": "Let's go, Liat!",
+  "heard": "Let's go, Liat",
+  "ratio": 1.0
+ },
+ "guy/names/liat/last_set": {
+  "state": "ok",
+  "text": "[excited] Liat, last set! Give it everything!",
+  "heard": "Liat, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "guy/names/liat/two_more": {
+  "state": "ok",
+  "text": "Two more, Liat! Don't give up!",
+  "heard": "Two more, Liat. Don't give up",
+  "ratio": 1.0
+ },
+ "guy/names/liat/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Liat, you're a machine!",
+  "heard": "New personal record. Liat, you're a machine",
+  "ratio": 1.0
+ },
+ "guy/names/liat/workout_done": {
+  "state": "ok",
+  "text": "[excited] Workout complete, Liat! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete, Liat. Incredible work. Remember to eat some protein",
+  "ratio": 1.0
+ },
+ "guy/names/liat/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Liat, well done!",
+  "heard": "Run complete. Liat, well done",
+  "ratio": 1.0
+ },
+ "guy/names/liat/half": {
+  "state": "bad",
+  "text": "Very nice, Liat. Keep going.",
+  "heard": "Very nice, Leon. Keep going",
+  "ratio": 0.8
+ },
+ "guy/names/liat/proud": {
+  "state": "ok",
+  "text": "Liat, well done. Seriously.",
+  "heard": "Liat, well done. Seriously",
+  "ratio": 1.0
+ },
+ "guy/names/liat/push_on": {
+  "state": "ok",
+  "text": "Come on, Liat! You're stronger than you think!",
+  "heard": "Come on, Liat. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "guy/names/liat/hr_ready": {
+  "state": "ok",
+  "text": "Liat, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Liat, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "shira/names/lilach/hello": {
+  "state": "ok",
+  "text": "[excited] Hi Lilach! I'm Shira, your running coach. Today we run smart: easy most of the time, and enjoying the way. Let's go!",
+  "heard": "Hi, Lilach. I'm Shira, your running coach. Today we run smart, easy most of the time, and enjoying the way. Let's go",
+  "ratio": 1.0
+ },
+ "shira/names/lilach/welcome": {
+  "state": "bad",
+  "text": "Lilach, let's get to work.",
+  "heard": "Lilac, let's get to work",
+  "ratio": 0.8
+ },
+ "shira/names/lilach/go": {
+  "state": "bad",
+  "text": "Let's go, Lilach!",
+  "heard": "Let's go, Lilac",
+  "ratio": 0.67
+ },
+ "shira/names/lilach/last_set": {
+  "state": "bad",
+  "text": "[excited] Lilach, last set! Give it everything!",
+  "heard": "Lilac, last set. Give it everything",
+  "ratio": 0.83
+ },
+ "shira/names/lilach/two_more": {
+  "state": "bad",
+  "text": "Two more, Lilach! Don't give up!",
+  "heard": "Two more, Leela. Don't give up",
+  "ratio": 0.83
+ },
+ "shira/names/lilach/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Lilach, you're a machine!",
+  "heard": "New personal record. Lilach, you're a machine",
+  "ratio": 1.0
+ },
+ "shira/names/lilach/workout_done": {
+  "state": "suspect",
+  "text": "[excited] Workout complete, Lilach! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete, Lilac. Incredible work. Remember to eat some protein",
+  "ratio": 0.9
+ },
+ "shira/names/lilach/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Lilach, well done!",
+  "heard": "Run complete. Lilach, well done",
+  "ratio": 1.0
+ },
+ "shira/names/lilach/half": {
+  "state": "bad",
+  "text": "Very nice, Lilach. Keep going.",
+  "heard": "Very nice, Leela. Keep going",
+  "ratio": 0.8
+ },
+ "shira/names/lilach/walk_hello": {
+  "state": "suspect",
+  "text": "Hi Lilach! I'm Shira. Today we're heading out for a walk — at the right pace, with a clear head. Let's go!",
+  "heard": "Hi, Leela. I'm Shira. Today we're heading out for a walk at the right pace with a clear head. Let's go",
+  "ratio": 0.95
+ },
+ "shira/names/lilach/walk_done": {
+  "state": "bad",
+  "text": "[excited] Walk complete! Lilach, well done!",
+  "heard": "Walk complete. Lela, well done",
+  "ratio": 0.8
+ },
+ "shira/names/lilach/proud": {
+  "state": "bad",
+  "text": "Lilach, well done. Seriously.",
+  "heard": "Lilac, well done. Seriously",
+  "ratio": 0.75
+ },
+ "shira/names/lilach/push_on": {
+  "state": "ok",
+  "text": "Come on, Lilach! You're stronger than you think!",
+  "heard": "Come on, Lilach. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "shira/names/lilach/hr_ready": {
+  "state": "suspect",
+  "text": "Lilach, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Lilac, your heart rate has recovered. You're ready for the next set",
+  "ratio": 0.92
+ },
+ "shira/names/dana/hello": {
+  "state": "ok",
+  "text": "[excited] Hi Dana! I'm Shira, your running coach. Today we run smart: easy most of the time, and enjoying the way. Let's go!",
+  "heard": "Hi, Dana. I'm Shira, your running coach. Today, we run smart, easy most of the time, and enjoying the way. Let's go",
+  "ratio": 1.0
+ },
+ "shira/names/dana/welcome": {
+  "state": "ok",
+  "text": "Dana, let's get to work.",
+  "heard": "Dana, let's get to work",
+  "ratio": 1.0
+ },
+ "shira/names/dana/go": {
+  "state": "ok",
+  "text": "Let's go, Dana!",
+  "heard": "Let's go, Dana",
+  "ratio": 1.0
+ },
+ "shira/names/dana/last_set": {
+  "state": "ok",
+  "text": "[excited] Dana, last set! Give it everything!",
+  "heard": "Dana, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "shira/names/dana/two_more": {
+  "state": "ok",
+  "text": "Two more, Dana! Don't give up!",
+  "heard": "Two more, Dana. Don't give up",
+  "ratio": 1.0
+ },
+ "shira/names/dana/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Dana, you're a machine!",
+  "heard": "New personal record. Dana, you're a machine",
+  "ratio": 1.0
+ },
+ "shira/names/dana/workout_done": {
+  "state": "ok",
+  "text": "[excited] Workout complete, Dana! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete, Dana. Incredible work. Remember to eat some protein",
+  "ratio": 1.0
+ },
+ "shira/names/dana/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Dana, well done!",
+  "heard": "Run complete. Dana, well done",
+  "ratio": 1.0
+ },
+ "shira/names/dana/half": {
+  "state": "ok",
+  "text": "Very nice, Dana. Keep going.",
+  "heard": "Very nice, Dana. Keep going",
+  "ratio": 1.0
+ },
+ "shira/names/dana/walk_hello": {
+  "state": "ok",
+  "text": "Hi Dana! I'm Shira. Today we're heading out for a walk — at the right pace, with a clear head. Let's go!",
+  "heard": "Hi, Dana. I'm Shira. Today we're heading out for a walk at the right pace with a clear head. Let's go",
+  "ratio": 1.0
+ },
+ "shira/names/dana/walk_done": {
+  "state": "ok",
+  "text": "[excited] Walk complete! Dana, well done!",
+  "heard": "Walk complete. Dana, well done",
+  "ratio": 1.0
+ },
+ "shira/names/dana/proud": {
+  "state": "ok",
+  "text": "Dana, well done. Seriously.",
+  "heard": "Dana, well done. Seriously",
+  "ratio": 1.0
+ },
+ "shira/names/dana/push_on": {
+  "state": "ok",
+  "text": "Come on, Dana! You're stronger than you think!",
+  "heard": "Come on, Dana. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "shira/names/dana/hr_ready": {
+  "state": "ok",
+  "text": "Dana, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Dana, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "shira/names/liat/hello": {
+  "state": "ok",
+  "text": "[excited] Hi Liat! I'm Shira, your running coach. Today we run smart: easy most of the time, and enjoying the way. Let's go!",
+  "heard": "Hi, Liat. I'm Shira, your running coach. Today, we run smart, easy most of the time, and enjoying the way. Let's go",
+  "ratio": 1.0
+ },
+ "shira/names/liat/welcome": {
+  "state": "ok",
+  "text": "Liat, let's get to work.",
+  "heard": "Liat, let's get to work",
+  "ratio": 1.0
+ },
+ "shira/names/liat/go": {
+  "state": "bad",
+  "text": "Let's go, Liat!",
+  "heard": "Let's go, Leah",
+  "ratio": 0.67
+ },
+ "shira/names/liat/last_set": {
+  "state": "bad",
+  "text": "[excited] Liat, last set! Give it everything!",
+  "heard": "We are last set. Give it everything",
+  "ratio": 0.77
+ },
+ "shira/names/liat/two_more": {
+  "state": "ok",
+  "text": "Two more, Liat! Don't give up!",
+  "heard": "Two more, Liat. Don't give up",
+  "ratio": 1.0
+ },
+ "shira/names/liat/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Liat, you're a machine!",
+  "heard": "New personal record. Liat, you're a machine",
+  "ratio": 1.0
+ },
+ "shira/names/liat/workout_done": {
+  "state": "ok",
+  "text": "[excited] Workout complete, Liat! Incredible work. Remember to eat some protein.",
+  "heard": "Workout complete. Liat, incredible work. Remember to eat some protein",
+  "ratio": 1.0
+ },
+ "shira/names/liat/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Liat, well done!",
+  "heard": "Run complete. Liat, well done",
+  "ratio": 1.0
+ },
+ "shira/names/liat/half": {
+  "state": "bad",
+  "text": "Very nice, Liat. Keep going.",
+  "heard": "Very nicely, uh, keep going",
+  "ratio": 0.6
+ },
+ "shira/names/liat/walk_hello": {
+  "state": "ok",
+  "text": "Hi Liat! I'm Shira. Today we're heading out for a walk — at the right pace, with a clear head. Let's go!",
+  "heard": "Hi, Liat. I'm Shira. Today we're heading out for a walk at the right pace with a clear head. Let's go",
+  "ratio": 1.0
+ },
+ "shira/names/liat/walk_done": {
+  "state": "ok",
+  "text": "[excited] Walk complete! Liat, well done!",
+  "heard": "Walk complete. Liat, well done",
+  "ratio": 1.0
+ },
+ "shira/names/liat/proud": {
+  "state": "bad",
+  "text": "Liat, well done. Seriously.",
+  "heard": "We got well done, seriously",
+  "ratio": 0.67
+ },
+ "shira/names/liat/push_on": {
+  "state": "ok",
+  "text": "Come on, Liat! You're stronger than you think!",
+  "heard": "Come on, Liat. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "shira/names/liat/hr_ready": {
+  "state": "ok",
+  "text": "Liat, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Liat, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "lia/names/lilach/hello": {
+  "state": "suspect",
+  "text": "[excited] Hi Lilach! I'm Lia. Today's workout is short and intense — give everything during the work, and really rest during the rest. Let's go!",
+  "heard": "Hi, Lilach. I'm Leah. Today's workout is short and intense. Give everything during the work and really rest during the rest. Let's go",
+  "ratio": 0.96
+ },
+ "lia/names/lilach/welcome": {
+  "state": "bad",
+  "text": "Lilach, let's get to work.",
+  "heard": "Lilac, let's get to work",
+  "ratio": 0.8
+ },
+ "lia/names/lilach/go": {
+  "state": "bad",
+  "text": "Let's go, Lilach!",
+  "heard": "Let's go Lilac",
+  "ratio": 0.67
+ },
+ "lia/names/lilach/last_set": {
+  "state": "bad",
+  "text": "[excited] Lilach, last set! Give it everything!",
+  "heard": "Lilah, last set. Give it everything",
+  "ratio": 0.83
+ },
+ "lia/names/lilach/two_more": {
+  "state": "bad",
+  "text": "Two more, Lilach! Don't give up!",
+  "heard": "Two more, Lilac. Don't give up",
+  "ratio": 0.83
+ },
+ "lia/names/lilach/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Lilach, you're a machine!",
+  "heard": "New personal record! Lilach, you're a machine",
+  "ratio": 1.0
+ },
+ "lia/names/lilach/workout_done": {
+  "state": "ok",
+  "text": "[excited] Workout complete, Lilach! Now water, and a deep breath.",
+  "heard": "Workout complete, Lilach. Now water and a deep breath",
+  "ratio": 1.0
+ },
+ "lia/names/lilach/run_done": {
+  "state": "bad",
+  "text": "[excited] Run complete! Lilach, well done!",
+  "heard": "Run complete. Leelaq, well done",
+  "ratio": 0.8
+ },
+ "lia/names/lilach/half": {
+  "state": "bad",
+  "text": "Very nice, Lilach. Keep going.",
+  "heard": "Very nice, Leelock. Keep going",
+  "ratio": 0.8
+ },
+ "lia/names/lilach/pil_hello": {
+  "state": "bad",
+  "text": "Hi Lilach, I'm Lia. Today is Pilates: slow, precise movement that comes from your center. Let's begin.",
+  "heard": "Hi, Lilac. I'm Leah. Today is Pilates. Slow, precise movement that comes from your center. Let's begin",
+  "ratio": 0.88
+ },
+ "lia/names/lilach/proud": {
+  "state": "bad",
+  "text": "Lilach, well done. Seriously.",
+  "heard": "Lailash, well done. Seriously",
+  "ratio": 0.75
+ },
+ "lia/names/lilach/push_on": {
+  "state": "bad",
+  "text": "Come on, Lilach! You're stronger than you think!",
+  "heard": "Come on, Lilac. You're stronger than you think",
+  "ratio": 0.88
+ },
+ "lia/names/lilach/hr_ready": {
+  "state": "suspect",
+  "text": "Lilach, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Lilac, your heart rate has recovered. You're ready for the next set",
+  "ratio": 0.92
+ },
+ "lia/names/dana/hello": {
+  "state": "suspect",
+  "text": "[excited] Hi Dana! I'm Lia. Today's workout is short and intense — give everything during the work, and really rest during the rest. Let's go!",
+  "heard": "Hi, Dana. I'm Leah. Today's workout is short and intense. Give everything during the work and really rest during the rest. Let's go",
+  "ratio": 0.96
+ },
+ "lia/names/dana/welcome": {
+  "state": "ok",
+  "text": "Dana, let's get to work.",
+  "heard": "Dana, let's get to work",
+  "ratio": 1.0
+ },
+ "lia/names/dana/go": {
+  "state": "ok",
+  "text": "Let's go, Dana!",
+  "heard": "Let's go, Dana",
+  "ratio": 1.0
+ },
+ "lia/names/dana/last_set": {
+  "state": "ok",
+  "text": "[excited] Dana, last set! Give it everything!",
+  "heard": "Dana, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "lia/names/dana/two_more": {
+  "state": "ok",
+  "text": "Two more, Dana! Don't give up!",
+  "heard": "Two more, Dana. Don't give up",
+  "ratio": 1.0
+ },
+ "lia/names/dana/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Dana, you're a machine!",
+  "heard": "New personal record. Dana, you're a machine",
+  "ratio": 1.0
+ },
+ "lia/names/dana/workout_done": {
+  "state": "ok",
+  "text": "[excited] Workout complete, Dana! Now water, and a deep breath.",
+  "heard": "Workout complete, Dana. Now water and a deep breath",
+  "ratio": 1.0
+ },
+ "lia/names/dana/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Dana, well done!",
+  "heard": "Run complete. Dana, well done",
+  "ratio": 1.0
+ },
+ "lia/names/dana/half": {
+  "state": "ok",
+  "text": "Very nice, Dana. Keep going.",
+  "heard": "Very nice, Dana. Keep going",
+  "ratio": 1.0
+ },
+ "lia/names/dana/pil_hello": {
+  "state": "suspect",
+  "text": "Hi Dana, I'm Lia. Today is Pilates: slow, precise movement that comes from your center. Let's begin.",
+  "heard": "Hi, Dana. I'm Leah. Today is Pilates, slow, precise movement that comes from your center. Let's begin",
+  "ratio": 0.94
+ },
+ "lia/names/dana/proud": {
+  "state": "ok",
+  "text": "Dana, well done. Seriously.",
+  "heard": "Dana, well done. Seriously",
+  "ratio": 1.0
+ },
+ "lia/names/dana/push_on": {
+  "state": "ok",
+  "text": "Come on, Dana! You're stronger than you think!",
+  "heard": "Come on, Dana. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "lia/names/dana/hr_ready": {
+  "state": "ok",
+  "text": "Dana, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Dana, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "lia/names/liat/hello": {
+  "state": "suspect",
+  "text": "[excited] Hi Liat! I'm Lia. Today's workout is short and intense — give everything during the work, and really rest during the rest. Let's go!",
+  "heard": "Hi, Liat. I'm Leah. Today's workout is short and intense. Give everything during the work and really rest during the rest. Let's go",
+  "ratio": 0.96
+ },
+ "lia/names/liat/welcome": {
+  "state": "ok",
+  "text": "Liat, let's get to work.",
+  "heard": "Liat, let's get to work",
+  "ratio": 1.0
+ },
+ "lia/names/liat/go": {
+  "state": "ok",
+  "text": "Let's go, Liat!",
+  "heard": "Let's go, Liat",
+  "ratio": 1.0
+ },
+ "lia/names/liat/last_set": {
+  "state": "ok",
+  "text": "[excited] Liat, last set! Give it everything!",
+  "heard": "Liat, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "lia/names/liat/two_more": {
+  "state": "ok",
+  "text": "Two more, Liat! Don't give up!",
+  "heard": "Two more, Liat. Don't give up",
+  "ratio": 1.0
+ },
+ "lia/names/liat/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Liat, you're a machine!",
+  "heard": "New personal record. Liat, you're a machine",
+  "ratio": 1.0
+ },
+ "lia/names/liat/workout_done": {
+  "state": "ok",
+  "text": "[excited] Workout complete, Liat! Now water, and a deep breath.",
+  "heard": "Workout complete, Liat. Now water and a deep breath",
+  "ratio": 1.0
+ },
+ "lia/names/liat/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Liat, well done!",
+  "heard": "Run complete. Liat, well done",
+  "ratio": 1.0
+ },
+ "lia/names/liat/half": {
+  "state": "bad",
+  "text": "Very nice, Liat. Keep going.",
+  "heard": "Very nice, Leot. Keep going",
+  "ratio": 0.8
+ },
+ "lia/names/liat/pil_hello": {
+  "state": "suspect",
+  "text": "Hi Liat, I'm Lia. Today is Pilates: slow, precise movement that comes from your center. Let's begin.",
+  "heard": "Hi, Liat. I'm Leah. Today is Pilates. Slow, precise movement that comes from your center. Let's begin",
+  "ratio": 0.94
+ },
+ "lia/names/liat/proud": {
+  "state": "ok",
+  "text": "Liat, well done. Seriously.",
+  "heard": "Liat, well done. Seriously",
+  "ratio": 1.0
+ },
+ "lia/names/liat/push_on": {
+  "state": "ok",
+  "text": "Come on, Liat! You're stronger than you think!",
+  "heard": "Come on, Liat. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "lia/names/liat/hr_ready": {
+  "state": "ok",
+  "text": "Liat, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Liat, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "yael/names/lilach/hello": {
+  "state": "suspect",
+  "text": "Hello Lilach, I'm Yael, your yoga teacher. Today we breathe, move slowly, and listen to the body. Let's begin.",
+  "heard": "Hello, Lilac. I'm Yael, your yoga teacher. Today, we breathe, move slowly, and listen to the body. Let's begin",
+  "ratio": 0.95
+ },
+ "yael/names/lilach/welcome": {
+  "state": "bad",
+  "text": "Lilach, let's get to work.",
+  "heard": "Lilac, let's get to work",
+  "ratio": 0.8
+ },
+ "yael/names/lilach/go": {
+  "state": "bad",
+  "text": "Let's go, Lilach!",
+  "heard": "Let's go, Lilac",
+  "ratio": 0.67
+ },
+ "yael/names/lilach/last_set": {
+  "state": "bad",
+  "text": "[excited] Lilach, last set! Give it everything!",
+  "heard": "Leelak, last set. Give it everything",
+  "ratio": 0.83
+ },
+ "yael/names/lilach/two_more": {
+  "state": "bad",
+  "text": "Two more, Lilach! Don't give up!",
+  "heard": "Two more, Lilac. Don't give up",
+  "ratio": 0.83
+ },
+ "yael/names/lilach/pr": {
+  "state": "bad",
+  "text": "[excited] New personal record! Lilach, you're a machine!",
+  "heard": "New personal record. Lelock, you're a machine",
+  "ratio": 0.86
+ },
+ "yael/names/lilach/workout_done": {
+  "state": "bad",
+  "text": "Class complete, Lilach. Thank you for practicing.",
+  "heard": "Class complete, Lilac. Thank you for practicing",
+  "ratio": 0.86
+ },
+ "yael/names/lilach/run_done": {
+  "state": "bad",
+  "text": "[excited] Run complete! Lilach, well done!",
+  "heard": "Run complete. Lilac, well done",
+  "ratio": 0.8
+ },
+ "yael/names/lilach/half": {
+  "state": "bad",
+  "text": "Very nice, Lilach. Keep going.",
+  "heard": "Very nice, Lila. Keep going",
+  "ratio": 0.8
+ },
+ "yael/names/lilach/proud": {
+  "state": "bad",
+  "text": "Lilach, well done. Seriously.",
+  "heard": "Lilac, well done. Seriously",
+  "ratio": 0.75
+ },
+ "yael/names/lilach/push_on": {
+  "state": "bad",
+  "text": "Come on, Lilach! You're stronger than you think!",
+  "heard": "Come on, Lilac. You're stronger than you think",
+  "ratio": 0.88
+ },
+ "yael/names/lilach/hr_ready": {
+  "state": "suspect",
+  "text": "Lilach, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Lila, your heart rate has recovered. You're ready for the next set",
+  "ratio": 0.92
+ },
+ "yael/names/dana/hello": {
+  "state": "ok",
+  "text": "Hello Dana, I'm Yael, your yoga teacher. Today we breathe, move slowly, and listen to the body. Let's begin.",
+  "heard": "Hello, Dana. I'm Yael, your yoga teacher. Today we breathe, move slowly, and listen to the body. Let's begin",
+  "ratio": 1.0
+ },
+ "yael/names/dana/welcome": {
+  "state": "ok",
+  "text": "Dana, let's get to work.",
+  "heard": "Dana, let's get to work",
+  "ratio": 1.0
+ },
+ "yael/names/dana/go": {
+  "state": "bad",
+  "text": "Let's go, Dana!",
+  "heard": "Let's go, Dina",
+  "ratio": 0.67
+ },
+ "yael/names/dana/last_set": {
+  "state": "ok",
+  "text": "[excited] Dana, last set! Give it everything!",
+  "heard": "\"Dana, last set. Give it everything.\"",
+  "ratio": 1.0
+ },
+ "yael/names/dana/two_more": {
+  "state": "bad",
+  "text": "Two more, Dana! Don't give up!",
+  "heard": "Two more, Dina. Don't give up",
+  "ratio": 0.83
+ },
+ "yael/names/dana/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Dana, you're a machine!",
+  "heard": "New personal record. Dana, you're a machine",
+  "ratio": 1.0
+ },
+ "yael/names/dana/workout_done": {
+  "state": "ok",
+  "text": "Class complete, Dana. Thank you for practicing.",
+  "heard": "Class complete, Dana. Thank you for practicing",
+  "ratio": 1.0
+ },
+ "yael/names/dana/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Dana, well done!",
+  "heard": "Run complete. Dana, well done",
+  "ratio": 1.0
+ },
+ "yael/names/dana/half": {
+  "state": "ok",
+  "text": "Very nice, Dana. Keep going.",
+  "heard": "Very nice, Dana. Keep going",
+  "ratio": 1.0
+ },
+ "yael/names/dana/proud": {
+  "state": "bad",
+  "text": "Dana, well done. Seriously.",
+  "heard": "Dina, well done. Seriously",
+  "ratio": 0.75
+ },
+ "yael/names/dana/push_on": {
+  "state": "ok",
+  "text": "Come on, Dana! You're stronger than you think!",
+  "heard": "Come on, Dana. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "yael/names/dana/hr_ready": {
+  "state": "ok",
+  "text": "Dana, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Dana, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "yael/names/liat/hello": {
+  "state": "ok",
+  "text": "Hello Liat, I'm Yael, your yoga teacher. Today we breathe, move slowly, and listen to the body. Let's begin.",
+  "heard": "Hello, Liat. I'm Yael, your yoga teacher. Today we breathe, move slowly, and listen to the body. Let's begin.",
+  "ratio": 1.0
+ },
+ "yael/names/liat/welcome": {
+  "state": "ok",
+  "text": "Liat, let's get to work.",
+  "heard": "Liat, let's get to work",
+  "ratio": 1.0
+ },
+ "yael/names/liat/go": {
+  "state": "ok",
+  "text": "Let's go, Liat!",
+  "heard": "Let's go, Liat",
+  "ratio": 1.0
+ },
+ "yael/names/liat/last_set": {
+  "state": "bad",
+  "text": "[excited] Liat, last set! Give it everything!",
+  "heard": "The odd last set. Give it everything",
+  "ratio": 0.77
+ },
+ "yael/names/liat/two_more": {
+  "state": "ok",
+  "text": "Two more, Liat! Don't give up!",
+  "heard": "Two more, Liat. Don't give up",
+  "ratio": 1.0
+ },
+ "yael/names/liat/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Liat, you're a machine!",
+  "heard": "New personal record. Liat, you're a machine",
+  "ratio": 1.0
+ },
+ "yael/names/liat/workout_done": {
+  "state": "ok",
+  "text": "Class complete, Liat. Thank you for practicing.",
+  "heard": "Class complete, Liat. Thank you for practicing",
+  "ratio": 1.0
+ },
+ "yael/names/liat/run_done": {
+  "state": "bad",
+  "text": "[excited] Run complete! Liat, well done!",
+  "heard": "Run complete. Miette, well done",
+  "ratio": 0.8
+ },
+ "yael/names/liat/half": {
+  "state": "bad",
+  "text": "Very nice, Liat. Keep going.",
+  "heard": "Very nicely. Uh, keep going",
+  "ratio": 0.6
+ },
+ "yael/names/liat/proud": {
+  "state": "ok",
+  "text": "Liat, well done. Seriously.",
+  "heard": "Liat, well done. Seriously",
+  "ratio": 1.0
+ },
+ "yael/names/liat/push_on": {
+  "state": "ok",
+  "text": "Come on, Liat! You're stronger than you think!",
+  "heard": "Come on, Liat. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "yael/names/liat/hr_ready": {
+  "state": "ok",
+  "text": "Liat, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Liat, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "mei/names/lilach/hello": {
+  "state": "ok",
+  "text": "Hello Lilach, I'm Mei, your tai chi teacher. Today we practice slowly, in small steps, and in comfort. Let's begin.",
+  "heard": "Hello, Lilach. I'm Mei, your Tai Chi teacher. Today we practice slowly, in small steps, and in comfort. Let's begin.",
+  "ratio": 1.0
+ },
+ "mei/names/lilach/welcome": {
+  "state": "bad",
+  "text": "Lilach, let's get to work.",
+  "heard": "Lilaf, let's get to work",
+  "ratio": 0.8
+ },
+ "mei/names/lilach/go": {
+  "state": "ok",
+  "text": "Let's go, Lilach!",
+  "heard": "Let's go, Lilach",
+  "ratio": 1.0
+ },
+ "mei/names/lilach/last_set": {
+  "state": "ok",
+  "text": "[excited] Lilach, last set! Give it everything!",
+  "heard": "Lilach, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "mei/names/lilach/two_more": {
+  "state": "bad",
+  "text": "Two more, Lilach! Don't give up!",
+  "heard": "Two more. Lilac, don't give up",
+  "ratio": 0.83
+ },
+ "mei/names/lilach/pr": {
+  "state": "bad",
+  "text": "[excited] New personal record! Lilach, you're a machine!",
+  "heard": "New personal record. Lilac, you're a machine",
+  "ratio": 0.86
+ },
+ "mei/names/lilach/workout_done": {
+  "state": "bad",
+  "text": "Class complete, Lilach. Well done for today.",
+  "heard": "Class complete, Leela. Well done for today",
+  "ratio": 0.86
+ },
+ "mei/names/lilach/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Lilach, well done!",
+  "heard": "Run complete. Lilach, well done",
+  "ratio": 1.0
+ },
+ "mei/names/lilach/half": {
+  "state": "bad",
+  "text": "Very nice, Lilach. Keep going.",
+  "heard": "Very nicely, Lach. Keep going",
+  "ratio": 0.6
+ },
+ "mei/names/lilach/proud": {
+  "state": "bad",
+  "text": "Lilach, well done. Seriously.",
+  "heard": "Lilac, well done. Seriously",
+  "ratio": 0.75
+ },
+ "mei/names/lilach/push_on": {
+  "state": "ok",
+  "text": "Come on, Lilach! You're stronger than you think!",
+  "heard": "Come on, Lilach. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "mei/names/lilach/hr_ready": {
+  "state": "suspect",
+  "text": "Lilach, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Lilac, your heart rate has recovered. You're ready for the next set",
+  "ratio": 0.92
+ },
+ "mei/names/dana/hello": {
+  "state": "ok",
+  "text": "Hello Dana, I'm Mei, your tai chi teacher. Today we practice slowly, in small steps, and in comfort. Let's begin.",
+  "heard": "Hello, Dana. I'm Mei, your Tai Chi teacher. Today, we practice slowly, in small steps, and in comfort. Let's begin.",
+  "ratio": 1.0
+ },
+ "mei/names/dana/welcome": {
+  "state": "ok",
+  "text": "Dana, let's get to work.",
+  "heard": "Dana, let's get to work",
+  "ratio": 1.0
+ },
+ "mei/names/dana/go": {
+  "state": "ok",
+  "text": "Let's go, Dana!",
+  "heard": "Let's go, Dana",
+  "ratio": 1.0
+ },
+ "mei/names/dana/last_set": {
+  "state": "ok",
+  "text": "[excited] Dana, last set! Give it everything!",
+  "heard": "Dana, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "mei/names/dana/two_more": {
+  "state": "ok",
+  "text": "Two more, Dana! Don't give up!",
+  "heard": "Two more, Dana. Don't give up",
+  "ratio": 1.0
+ },
+ "mei/names/dana/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Dana, you're a machine!",
+  "heard": "New personal record! Dana, you're a machine",
+  "ratio": 1.0
+ },
+ "mei/names/dana/workout_done": {
+  "state": "ok",
+  "text": "Class complete, Dana. Well done for today.",
+  "heard": "Class complete, Dana. Well done for today",
+  "ratio": 1.0
+ },
+ "mei/names/dana/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Dana, well done!",
+  "heard": "Run complete. Dana, well done",
+  "ratio": 1.0
+ },
+ "mei/names/dana/half": {
+  "state": "ok",
+  "text": "Very nice, Dana. Keep going.",
+  "heard": "Very nice, Dana. Keep going",
+  "ratio": 1.0
+ },
+ "mei/names/dana/proud": {
+  "state": "ok",
+  "text": "Dana, well done. Seriously.",
+  "heard": "Dana, well done. Seriously",
+  "ratio": 1.0
+ },
+ "mei/names/dana/push_on": {
+  "state": "ok",
+  "text": "Come on, Dana! You're stronger than you think!",
+  "heard": "Come on, Dana. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "mei/names/dana/hr_ready": {
+  "state": "ok",
+  "text": "Dana, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Dana, your heart rate has recovered. You're ready for the next set",
+  "ratio": 1.0
+ },
+ "mei/names/liat/hello": {
+  "state": "ok",
+  "text": "Hello Liat, I'm Mei, your tai chi teacher. Today we practice slowly, in small steps, and in comfort. Let's begin.",
+  "heard": "Hello, Liat. I'm Mei, your Tai Chi teacher. Today we practice slowly in small steps and in comfort. Let's begin.",
+  "ratio": 1.0
+ },
+ "mei/names/liat/welcome": {
+  "state": "ok",
+  "text": "Liat, let's get to work.",
+  "heard": "Liat, let's get to work",
+  "ratio": 1.0
+ },
+ "mei/names/liat/go": {
+  "state": "ok",
+  "text": "Let's go, Liat!",
+  "heard": "Let's go, Liat",
+  "ratio": 1.0
+ },
+ "mei/names/liat/last_set": {
+  "state": "ok",
+  "text": "[excited] Liat, last set! Give it everything!",
+  "heard": "Liat, last set. Give it everything",
+  "ratio": 1.0
+ },
+ "mei/names/liat/two_more": {
+  "state": "ok",
+  "text": "Two more, Liat! Don't give up!",
+  "heard": "Two more, Liat. Don't give up",
+  "ratio": 1.0
+ },
+ "mei/names/liat/pr": {
+  "state": "ok",
+  "text": "[excited] New personal record! Liat, you're a machine!",
+  "heard": "New personal record. Liat, you're a machine",
+  "ratio": 1.0
+ },
+ "mei/names/liat/workout_done": {
+  "state": "ok",
+  "text": "Class complete, Liat. Well done for today.",
+  "heard": "Class complete, Liat. Well done for today",
+  "ratio": 1.0
+ },
+ "mei/names/liat/run_done": {
+  "state": "ok",
+  "text": "[excited] Run complete! Liat, well done!",
+  "heard": "Run complete. Liat, well done",
+  "ratio": 1.0
+ },
+ "mei/names/liat/half": {
+  "state": "bad",
+  "text": "Very nice, Liat. Keep going.",
+  "heard": "Very nicely up. Keep going",
+  "ratio": 0.6
+ },
+ "mei/names/liat/proud": {
+  "state": "bad",
+  "text": "Liat, well done. Seriously.",
+  "heard": "Liette, well done. Seriously",
+  "ratio": 0.75
+ },
+ "mei/names/liat/push_on": {
+  "state": "ok",
+  "text": "Come on, Liat! You're stronger than you think!",
+  "heard": "Come on, Liat. You're stronger than you think",
+  "ratio": 1.0
+ },
+ "mei/names/liat/hr_ready": {
+  "state": "ok",
+  "text": "Liat, your heart rate has recovered. You're ready for the next set.",
+  "heard": "Liat, your heart rate has recovered. You're ready for the next set",
   "ratio": 1.0
  }
 }
