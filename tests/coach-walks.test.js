@@ -82,8 +82,8 @@ test('שאלת ההמשך: פעם אחת במחצית החלק; לא בהשהי�
 test('מוזיקה משלו, איורים, ושם חדש בכל טקסט שמוצג', () => {
   const run = read('js/views/run.js'), music = read('js/coach/music.js');
   assert.match(run, /MED_JOURNEYS\[med\]\?\.coach \? \(kind === 'brisk' \|\| kind === 'power' \? 'coachbeat' : 'coachcalm'\)/);
-  const pool = (k) => music.match(new RegExp(`  ${k}: n\\('${k}', (\\d+)\\)`));
-  for (const k of ['coachcalm', 'coachbeat']) { const m = pool(k); assert.ok(m, k); for (let i = 1; i <= Number(m[1]); i++) assert.ok(has(`assets/music/${k}_${i}.mp3`), `${k}_${i}`); }
+  const pool = (k) => music.match(new RegExp(`  ${k}: n\\('${k}', (\\d+), (\\d+)\\)`));
+  for (const k of ['coachcalm', 'coachbeat']) { const m = pool(k); assert.ok(m, k); for (let i = Number(m[2]); i <= Number(m[1]); i++) assert.ok(has(`assets/music/${k}_${i}.mp3`), `${k}_${i}`); }
   for (const j of MED_COACH) for (const f of [`${j}.webp`, `${j}_sq.webp`, `${j}.mp4`]) assert.ok(has(`assets/med/${f}`), f);
   // אין יותר "מדיטציה בתנועה" / "הליכה מדיטטיבית" בטקסט שמוצג (הערות לא נבדקות)
   const files = []; const walk = (d) => { for (const n of readdirSync(new URL(d, root))) { const p = `${d}${n}`; if (statSync(new URL(p, root)).isDirectory()) walk(`${p}/`); else if (p.endsWith('.js')) files.push(p); } };
