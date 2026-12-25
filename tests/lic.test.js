@@ -18,7 +18,7 @@ const DAY = 864e5;
 
 test('licences: admin password, issuing a link, one phone per link, expiry, revoke, reset', async () => {
   const env = makeEnv();
-  assert.deepEqual(APPS, ['lohem', 'studio', 'calisthenics', 'behind', 'breathe']);
+  assert.deepEqual(APPS, ['lohem', 'studio', 'calisthenics', 'behind', 'breathe', 'mova2']);
   // ברירת מחדל: האפליקציה פתוחה לכולם
   const cfg = async (app) => (await worker.fetch(new Request(`https://w.dev/lic/cfg?app=${app}`, { headers: { Origin: ORIGIN } }), env));
   const r0 = await cfg('studio'); assert.equal(r0.headers.get('Access-Control-Allow-Origin'), ORIGIN); assert.deepEqual(await r0.json(), { enforce: false });
@@ -38,7 +38,7 @@ test('licences: admin password, issuing a link, one phone per link, expiry, revo
   assert.ok(made.ok && /^P\.[a-z0-9]{8}\.[A-Za-z0-9_-]{22}$/.test(made.token));
   let list = await admin('list');
   assert.equal(list.passes.length, 1); assert.equal(list.passes[0].name, 'יוסי'); assert.equal(list.passes[0].token, made.token);
-  assert.ok(Math.abs(list.passes[0].exp - list.now - 30 * DAY) < 5000); assert.deepEqual(list.cfg, { lohem: false, studio: false, calisthenics: false, behind: false, breathe: false });
+  assert.ok(Math.abs(list.passes[0].exp - list.now - 30 * DAY) < 5000); assert.deepEqual(list.cfg, { lohem: false, studio: false, calisthenics: false, behind: false, breathe: false, mova2: true });
 
   // הפעלה: טלפון אחד בלבד, רק באפליקציה שלה הונפק, וחתימה מזויפת נדחית
   const A = 'phoneaaaa1', B = 'phonebbbb2';
@@ -219,4 +219,21 @@ test('licences: storage write quota — few writes, and a failed write does not 
   const u = await worker.fetch(new Request('https://w.dev/lic/use', { method: 'POST', headers: { Origin: ORIGIN }, body: JSON.stringify({ app: 'studio', ev: { 'screen:home': 1 } }) }), env);
   assert.equal(u.status, 503, 'דיווח שימוש שלא נשמר — הטלפון ישלח שוב');
   await assert.rejects(post(env, 'activate', { app: 'studio', token: made.token, dev: 'phonedddd4' }), 'הפעלה חדשה נכשלת כשגיאת שרת, והאפליקציה מפרשת אותה כ"אין תשובה"');
+});
+
+test('MOVA 2 has its own licences: locked by default, and links do not cross between MOVA and MOVA 2', async () => {
+  const env = makeEnv(), admin = (op, o = {}) => post(env, 'admin', { pw: 'correct horse', op, ...o });
+  const cfg = async (app) => (await worker.fetch(new Request(`https://w.dev/lic/cfg?app=${app}`, { headers: { Origin: ORIGIN } }), env)).json();
+  assert.deepEqual(await cfg('mova2'), { enforce: true }); assert.deepEqual(await cfg('studio'), { enforce: false });
+  await admin('claim');
+  const m1 = await admin('create', { app: 'studio', name: 'א', days: 30 }), m2 = await admin('create', { app: 'mova2', name: 'ב', days: 30 });
+  assert.equal((await post(env, 'activate', { token: m1.token, dev: 'phoneaaaa1', app: 'mova2' })).why, 'bad');
+  assert.equal((await post(env, 'activate', { token: m2.token, dev: 'phoneaaaa1', app: 'studio' })).why, 'bad');
+  assert.equal((await post(env, 'activate', { token: m2.token, dev: 'phoneaaaa1', app: 'mova2' })).ok, true);
+  assert.equal((await post(env, 'activate', { token: m1.token, dev: 'phoneaaaa1', app: 'studio' })).ok, true);
+  // האכיפה של כל אפליקציה נפרדת, ובחירה במסך הניהול גוברת על ברירת המחדל
+  await admin('cfg', { app: 'mova2', enforce: false }); assert.deepEqual(await cfg('mova2'), { enforce: false });
+  await admin('cfg', { app: 'studio', enforce: true }); assert.deepEqual(await cfg('mova2'), { enforce: false }); assert.deepEqual(await cfg('studio'), { enforce: true });
+  await admin('revoke', { id: m1.id, on: true });
+  assert.equal((await post(env, 'check', { id: m2.id, dev: 'phoneaaaa1' })).ok, true);
 });

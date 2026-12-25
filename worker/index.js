@@ -20,7 +20,7 @@ const clean = (b) => ({
   settings: b.settings || {}, tz: String(b.tz || 'Asia/Jerusalem').slice(0, 64), name: String(b.name || '').slice(0, 30),
   sex: b.sex === 'f' ? 'f' : 'm', coach: COACH[b.coach] ? b.coach : 'ori',
   // מאיזו אפליקציה המנוי (הנוסח שונה: LOHEM פונה לחיילים, השאר לכולם). מנוי ישן בלי השדה נשאר בלעדיו עד הסנכרון הבא.
-  ...(['lohem', 'studio', 'calisthenics'].includes(b.app) ? { app: b.app } : {}),
+  ...(['lohem', 'studio', 'calisthenics', 'mova2'].includes(b.app) ? { app: b.app } : {}),
 });
 
 async function push(env, rec, msg) {
