@@ -6,7 +6,7 @@ import { dueReminders, pruneSent, COACH, calendarICS } from './schedule.js';
 import { lic } from './lic.js';
 import { breathe } from './breathe.js';
 
-const ALLOWED = ['https://dudutal-dev.github.io'];
+const ALLOWED = ['https://dudutal-dev.github.io', 'https://kol-haderech.dudu-tal.workers.dev'];   // השנייה: קול הדרך (הליכות מודרכות), שיושבת בכתובת משלה
 const allowed = (o) => ALLOWED.includes(o) || /^http:\/\/localhost(:\d+)?$/.test(o || '');   // localhost: פיתוח ובדיקות
 
 function cors(req) {

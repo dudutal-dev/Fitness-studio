@@ -18,7 +18,7 @@ const DAY = 864e5;
 
 test('licences: admin password, issuing a link, one phone per link, expiry, revoke, reset', async () => {
   const env = makeEnv();
-  assert.deepEqual(APPS, ['lohem', 'studio', 'calisthenics', 'behind', 'breathe', 'mova2']);
+  assert.deepEqual(APPS, ['lohem', 'studio', 'calisthenics', 'behind', 'breathe', 'mova2', 'walk']);
   // ברירת מחדל: האפליקציה פתוחה לכולם
   const cfg = async (app) => (await worker.fetch(new Request(`https://w.dev/lic/cfg?app=${app}`, { headers: { Origin: ORIGIN } }), env));
   const r0 = await cfg('studio'); assert.equal(r0.headers.get('Access-Control-Allow-Origin'), ORIGIN); assert.deepEqual(await r0.json(), { enforce: false });
@@ -38,7 +38,7 @@ test('licences: admin password, issuing a link, one phone per link, expiry, revo
   assert.ok(made.ok && /^P\.[a-z0-9]{8}\.[A-Za-z0-9_-]{22}$/.test(made.token));
   let list = await admin('list');
   assert.equal(list.passes.length, 1); assert.equal(list.passes[0].name, 'יוסי'); assert.equal(list.passes[0].token, made.token);
-  assert.ok(Math.abs(list.passes[0].exp - list.now - 30 * DAY) < 5000); assert.deepEqual(list.cfg, { lohem: false, studio: false, calisthenics: false, behind: false, breathe: false, mova2: true });
+  assert.ok(Math.abs(list.passes[0].exp - list.now - 30 * DAY) < 5000); assert.deepEqual(list.cfg, { lohem: false, studio: false, calisthenics: false, behind: false, breathe: false, mova2: true, walk: true });
 
   // הפעלה: טלפון אחד בלבד, רק באפליקציה שלה הונפק, וחתימה מזויפת נדחית
   const A = 'phoneaaaa1', B = 'phonebbbb2';
@@ -236,4 +236,13 @@ test('MOVA 2 has its own licences: locked by default, and links do not cross bet
   await admin('cfg', { app: 'studio', enforce: true }); assert.deepEqual(await cfg('mova2'), { enforce: false }); assert.deepEqual(await cfg('studio'), { enforce: true });
   await admin('revoke', { id: m1.id, on: true });
   assert.equal((await post(env, 'check', { id: m2.id, dev: 'phoneaaaa1' })).ok, true);
+});
+
+test('קול הדרך: נעולה מהיום הראשון, מכתובת משלה, וקישור שלה לא עובד באפליקציה אחרת', async () => {
+  const env = makeEnv(), O = 'https://kol-haderech.dudu-tal.workers.dev', cfg = async (app) => worker.fetch(new Request(`https://w.dev/lic/cfg?app=${app}`, { headers: { Origin: O } }), env);
+  const r = await cfg('walk'); assert.equal(r.headers.get('Access-Control-Allow-Origin'), O); assert.deepEqual(await r.json(), { enforce: true });
+  assert.deepEqual(await (await cfg('studio')).json(), { enforce: false });
+  await post(env, 'admin', { op: 'claim', pw: 'correct horse' }); const m = await post(env, 'admin', { op: 'create', pw: 'correct horse', app: 'walk', name: 'בודק', days: 30 });
+  assert.equal((await post(env, 'activate', { token: m.token, dev: 'abcdefgh1', app: 'studio' })).why, 'bad'); assert.equal((await post(env, 'activate', { token: m.token, dev: 'abcdefgh1', app: 'walk' })).ok, true);
+  assert.equal((await post(env, 'activate', { token: m.token, dev: 'abcdefgh2', app: 'walk' })).why, 'used');
 });

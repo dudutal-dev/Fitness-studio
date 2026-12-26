@@ -1,4 +1,4 @@
-// רישיונות (קישורי הפעלה אישיים) לאפליקציות: LOHEM, סטודיו כושר, קליסתניקס, "מאחורי הקלעים" (behind), "נשימה" (breathe) ו-MOVA 2 (mova2).
+// רישיונות (קישורי הפעלה אישיים) לאפליקציות: LOHEM, סטודיו כושר, קליסתניקס, "מאחורי הקלעים" (behind), "נשימה" (breathe), MOVA 2 (mova2) ו"קול הדרך" (walk).
 // אותו מנגנון כמו באפליקציות אתונה וליסבון (athens/push-worker/lic.js), בלי "מקומות לקבוצה".
 // הכול נשמר ב-KV (binding בשם SUBS) תחת המפתחות lic:*.
 //   lic:key            מפתח ההנפקה הראשי (HMAC). נוצר בשרת ולא יוצא ממנו.
@@ -13,9 +13,9 @@
 const te = new TextEncoder();
 const b64u = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const DAY = 86400e3, STALE = 60 * DAY, MAX_DEV = 1;
-export const APPS = ['lohem', 'studio', 'calisthenics', 'behind', 'breathe', 'mova2'];
-// דרישת קישור כל עוד לא נבחר אחרת במסך הניהול: MOVA 2 נעולה מהיום הראשון; בשאר האפליקציות ברירת המחדל נשארת פתוחה, כמו שהייתה
-const LOCKED = ['mova2'];
+export const APPS = ['lohem', 'studio', 'calisthenics', 'behind', 'breathe', 'mova2', 'walk'];
+// דרישת קישור כל עוד לא נבחר אחרת במסך הניהול: MOVA 2 וקול הדרך נעולות מהיום הראשון; בשאר האפליקציות ברירת המחדל נשארת פתוחה, כמו שהייתה
+const LOCKED = ['mova2', 'walk'];
 const enforced = async (env, app) => { const c = await env.SUBS.get('lic:cfg:' + app, 'json'); return typeof c?.enforce === 'boolean' ? c.enforce : LOCKED.includes(app); };
 
 async function hmacKey(env) {
